@@ -1,6 +1,6 @@
 1. Install required gems:
 <pre><code>sudo gem install henrik-jekyll
-sudo gem install compass
+sudo gem install compass --pre
 sudo gem install compass-colors
 sudo gem install rdiscount
 sudo gem install active_support
