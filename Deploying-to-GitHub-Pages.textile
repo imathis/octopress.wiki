@@ -30,3 +30,5 @@ Now <code>git checkout source</code> and copy over the files from the Octopress 
 
 <pre><code>source_branch = "source" # or whatever you call the branch with Octopress source files
 deploy_branch = "gh-pages"</code></pre>
+
+Now you can simply run <code>rake deploy_github</code> and Octopress will compile your site source, copy it to the master branch and push it to your GitHub pages repository. I also recommend editing the rakefile and changing the default deploy rake task to point to deploy_github. That way you can just run <code>rake deploy</code>.
