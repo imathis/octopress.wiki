@@ -1,6 +1,6 @@
 h3.  Twitter
 
-Twitter settings are at the top of _layouts/default.haml
+Twitter settings are at the top of \_layouts/default.haml
 You can also change:
 <pre><code>twitter_user: your_twitter_name
 show_replies: false
