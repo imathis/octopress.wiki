@@ -5,4 +5,5 @@ sudo gem install fssm
 sudo gem install serve</code></pre>
 2. Clone Octopress: <code>git clone git://github.com/imathis/octopress.git</code>
 3. Run <code>rake preview</code> to build the site and preview it in a local webserver.
-4. "Edit your settings":http://wiki.github.com/imathis/octopress/settings
+4. "Change the settings":http://wiki.github.com/imathis/octopress/settings
+5. Deploy with "GitHub Pages" or "Rsync"
