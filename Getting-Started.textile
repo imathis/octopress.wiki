@@ -1,11 +1,7 @@
 1. Install required gems:
-<pre><code>sudo gem install henrik-jekyll
+<pre><code>sudo gem install henrik-jekyll compass-colors rdiscount fssm serve
 sudo gem install compass --pre
-sudo gem install compass-colors
-sudo gem install rdiscount
-sudo gem install active_support
-sudo gem install fssm
-sudo gem install serve</code></pre>
+sudo gem install activesupport -v 2.3.2</code></pre>
 2. Clone Octopress: <code>git clone git://github.com/imathis/octopress.git</code>
 3. Change the [[configuration]]
 4. Add some posts in the source/_posts directory
