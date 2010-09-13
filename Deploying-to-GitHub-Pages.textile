@@ -2,7 +2,7 @@ Deploying to Octopress to GitHub pages is a bit odd, but follow this guide and y
 
 h2. User Pages <small><em>(http://username.github.com)</em></small>
 
-First, if your GitHub username were "tater" you'd create a GitHub repository named "tater.github.com". Then you'd clone Octopress (or your fork) locally.
+First, make sure you've installed the [[required gems]] if your GitHub username were "tater" you'd create a GitHub repository named "tater.github.com". Then you'd clone Octopress (or your fork) locally.
 
 <pre><code>git clone git://github.com/imathis/octopress.git</code></pre>
 
