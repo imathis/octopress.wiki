@@ -1,5 +1,3 @@
-h2. Setup and configuration
-
 You can enable and configure each of these third party integrations by editing the YAML block at the top of <code>_layouts/default.haml</code>. Specific setup details are under each section below.
 
 h3.  Twitter
