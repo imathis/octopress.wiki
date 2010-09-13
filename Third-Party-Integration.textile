@@ -2,11 +2,11 @@ h3.  Twitter
 
 Twitter settings are at the top of _layouts/default.haml
 You can also change:
-<code><pre>
+<pre><code>
 twitter_user: your_twitter_name
 show_replies: false
 tweet_count: 3
-</pre></code>
+</code></pre>
 
 h3. Disqus Comments
 
