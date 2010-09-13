@@ -5,22 +5,4 @@ sudo gem install fssm
 sudo gem install serve</code></pre>
 2. Clone Octopress: <code>git clone git://github.com/imathis/octopress.git</code>
 3. Run <code>rake preview</code> to build the site and preview it in a local webserver.
-
-h2. Configuration
-
-I've tried to centralize the configuration as much as possible, here are the places you'll want to be aware of.
-
-h3. Main Settings
-
-*source/_layout/default.haml*  
-Edit the yaml block to change the blog title and configure third party plugins. For more information on how to setup google analytics, twitter, disqus, etc., read the [[third party integration]] page.
-
-h3. Jekyll config
-
-*_config.yml*  
-Change the <code>url: http://yoursite.com</code> to whatever you want it to be. The other settings are fine to leave as defaults.
-
-h3. Atom RSS feed
-
-*source/atom.haml*  
-This is the source for the atom RSS feed that Octopress generates. You'll want to change everything in the yaml block except for layout which should always be 'nil'.
+4. "Edit your settings":http://wiki.github.com/imathis/octopress/settings
