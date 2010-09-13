@@ -4,3 +4,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Duff OMelia":http://duffomelia.com
 - "Michael Hale":http://michaelahale.com
 - "blog.quizbag.com":http://blog.quizbag.com (custom theme)
+- "The Rails Rumble Blog":http://blog.railsrumble.com (custom theme)
