@@ -2,6 +2,9 @@ You should really read over the "Jekyll wiki":http://wiki.github.com/mojombo/jek
 
 h2. Common Rake tasks
 
+<code>rake</code>  
+Generates the site output in the 'site' directory
+
 <code>rake preview</code>  
 Generates the site, starts the local web server, and opens your browser to show the generated site.
 
@@ -10,6 +13,9 @@ Watches the source for changes and regenerates the site every time you save a fi
 
 <code>rake deploy</code>  
 Generates the site and then uses rsync (based on your configurations in the Rakefile) to synchronize with your web host. In order to use rsync you'll need shell access to your host, and you'll probably want to use your public key for authentication.
+
+<code>rake start_serve</code>  
+Starts the local web server, but doesn't generate the site, or launch your web browser.
 
 <code>rake stop_serve</code>  
 Kills the local web server process.
