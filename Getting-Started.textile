@@ -4,7 +4,7 @@ sudo gem install compass
 sudo gem install fssm
 sudo gem install serve</code></pre>
 2. Clone Octopress: <code>git clone git://github.com/imathis/octopress.git</code>
-3. Change the [[settings]]
+3. Change the [[configuration]]
 4. Add some posts in the source/_posts directory
 5. Run <code>rake preview</code> to build the site and preview it in a local webserver.
 6. Deploy with "GitHub Pages":http://wiki.github.com/imathis/octopress/deploying-to-github-pages or "Rsync"
