@@ -1,12 +1,12 @@
-Deploying to Octopress to GitHub pages is a bit odd, but follow this guide and you shouldn't have any problems.
+Deploying to Octopress to GitHub pages is a bit odd, but follow this guide and you shouldn't have any problems. First you probably want to make sure you've read the the [[getting started]] page.
 
 h2. User Pages <small><em>(http://username.github.com)</em></small>
 
-First, make sure you've installed the [[required gems]]. Then if your GitHub username were "tater" you'd create a GitHub repository named "tater.github.com". Then you'd clone Octopress (or your fork) locally.
+If your GitHub username were "tater" you'd create a GitHub repository named "tater.github.com".
 
-<pre><code>git clone git://github.com/imathis/octopress.git</code></pre>
+Note: If you've forked Octopress, you'll want to clone your fork in a new directory. You can still pull in changes from your fork, but you'll be pushing to your username.github.com repository instead of the repository for your clone of Octopress. This is just how "GitHub user pages":http://pages.github.com work.
 
-Now jump into your newly cloned Octopress directory and change the origin to match your GitHub pages repository.
+Go to your Octopress project directory and change the remote origin to match your GitHub pages repository.
 <pre><code>git remote rm origin
 git remote add origin git@github.com:tater/tater.github.com.git</code></pre>
 
@@ -16,7 +16,8 @@ Now because GitHub pages publishes files in the master branch, you'll need to re
 git branch master
 </code></pre>
 
-Now you can simply run <code>rake deploy_github</code> and Octopress will compile your site source, copy it to the master branch and push it to your GitHub pages repository. Before you do that though, it's probably a good idea to "configure your site":http://wiki.github.com/imathis/octopress/settings
-
+Now you can simply run <code>rake deploy_github</code> and Octopress will compile your site source, copy it to the master branch and push it to your GitHub pages repository.
 
 h2. Project Pages <small><em>(http://username.github.com/project)</em></small>
+
+If you wan to use Octopress to generate pages for a project you're working on. That's a bit more involved...
