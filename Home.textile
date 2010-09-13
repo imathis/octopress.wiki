@@ -15,6 +15,7 @@ h2. Why?
 3. Most developers don't want to do design.
 
 h3. Octopress is made of
+
 - "Jekyll":http://github.com/henrik/jekyll a blog aware static site generator (Henrik's fork adds "HAML":http://haml-lang.com support)
 - "Compass":http://compass-style.org an awesome "SASS":http://sass-lang.com framework
 - "FSSM":http://github.com/ttilley/fssm/tree/master + a rake task, automatically regenerates the blog as you work
