@@ -1,18 +1,18 @@
+h2. You can enable and configure each of these third party integrations by editing the YAML block at the top of <code>_layouts/default.haml</code>.
+
 h3.  Twitter
 
-Twitter settings are at the top of \_layouts/default.haml
-You can also change:
+The twitter integration works great for static/github hosted blogs. It's easy to configure and uses cookies to speed repeated page loads. In the default layout configuration you can specify the following options:
 <pre><code>twitter_user: your_twitter_name
 show_replies: false
 tweet_count: 3</code></pre>
+To change the style for the twitter feed edit /partials/sidebar.sass and twitter.sass. You can access additional settings by editing twitter.js.
 
 h3. Disqus Comments
 
-Octopress has built in support for the Disqus commenting system, using the "universal code" installation method. First "register for Disqus":http://disqus.com/comments/register/ Then, edit the settings at the top of _layouts/default.haml
-<code>
-full_url: http://yoursite.com
-disqus_short_name: yourdisqusname
-</code>
+Octopress has built in support for the Disqus commenting system, using the "universal code" installation method. First "register for Disqus":http://disqus.com/comments/register/ Then, edit the default layout configuration.
+<pre><code>full_url: http://yoursite.com
+disqus_short_name: yoursite</code></pre>
 
 h3. Google Custom Search
 
