@@ -28,5 +28,5 @@ git branch gh-pages
 
 Now <code>git checkout source</code> and copy over the files from the Octopress download. Make sure you've gone through the necessary parts of [[getting started]] and updated your sites [[configuration]]. Since you're using GitHub project pages, be edit the github deploy section of the rakefile.
 
-<pre><code>source_branch = "source" # or whatever you've named the branch that has the Octopress source files
+<pre><code>source_branch = "source" # or whatever you call the branch with Octopress source files
 deploy_branch = "gh-pages"</code></pre>
