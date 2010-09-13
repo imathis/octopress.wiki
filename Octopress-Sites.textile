@@ -1,4 +1,4 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
 - "Brandon Mathis":http://brandonmathis.com (custom theme) - _I passionately blog about design_
-- "Duff OMelia":http://duffomelia.com - Needs a description
+- "Duff OMelia":http://duffomelia.com
