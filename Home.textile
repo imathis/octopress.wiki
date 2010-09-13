@@ -1,1 +1,22 @@
-Welcome to the octopress wiki!
+h2. What is Octopress?
+
+Octopress gives developers a well designed starting point for a Jekyll blog. It's easy to configure and easy to deploy. Sweet huh?
+
+h3. Octopress comes with
+
+1. A nice, easy to configure theme that focuses on readability.
+2. Built in support for Twitter, Delicious, Disqus Comments, Google Analytics, and Custom Search.
+3. Rake tasks that make development fast, and deploying easy.
+
+h2. Why?
+
+1. Building a Jekyll blog from scratch is a lot of work.
+2. Jekyll doesn't have default layouts or themes.
+3. Most developers don't want to do design.
+
+h3. Octopress is made of
+- "Jekyll":http://github.com/henrik/jekyll a blog aware static site generator (Henrik's fork adds "HAML":http://haml-lang.com support)
+- "Compass":http://compass-style.org an awesome "SASS":http://sass-lang.com framework
+- "FSSM":http://github.com/ttilley/fssm/tree/master + a rake task, automatically regenerates the blog as you work
+- "Serve":http://github.com/jlong/serve for live previews of the site while in development
+- "Rsync":http://samba.anu.edu.au/rsync/ for easy deployment
