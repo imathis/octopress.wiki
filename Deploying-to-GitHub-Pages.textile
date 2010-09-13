@@ -20,7 +20,7 @@ Now you can simply run <code>rake deploy_github</code> and Octopress will compil
 
 h2. Project Pages <small><em>(http://username.github.com/project)</em></small>
 
-If you wan to use Octopress to generate GitHub project pages, instead of cloning octopress, you'll have to "download it"http://github.com/imathis/octopress/archives/master. Then you'll want to create two new branches for your project.
+If you wan to use Octopress to generate GitHub project pages, instead of cloning octopress, you'll have to "download it":http://github.com/imathis/octopress/archives/master. Then you'll want to create two new branches for your project.
 
 <pre><code>git branch source
 git branch gh-pages
