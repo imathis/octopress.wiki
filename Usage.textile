@@ -9,7 +9,7 @@ Generates the site output in the 'site' directory
 Generates the site, starts the local web server, and opens your browser to show the generated site.
 
 <code>rake watch</code>  
-Watches the source for changes and regenerates the site every time you save a file. You'll forget your working with a static site.
+Watches the source for changes and regenerates the site every time you save a file. You'll forget you're working with a static site.
 
 <code>rake deploy</code>  
 Generates the site and then deploys using either rsync or git (for github pages). In your rakefile you can configure this to default to rsync, or github pages, or you can use their specific rake tasks.
