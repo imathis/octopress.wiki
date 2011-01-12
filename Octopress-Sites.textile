@@ -9,3 +9,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Danish Khan":http://danishkhan.org/ - I blog about ruby, rails, sinatra and startup culture
 - "Depth-First":http://depth-first.com - Cheminformatics, Ruby/Rails, JavaScript
 - "Tom Hoover":http://tomhoover.net
+- "Telenet Networks":http://www.telenet.com.au
