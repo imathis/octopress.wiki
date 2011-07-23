@@ -1,7 +1,0 @@
-# Clone Octopress: <code>git clone git://github.com/imathis/octopress.git</code>
-# Run @bundle install@ from the project root. If you don't have the bundler gem, run @gem install bundler@
-# If you don't want to use bundler, install the gems listed in "the gemfile":http://github.com/imathis/octopress/blob/master/Gemfile
-# Change the [[configuration]]
-# Add some posts in the source/_posts directory
-# Run <code>rake preview</code> to build the site and preview it in a local webserver.
-# Deploy with "Rsync" or "GitHub Pages":http://wiki.github.com/imathis/octopress/deploying-to-github-pages
