@@ -7,3 +7,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Depth-First":http://depth-first.com - Cheminformatics, Ruby/Rails, JavaScript
 - "Telenet Networks":http://www.telenet.com.au
 - "Luke Armstrong":http://lukearmstrong.co.uk/
+- "Chris Sims":http://chrissims.org/ - personal blog
