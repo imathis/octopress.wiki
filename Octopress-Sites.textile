@@ -9,3 +9,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Luke Armstrong":http://lukearmstrong.co.uk/
 - "Chris Sims":http://chrissims.org/ - personal blog
 - "Kenny Meyer":http://kennym.github.com/ - personal blog
+- "Dan Higham":http://high.am/ - personal blog
