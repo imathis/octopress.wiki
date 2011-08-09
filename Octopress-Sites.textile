@@ -15,3 +15,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "I Think in Code":http://ithinkinco.de/ - Programming/Tech Blog
 - "Zach Denton":http://zacharydenton.com/
 - "Steve Iannopollo":http://iannopollo.com
+- "Mark Nichols":http://zanshin.net - personal blog, 1770+ entries and going strong
