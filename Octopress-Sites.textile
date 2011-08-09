@@ -13,3 +13,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Frederic Cambus":http://www.cambus.net/ - personal blog
 - "Josh Comer":http://jjcomer.github.com/ - personal blog
 - "I Think in Code":http://ithinkinco.de/ - Programming/Tech Blog
+- "Zach Denton":http://zacharydenton.com/
