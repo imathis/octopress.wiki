@@ -20,3 +20,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Ted Kulp":http://tedkulp.com - tech/photo blog
 - "Mark Szymanski":http://mrminimalist.net/ - My personal blog about programming and anything else I want to write about
 - "0x5f3759df":http://0x5f3759df.org/ - Specialised optimization blog.
+- "Balint Erdi":http://balinterdi.github.com - personal tech blog
