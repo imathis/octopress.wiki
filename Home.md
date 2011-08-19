@@ -18,4 +18,4 @@ See the full documentation at [Octopress.org](http://octopress.org)
 
 ## Sites using Octopress
 
-* [Mandar's Blog](http://manddar.github.com/) ([source](https://github.com/manddar/manddar.github.com)) - Riding blogging on rails.
+* [Octopress Sites](https://github.com/imathis/octopress/wiki/Octopress-Sites)
