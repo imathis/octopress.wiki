@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- "Nome do Jogo":http://nomedojogo.com - Carlos Brando's blog
 - "Brandon Mathis":http://brandonmathis.com (custom theme) - _I passionately blog about design_
 - "Trucs de Dev":http://trucsdedev.com - programming blog
 - "Duff OMelia":http://duffomelia.com
