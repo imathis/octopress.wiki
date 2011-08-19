@@ -21,3 +21,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Mark Szymanski":http://mrminimalist.net/ - My personal blog about programming and anything else I want to write about
 - "0x5f3759df":http://0x5f3759df.org/ - Specialised optimization blog.
 - "Balint Erdi":http://balinterdi.github.com - personal tech blog
+- "Artem Dudarev":http://dudarev.com/blog - personal blog
