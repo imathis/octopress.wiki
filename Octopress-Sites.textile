@@ -7,6 +7,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "The Rails Rumble Blog":http://blog.railsrumble.com (custom theme)
 - "blog.skaiciuokim.lt":http://blog.skaiciuokim.lt (custom theme) - blog in Lithuanian for budget tracking application
 - "Depth-First":http://depth-first.com - Cheminformatics, Ruby/Rails, JavaScript
+- "Sciruby":http://sciruby.com - The SciRuby project
 - "Telenet Networks":http://www.telenet.com.au
 - "Luke Armstrong":http://lukearmstrong.co.uk/
 - "Chris Sims":http://chrissims.org/ - personal blog
