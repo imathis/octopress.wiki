@@ -25,3 +25,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Chuck Norris":http://fsdev-cmiller.github.com/Chuck-Norris/ - Needs no explanation. (Slightly hacked up theme; it's a good example of how you can (ab)use Octopress' default styling to create attractive pages for small projects).
 - "Balint Erdi":http://balinterdi.github.com - personal tech blog
 - "Artem Dudarev":http://dudarev.com/blog - personal blog
+- "Marc's Blog":http://blog.marc-seeger.de - personal tech blog
