@@ -26,3 +26,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Balint Erdi":http://balinterdi.github.com - personal tech blog
 - "Artem Dudarev":http://dudarev.com/blog - personal blog
 - "Marc's Blog":http://blog.marc-seeger.de - personal tech blog
+- "Linux Radio":http://www.linux.fm - An online radio broadcasting the Linux kernel!
