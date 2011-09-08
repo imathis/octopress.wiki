@@ -18,7 +18,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "I Think in Code":http://ithinkinco.de/ - Programming/Tech Blog
 - "Zach Denton":http://zacharydenton.com/
 - "Steve Iannopollo":http://iannopollo.com
-- "Mark Nichols":http://zanshin.net - personal blog, 1770+ entries and going strong
+- "Mark Nichols":http://zanshin.net - "(source)":https://github.com/zan5hin/octopress - mild thematic changes, AWS plugin
 - "Ted Kulp":http://tedkulp.com - tech/photo blog
 - "Mark Szymanski":http://mrminimalist.net/ - My personal blog about programming and anything else I want to write about
 - "0x5f3759df":http://0x5f3759df.org/ - Specialised optimization blog. (Maintained by Chris Miller)
