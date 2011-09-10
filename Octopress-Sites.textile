@@ -31,3 +31,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "yourcodeismyhell.com":http://yourcodeismyhell.com - A collection of funny coding stories.
 - "Yodiaditya Researcher":http://www.yodi.me - Build apps with Python, NodeJS, Ruby & many great tools!
 - "Connor Montgomery":http://cnnr.me/b - (custom theme) blog by Connor Montgomery
+- "Practice Over Theory":http://practiceovertheory.com - mild theme and typographic changes.
