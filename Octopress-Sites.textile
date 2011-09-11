@@ -14,6 +14,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Kenny Meyer":http://kennym.github.com/ - personal blog
 - "Dan Higham":http://high.am/ - personal blog
 - "Frederic Cambus":http://www.cambus.net/ - personal blog
+- "Sam who?":http://www.samwho.co.uk/ - personal blog
 - "Josh Comer":http://jjcomer.github.com/ - personal blog
 - "I Think in Code":http://ithinkinco.de/ - Programming/Tech Blog
 - "Zach Denton":http://zacharydenton.com/
