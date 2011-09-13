@@ -34,3 +34,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Connor Montgomery":http://cnnr.me/b - (custom theme) blog by Connor Montgomery
 - "Practice Over Theory":http://practiceovertheory.com - mild theme and typographic changes.
 - "PolicyStat's Dev Blog":http://devblog.policystat.com - Company engineering blog, minor color tweaks
+- "In Defiance of Titles":http://jazzslider.org - Personal blog of Adam Jensen, web manager and jazz trombonist
