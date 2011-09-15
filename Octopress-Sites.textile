@@ -23,7 +23,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Ted Kulp":http://tedkulp.com - tech/photo blog
 - "Mark Szymanski":http://mrminimalist.net/ - My personal blog about programming and anything else I want to write about
 - "0x5f3759df":http://0x5f3759df.org/ - Specialised optimization blog. (Maintained by Chris Miller)
-- "Chuck Norris":http://fsdev-cmiller.github.com/Chuck-Norris/ - Needs no explanation. (Slightly hacked up theme; it's a good example of how you can (ab)use Octopress' default styling to create attractive pages for small projects).
+- "Chuck Norris":http://nserror.github.com/Chuck-Norris/ - Needs no explanation. (Slightly hacked up theme; it's a good example of how you can (ab)use Octopress' default styling to create attractive pages for small projects).
 - "Balint Erdi":http://balinterdi.github.com - personal tech blog
 - "Artem Dudarev":http://dudarev.com/blog - personal blog
 - "Marc's Blog":http://blog.marc-seeger.de - personal tech blog
