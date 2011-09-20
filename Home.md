@@ -16,6 +16,7 @@ Octopress gives developers a well designed starting point for a Jekyll blog. It'
 
 See the full documentation at [Octopress.org](http://octopress.org)
 
-## Sites using Octopress
+## Additional resources
 
-* [Octopress Sites](https://github.com/imathis/octopress/wiki/Octopress-Sites)
+* [[Octopress Sites]]
+* [[3rd party plug-ins]]
