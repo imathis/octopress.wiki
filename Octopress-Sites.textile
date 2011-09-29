@@ -40,3 +40,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Frederic Hemberger":http://frederic-hemberger.de - (custom theme) Personal website with articles about web development, Ruby, Node.js, et al. (German)
 - "Jason Morrison":http://jayunit.net/ - programming, startups, blahg.
 - "Franklin Chen":http://franklinchen.com/ - my blog about anything I want to share
+- "Physician Care Direct":http://pcdforphysicians.com/ - Grassroots healthcare reform for physicians
+- "Physician Care Direct for Employers":http://pcdforemployers.com/ - Grassroots healthcare reform for employers
