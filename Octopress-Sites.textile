@@ -42,3 +42,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Franklin Chen":http://franklinchen.com/ - my blog about anything I want to share
 - "Physician Care Direct":http://pcdforphysicians.com/ - Grassroots healthcare reform for physicians
 - "Physician Care Direct for Employers":http://pcdforemployers.com/ - Grassroots healthcare reform for employers
+- "The Chronologist":http://chronologist.com - Software Business & Entrepreneurship
