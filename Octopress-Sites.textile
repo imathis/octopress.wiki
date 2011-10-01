@@ -45,4 +45,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Physician Care Direct for Employers":http://pcdforemployers.com/ - Grassroots healthcare reform for employers
 - "The Chronologist":http://chronologist.com - Software Business & Entrepreneurship
 - "Felipe Cypriano":http://felipecypriano.com - Developer Blog
-- "Kieran Healy":http://kieranhealy.org - Website and blog.
+- "Kieran Healy":http://kieranhealy.org - Website and blog (the latter migrated from WordPress).
