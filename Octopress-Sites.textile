@@ -46,3 +46,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "The Chronologist":http://chronologist.com - Software Business & Entrepreneurship
 - "Felipe Cypriano":http://felipecypriano.com - Developer Blog
 - "Kieran Healy":http://kieranhealy.org - Website and blog (the latter migrated from WordPress).
+- "make.bettermistak.es":http://make.bettermistak.es - Personal blog of B Strand, who is learning Rails and related tech.
