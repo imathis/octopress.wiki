@@ -53,3 +53,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Duling-dulingan":http://si-pepe-ang.heroku.com - personal blog of a Pinoy layabout (Filipino)
 - "redbluemagenta":http://redbluemagenta.com - Technical blog by Christian Paredes.
 - "Algorithm Zoo":http://algorithmzoo.com - Capturing Markets with Code
+- "octoverbs":http://octoverbs.heroku.com - Personal Blog
