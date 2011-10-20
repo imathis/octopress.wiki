@@ -56,3 +56,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "octoverbs":http://octoverbs.heroku.com - Personal Blog
 - "CodeFixes.com":http://www.codefixes.com - Programming and Optimization Blog
 - "Aaron Malone":http://blog.munge.net - personal blog
+- "Das Nerdlabor":http://nerdlabor.de/ - tech blog in german
