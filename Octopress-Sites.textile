@@ -57,3 +57,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "CodeFixes.com":http://www.codefixes.com - Programming and Optimization Blog
 - "Aaron Malone":http://blog.munge.net - personal blog
 - "Das Nerdlabor":http://nerdlabor.de/ - tech blog in german
+- "nerdrug":http://nerdrug.org/ - nerd stuff for nerdness addicted (in italian)
