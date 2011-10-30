@@ -58,3 +58,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Aaron Malone":http://blog.munge.net - personal blog
 - "Das Nerdlabor":http://nerdlabor.de/ - tech blog in german
 - "nerdrug":http://nerdrug.org/ - nerd stuff for nerdness addicted (in italian)
+- "uru.ch":http://www.uru.ch/ - Personal Blog (German/ Deutsch)
