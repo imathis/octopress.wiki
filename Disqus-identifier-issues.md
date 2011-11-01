@@ -12,9 +12,4 @@ was replaced with
 
 Today (November, 1st), I reverted that change so all Disqus comments so far will work again. Please note, that this might break your comment threads for those eleven days, where the patch was applied. Also, if you're already working with the new identifiers and wand to keep them, you'll have to patch your Octopress blog yourself.
 
-I'm very sorry for the inconvenience, but as far as I know, there is no other way to fix this on Disqus' side.
-
-–– [fhemberger](https://github.com/fhemberger)
-
-
-
+We are very sorry for the inconvenience, but as far as we know, there is no other way to fix this on Disqus' side.
