@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- "Kyle Hayes":http://kylehayes.info - Kyle Hayes' personal blog on tech, musings, and life
 - "Brandon Mathis":http://brandonmathis.com (custom theme) - _I passionately blog about design_
 - "Nome do Jogo":http://nomedojogo.com - Carlos Brando's blog
 - "Trucs de Dev":http://trucsdedev.com - programming blog
