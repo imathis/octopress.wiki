@@ -69,3 +69,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Portway Point":http://www.portwaypoint.co.uk - Sharing my solutions to problems
 - "Jake McCrary":http://jakemccrary.com (somewhat custom theme) - software development, mainly Clojure
 - "Prasanna N":http://www.nprasanna.com - Personal Blog
+- "Paradox Designs":http://paradoxdgn.com/blog/2011/11/19/whats-wrong-with-google-talk/ (Completely custom theme) - Designer, dabbler, tinkerer, technocrat
