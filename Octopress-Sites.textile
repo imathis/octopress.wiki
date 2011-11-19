@@ -67,3 +67,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Louis Peng":http://blog.vlpeng.com - ALU personal blog, hack and coffee (zh-tw)
 - "Mark":http://heterodoxic.com - Personal Blog
 - "Portway Point":http://www.portwaypoint.co.uk - Sharing my solutions to problems
+- "Jake McCrary":http://jakemccrary.com (somewhat custom theme) - software development, mainly Clojure
