@@ -1,6 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
-- "FormEnvy":http://formenvy.com - A showcase and critique of beautiful forms
 - "Brandon Mathis":http://brandonmathis.com (custom theme) - _I passionately blog about design_
 - "Nome do Jogo":http://nomedojogo.com - Carlos Brando's blog
 - "Trucs de Dev":http://trucsdedev.com - programming blog
@@ -73,3 +72,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Paradox Designs":http://paradoxdgn.com/blog/2011/11/19/whats-wrong-with-google-talk/ (Completely custom theme) - Designer, dabbler, tinkerer, technocrat
 - "Kindle Pyre":http://www.kindlepyre.com - Website following the successes and failures of the Kindle Fire.
 - "Bindiry's Blog":http://blog.junnan.org - Personal Blog (China)
+- "FormEnvy":http://formenvy.com - A showcase and critique of beautiful forms
