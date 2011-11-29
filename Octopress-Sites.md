@@ -74,3 +74,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Bindiry's Blog":http://blog.junnan.org - Personal Blog (China)
 - "FormEnvy":http://formenvy.com - A showcase and critique of beautiful forms
 - "Steve Tendon":http://tendon.net - My personal vanity page as a software "management consultant"... (After 13 years with a single "Some day, something will happen here" line, Octopress finally made me add some content to that domain. Thanks, Octopress!)
+- "Oscar Del Ben":http://oscardelben.com/ - Programming blog.
