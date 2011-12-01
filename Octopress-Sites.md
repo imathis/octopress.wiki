@@ -76,4 +76,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Steve Tendon":http://tendon.net - My personal vanity page as a software "management consultant"... (After 13 years with a single "Some day, something will happen here" line, Octopress finally made me add some content to that domain. Thanks, Octopress!)
 - "Fancyoung's Blog":http://fancyoung.com - Personal Blog(zh-CN)
 - "Kevin Ridgway":http://kevinridgway.com - Personal Blog
-- 'cafe.code":http://brian.rarevisions.net - Brian Mathiyakom's personal blog
+- "cafe.code":http://brian.rarevisions.net - Brian Mathiyakom's personal blog
