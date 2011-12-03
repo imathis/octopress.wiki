@@ -78,3 +78,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Kevin Ridgway":http://kevinridgway.com - Personal Blog
 - "cafe.code":http://brian.rarevisions.net - Brian Mathiyakom's personal blog
 - "shapeshed":http://shapeshed.com/ 
+- "My Musings":http://www.saewitz.com - (Custom Theme) Daniel Saewitz's Musings
