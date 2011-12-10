@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- "Mario Visic":http://www.mariovisic.com/ - Rails / personal blog
 - "Brandon Mathis":http://brandonmathis.com (custom theme) - _I passionately blog about design_
 - "Nome do Jogo":http://nomedojogo.com - Carlos Brando's blog
 - "Trucs de Dev":http://trucsdedev.com - programming blog
