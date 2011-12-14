@@ -86,3 +86,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Bigdinosaur Blog":http://blog.bigdinosaur.org/ - Personal blog, with talk about Nginx and Ubuntu and things (including specifics about Octopress on Nginx)
 - "John Costanzo":http://jcwebconcepts.net/ - Custom Web Developments
 - "ZelluX":http://blog.yxwang.me - Tech Blog, in Chinese
+- "125px":http://125px.com - Personal blog, photography and computer stuff.
