@@ -87,3 +87,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "John Costanzo":http://jcwebconcepts.net/ - Custom Web Developments
 - "ZelluX":http://blog.yxwang.me - Tech Blog, in Chinese
 - "125px":http://125px.com - Personal blog, photography and computer stuff.
+- "DotNetSurfers":http://www.dotnetsurfers.com - Personal Site, Blog.
