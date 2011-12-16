@@ -89,3 +89,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "125px":http://125px.com - Personal blog, photography and computer stuff.
 - "DotNetSurfers":http://www.dotnetsurfers.com - Personal Site, Blog.
 - "Neer Sighted":http://stuff.neer.fizzcraft.com - Development blog and Portfolio
+- "Alessandro Vermeulen":http://alessandrovermeulen.me - Development, Photography blog and CV.
