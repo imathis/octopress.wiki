@@ -91,3 +91,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Neer Sighted":http://stuff.neer.fizzcraft.com - Development blog and Portfolio
 - "Alessandro Vermeulen":http://alessandrovermeulen.me - Development, Photography blog and CV.
 - "I am Agassi":http://yuzhuohui.info/ - personal blog
+- "Limbo Avenue":http://manuelgrabowski.de/ - Personal Blog
