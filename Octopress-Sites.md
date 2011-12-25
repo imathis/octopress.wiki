@@ -93,3 +93,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "I am Agassi":http://yuzhuohui.info/ - personal blog
 - "Limbo Avenue":http://manuelgrabowski.de/ - Personal Blog
 - "Tom Hoover":http://tomhoover.net/ - personal blog
+- "Uğur Özyılmazel":http://vigodome.com - Personal and Development blog
