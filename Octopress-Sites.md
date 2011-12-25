@@ -95,3 +95,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Tom Hoover":http://tomhoover.net/ - personal blog
 - "Uğur Özyılmazel":http://vigodome.com - Personal and Development blog
 - "Ahmet AYGÜN":http://blog.ahmetaygun.net - Blog
+- "Cihan Okyay":http://cihanokyay.com - Personal Blog
