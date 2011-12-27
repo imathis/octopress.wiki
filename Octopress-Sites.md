@@ -96,4 +96,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Uğur Özyılmazel":http://vigodome.com - Personal and Development blog
 - "Ahmet AYGÜN":http://blog.ahmetaygun.net - Blog
 - "Cihan Okyay":http://cihanokyay.com - Personal Blog
-- "felix.tl Octopress blog":http://felix.tl/ - Personal Blog
+- "felix.tl Octopress blog":http://felix.tl/ - Personal/Tech Blog
