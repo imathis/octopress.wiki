@@ -38,7 +38,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "PolicyStat's Dev Blog":http://devblog.policystat.com - Company engineering blog, minor color tweaks
 - "In Defiance of Titles":http://jazzslider.org - Personal blog of Adam Jensen, web manager and jazz trombonist
 - "./victor.sh":http://victor.sh and "Principia Programmatica":http://principia.info - Development blogs by Victor Jalencas, successfully migrated from Mephisto
-- "Dean Perry":http://deanperry.me - Personal blog about tech and web design with custom design
 - "Frederic Hemberger":http://frederic-hemberger.de - (custom theme) Personal website with articles about web development, Ruby, Node.js, et al. (German)
 - "Jason Morrison":http://jayunit.net/ - programming, startups, blahg.
 - "Franklin Chen":http://franklinchen.com/ - my blog about anything I want to share
