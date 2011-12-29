@@ -97,3 +97,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Ahmet AYGÜN":http://blog.ahmetaygun.net - Blog
 - "Cihan Okyay":http://cihanokyay.com - Personal Blog
 - "felix.tl Octopress blog":http://felix.tl/ - Personal/Tech Blog
+- "Davander Mobile Corporation":http://mobile.davander.com - iOS app developer site
