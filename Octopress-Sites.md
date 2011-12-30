@@ -18,7 +18,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Frederic Cambus":http://www.cambus.net/ - personal blog
 - "Sam who?":http://www.samwho.co.uk/ - personal blog
 - "Josh Comer":http://jjcomer.github.com/ - personal blog
-- "I Think in Code":http://ithinkinco.de/ - Programming/Tech Blog
+- "C0deMaver1ck":http://C0deMaver1ck.github.com/ - personal blog
 - "Zach Denton":http://zacharydenton.com/
 - "Steve Iannopollo":http://iannopollo.com
 - "Mark Nichols":http://zanshin.net - "(source)":https://github.com/zan5hin/octopress/tree/source - mild thematic changes, AWS plugin
