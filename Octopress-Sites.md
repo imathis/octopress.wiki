@@ -100,3 +100,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "gzruby - The Guangzhou Ruby User Group":http://gzruby.org - blog for our ruby group
 - Dilantha Redux: http://dilantha.info/ - personal/tech blog 
 - Aron Cedercrantz: http://aron.cedercrantz.com/ - personal/tech (custom theme)
+- Nerdcode: http://camdez.github.com - coding blog
