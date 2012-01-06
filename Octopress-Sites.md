@@ -101,3 +101,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - Dilantha Redux: http://dilantha.info/ - personal/tech blog 
 - Aron Cedercrantz: http://aron.cedercrantz.com/ - personal/tech (custom theme)
 - Nerdcode: http://camdez.github.com - coding blog
+- ErikDaRed: http://erikdared.com - Erik Nelson's personal blog
