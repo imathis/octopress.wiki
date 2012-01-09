@@ -21,7 +21,8 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "C0deMaver1ck":http://C0deMaver1ck.github.com/ - personal blog
 - "Zach Denton":http://zacharydenton.com/
 - "Steve Iannopollo":http://iannopollo.com
-- "Mark Nichols":http://zanshin.net - "(source)":https://github.com/zan5hin/octopress/tree/source - mild thematic changes, AWS plugin
+- "Mark Nichols":http://zanshin.net - mildly curated nerdy site
+- "Mark Nichols":http://cello.zanshin.net - web log about an adult learning to play the violoncello
 - "Ted Kulp":http://tedkulp.com - tech/photo blog
 - "Mark Szymanski":http://mrminimalist.net/ - My personal blog about programming and anything else I want to write about
 - "0x5f3759df":http://0x5f3759df.org/ - Specialised optimization blog. (Maintained by Chris Miller)
