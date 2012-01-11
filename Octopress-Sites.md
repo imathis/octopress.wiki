@@ -104,3 +104,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - Nerdcode: http://camdez.github.com - coding blog
 - ErikDaRed: http://erikdared.com - Erik Nelson's personal blog
 - "Boguste Hameyie": http://bhameyie.com - Boguste Hameyie's personal blog
+- "the candler blog": http://www.candlerblog.com - A film theory and criticism (and other stuff) site by Jonathan Poritsky.
