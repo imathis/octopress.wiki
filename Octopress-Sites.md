@@ -109,3 +109,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Stellar Chariot": http://stellarchariot.com/ - Arun Neelakandan's personal blog
 - "m.igrs.jp": http://m.igrs.jp/ - Masato Igarashi's Personal/Tech Blog in Japanese
 - "Nathan Manzi does things with computers": http://nmanzi.com/ - Nathan Manzi's personal blog
+- "Mike Fowler": http://mikefowler.me/ - Development and Personal blog
