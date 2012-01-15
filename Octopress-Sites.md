@@ -106,3 +106,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Boguste Hameyie": http://bhameyie.com - Boguste Hameyie's personal blog
 - "the candler blog": http://www.candlerblog.com - A film theory and criticism (and other stuff) site by Jonathan Poritsky.
 - "Alessandro Melandri": http://alessandro.melandri.net/ - Personal Blog
+- "Stellar Chariot": http://stellarchariot.com/ - Arun Neelakandan's personal blog
