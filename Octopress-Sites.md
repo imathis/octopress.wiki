@@ -111,3 +111,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Nathan Manzi does things with computers": http://nmanzi.com/ - Nathan Manzi's personal blog
 - "Mike Fowler": http://mikefowler.me/ - Development and Personal blog
 - "Taybin Rutkin": http://tayb.in - Engineering and Personal blog
+- "OJ Reeves": http://buffered.io/ - Software, development, tutorials and other tech stuff
