@@ -117,3 +117,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Moirae Software:" http://MoiraeSoftware.com - Software, development, F# and coding blog
 - "White Feather Astrology": http://whitefeatherastrology.com - my Astrology blog (blog colours based on solarized)
 - "joet3ch": http://joet3ch.com - code stuff
+- "JJAppCo": http://jjapp.co - company blog
+- "superjessi.com": http://superjessi.com - coding blog and articles
