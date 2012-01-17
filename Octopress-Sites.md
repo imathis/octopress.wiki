@@ -115,3 +115,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "~❧~":http://bcomnes.github.com - Bret Comnes's Bio and Blog
 - "hSATAC": http://blog.hsatac.net/ - hSATAC's Blog (Traditional Chinese)
 - "Moirae Software:" http://MoiraeSoftware.com - Software, development, F# and coding blog
+- "White Feather Astrology": http://whitefeatherastrology.com - my Astrology blog (blog colours based on solarized)
