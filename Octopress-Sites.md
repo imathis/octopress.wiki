@@ -3,6 +3,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Mario Visic":http://www.mariovisic.com/ - Rails / personal blog
 - "Brandon Mathis":http://brandonmathis.com (custom theme) - _I passionately blog about design_
 - "Matt Harrison":http://hairysun.com/ - Python, eBooks, emacs
+- "yagnesh raghava":http://yagnesh.org - personal blog/site boring stuff
 - "Nome do Jogo":http://nomedojogo.com - Carlos Brando's blog
 - "Trucs de Dev":http://trucsdedev.com - programming blog
 - "Duff OMelia":http://duffomelia.com
