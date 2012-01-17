@@ -113,3 +113,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Taybin Rutkin": http://tayb.in - Engineering and Personal blog
 - "OJ Reeves": http://buffered.io/ - Software, development, tutorials and other tech stuff
 - "~❧~":http://bcomnes.github.com - Bret Comnes's Bio and Blog
+- "hSATAC": http://blog.hsatac.net/ - hSATAC's Blog (Traditional Chinese)
