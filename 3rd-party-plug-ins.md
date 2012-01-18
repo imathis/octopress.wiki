@@ -4,3 +4,4 @@ You have written a plug in for Octopress? Let us know!
 - [Stackoverflow flair aside](https://github.com/viggiosoft/stackoverflow-octopress) - Simple plug-in to add the stack overflow flair in the blog aside
 - [Readability](https://github.com/kevinSuttle/Readability-Octopress-Plugin) - Readability support for Octopress
 - [paper.li headlines widget](https://github.com/rajeshpg/octopress-paperli) - Plugin to embed a [paper.li](http://paper.li) widget in the sidebar.  
+- [Gravatar](https://github.com/joet3ch/gravatar-octopress) - Plugin to embed your Gravatar in the sidebar.
