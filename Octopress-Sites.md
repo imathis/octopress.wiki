@@ -121,3 +121,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "joet3ch": http://joet3ch.com - code stuff
 - "JJAppCo": http://jjapp.co - company blog
 - "superjessi.com": http://superjessi.com - coding blog and articles
+- "Am Blog": http://amblog.heroku.com/ - Bloggings of a girl learning to code
