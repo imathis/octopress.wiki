@@ -123,3 +123,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "superjessi.com": http://superjessi.com - coding blog and articles
 - "Am Blog": http://amblog.heroku.com/ - Bloggings of a girl learning to code
 - "Vitor Pellegrino" : http://vitorpellegrino.com - Personal/Tech blog and other random geek stuff
+- "帐前卒专栏" : http://chillyc.info - Personal/Tech blog
