@@ -125,3 +125,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Vitor Pellegrino" : http://vitorpellegrino.com - Personal/Tech blog and other random geek stuff
 - "帐前卒专栏" : http://chillyc.info - Personal/Tech blog
 - "T.I.D": http://tokkonopapa.github.com - Technologies Inspire Design
+- "論盡蛋": http://peterwongpp.com - Personal/Tech blog and sharing of my life ;)
