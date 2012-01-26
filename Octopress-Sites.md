@@ -128,3 +128,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "論盡蛋": http://peterwongpp.com - Personal/Tech blog and sharing of my life ;)
 - "Paolo Perego": http://thesp0nge.com - Application security, ruby, and funny stuff
 - "Prithvi Raj": http://vprithvi.com - Personal blog
+- "Ethan Turkeltaub": http://ethan.heroku.com - Personal blog
