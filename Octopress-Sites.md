@@ -130,3 +130,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Prithvi Raj": http://vprithvi.com - Personal blog
 - "Ethan Turkeltaub": http://ethan.heroku.com - Personal blog
 - "Giuseppe Ragusa": http://gragusa.org - Personal
+- "EmacsMovies": http://emacsmovies.org - Emacs tutorial screencast blog. 
