@@ -34,7 +34,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Artem Dudarev":http://dudarev.com/blog - personal blog
 - "Marc's Blog":http://blog.marc-seeger.de - personal tech blog
 - "Linux Radio":http://www.linux.fm - An online radio broadcasting the Linux kernel!
-- "yeevgen.github.com":http://yeevgen.github.com/ - blog by Yevgeniy A. Viktorov
+- "Yevgenko":http://yevgenko.me/ - blog by Yevgeniy A. Viktorov
 - "yourcodeismyhell.com":http://yourcodeismyhell.com - A collection of funny coding stories.
 - "Yodiaditya Researcher":http://www.yodi.me - Build apps with Python, NodeJS, Ruby & many great tools!
 - "Connor Montgomery":http://cnnr.me/b - (custom theme) blog by Connor Montgomery
