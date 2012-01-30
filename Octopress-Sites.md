@@ -144,3 +144,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "The Joy of Hack": http://aijazansari.com - Technology, Photography, Fitness, and other stuff for people who like to make things.
 - "Derek Barber": http://derekbarber.ca - Technology/Development/Personal Blog
 - "Franco Mariluis": http://fmariluis.com.ar - Personal blog
+- "citizen428.blog()": http://citizen428.net - Software development, news and politics
