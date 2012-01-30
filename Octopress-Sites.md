@@ -139,3 +139,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Zachary Weston Lewis": http://zacharylew.is/ - Personal/Game Development/UI/UX/Flash/Scaleform
 - "Adventures in Front-End Development": http://rmurphey.com
 - "Toura Mulberry": http://mulberry.toura.com
+- "Abhinav": http://posts.abhinavrastogi.com - Personal (_1 day old_) blog
