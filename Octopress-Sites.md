@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- "Walking Smarts":http://blog.walkingsmarts.com/ - Programming blog
 - "Zounds of Joes":http://www.zoundsofjoes.com/ - Technical/Everything Else/Community blog
 - "Mario Visic":http://www.mariovisic.com/ - Rails / personal blog
 - "Brandon Mathis":http://brandonmathis.com (custom theme) - _I passionately blog about design_
