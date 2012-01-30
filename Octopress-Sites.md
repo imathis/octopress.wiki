@@ -136,3 +136,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "David Jack Wange Olrik": http://david.olrik.dk - Technology/Development/Entrepreneur/Personal blog.
 - "Matt Gemmell": http://mattgemmell.com - Design, Development and User Experience articles (amongst other topics).
 - "Zachary Weston Lewis": http://zacharylew.is/ - Personal/Game Development/UI/UX/Flash/Scaleform
+- "Adventures in Front-End Development": http://rmurphey.com
+- "Toura Mulberry": http://mulberry.toura.com
