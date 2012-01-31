@@ -149,3 +149,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Preliminary Inventory of Digital Collections": http://jronallo.github.com/ - Digital Libraries
 - "Ludicrous Software": http://www.ludicroussoftware.com/ - Mobile software development
 - "Zespia" : http://zespia.tw/ - Personal blog
+- "Agirei" : http://pzol.agirei.com - Blog about Agile, Ruby and Software Craftmanship
