@@ -148,3 +148,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Astralbodies' Blog": http://astralbodies.net - Ramblings of a geek; iOS/Java/Android development, other crap from my brain
 - "Preliminary Inventory of Digital Collections": http://jronallo.github.com/ - Digital Libraries
 - "Ludicrous Software": http://www.ludicroussoftware.com/ - Mobile software development
+- "Zespia" : http://zespia.tw/ - Personal blog
