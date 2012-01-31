@@ -146,3 +146,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - "Franco Mariluis": http://fmariluis.com.ar - Personal blog
 - "citizen428.blog()": http://citizen428.net - Software development, news and politics
 - "Astralbodies' Blog": http://astralbodies.net - Ramblings of a geek; iOS/Java/Android development, other crap from my brain
+- "Preliminary Inventory of Digital Collections": http://jronallo.github.com/ - Digital Libraries
