@@ -154,3 +154,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Botanic Organic](http://botanicorganic.com) - Natural Skincare e-commerce site (and blog)
 - [Lucifr](http://lucifr.com) - Personal blog (in Chinese) reviewing mac softwares and other stuff. (_theme customized_)
 - [Газета «Шум»](http://first.gazeta-shum.ru) - Archive of a local russian webzine (customized a bit to add categories to the sidebar)
+- [P. F. Hawkins' Dot-Com](http://pfhawkins.com) - Personal blog, emphasis on writing and stories
