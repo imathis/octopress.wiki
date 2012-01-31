@@ -1,154 +1,154 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
-- "Walking Smarts":http://blog.walkingsmarts.com/ - OSX/iOS Programming blog
-- "Zounds of Joes":http://www.zoundsofjoes.com/ - Technical/Everything Else/Community blog
-- "Mario Visic":http://www.mariovisic.com/ - Rails / personal blog
-- "Brandon Mathis":http://brandonmathis.com (custom theme) - _I passionately blog about design_
-- "Matt Harrison":http://hairysun.com/ - Python, eBooks, emacs
-- "yagnesh raghava":http://yagnesh.org - personal blog/site boring stuff
-- "Nome do Jogo":http://nomedojogo.com - Carlos Brando's blog
-- "Trucs de Dev":http://trucsdedev.com - programming blog
-- "Duff OMelia":http://duffomelia.com
-- "The Rails Rumble Blog":http://blog.railsrumble.com (custom theme)
-- "blog.skaiciuokim.lt":http://blog.skaiciuokim.lt (custom theme) - blog in Lithuanian for budget tracking application
-- "Depth-First":http://depth-first.com - Cheminformatics, Ruby/Rails, JavaScript
-- "SciRuby":http://sciruby.com - The SciRuby Project: Tools for Scientific Computing in Ruby
-- "Telenet Networks":http://www.telenet.com.au
-- "Luke Armstrong":http://lukearmstrong.co.uk/
-- "Chris Sims":http://chrissims.org/ - personal blog
-- "Nathan Williams":http://nathanewilliams.com/ - personal blog
-- "Kenny Meyer":http://kennym.github.com/ - personal blog
-- "Dan Higham":http://high.am/ - personal blog
-- "Frederic Cambus":http://www.cambus.net/ - personal blog
-- "Sam who?":http://www.samwho.co.uk/ - personal blog
-- "Josh Comer":http://jjcomer.github.com/ - personal blog
-- "C0deMaver1ck":http://C0deMaver1ck.github.com/ - personal blog
-- "Zach Denton":http://zacharydenton.com/
-- "Steve Iannopollo":http://iannopollo.com
-- "Mark Nichols":http://zanshin.net - mildly curated nerdy site
-- "Mark Nichols":http://cello.zanshin.net - web log about an adult learning to play the violoncello
-- "Ted Kulp":http://tedkulp.com - tech/photo blog
-- "Mark Szymanski":http://mrminimalist.net/ - My personal blog about programming and anything else I want to write about
-- "0x5f3759df":http://0x5f3759df.org/ - Specialised optimization blog. (Maintained by Chris Miller)
-- "Chuck Norris":http://nserror.github.com/Chuck-Norris/ - Needs no explanation. (Slightly hacked up theme; it's a good example of how you can (ab)use Octopress' default styling to create attractive pages for small projects).
-- "Balint Erdi":http://balinterdi.github.com - personal tech blog
-- "Artem Dudarev":http://dudarev.com/blog - personal blog
-- "Marc's Blog":http://blog.marc-seeger.de - personal tech blog
-- "Linux Radio":http://www.linux.fm - An online radio broadcasting the Linux kernel!
-- "Yevgenko":http://yevgenko.me/ - blog by Yevgeniy A. Viktorov
-- "yourcodeismyhell.com":http://yourcodeismyhell.com - A collection of funny coding stories.
-- "Yodiaditya Researcher":http://www.yodi.me - Build apps with Python, NodeJS, Ruby & many great tools!
-- "Connor Montgomery":http://cnnr.me/b - (custom theme) blog by Connor Montgomery
-- "Practice Over Theory":http://practiceovertheory.com - mild theme and typographic changes.
-- "PolicyStat's Dev Blog":http://devblog.policystat.com - Company engineering blog, minor color tweaks
-- "In Defiance of Titles":http://jazzslider.org - Personal blog of Adam Jensen, web manager and jazz trombonist
-- "./victor.sh":http://victor.sh and "Principia Programmatica":http://principia.info - Development blogs by Victor Jalencas, successfully migrated from Mephisto
-- "Frederic Hemberger":http://frederic-hemberger.de - (custom theme) Personal website with articles about web development, Ruby, Node.js, et al. (German)
-- "Jason Morrison":http://jayunit.net/ - programming, startups, blahg.
-- "Franklin Chen":http://franklinchen.com/ - my blog about anything I want to share
-- "Physician Care Direct":http://pcdforphysicians.com/ - Grassroots healthcare reform for physicians
-- "Physician Care Direct for Employers":http://pcdforemployers.com/ - Grassroots healthcare reform for employers
-- "The Chronologist":http://chronologist.com - Software Business & Entrepreneurship
-- "Felipe Cypriano":http://felipecypriano.com - Developer Blog
-- "Kieran Healy":http://kieranhealy.org - Website and blog (the latter migrated from WordPress).
-- "make.bettermistak.es":http://make.bettermistak.es - Personal blog of B Strand, who is learning Rails and related tech.
-- "Brandon E Mathis":http://blog.brandonmathis.me - Ruby, Apps, and shortbash/vim stuff that will make your life easier.
-- "Mel Riffe":http://melriffe.github.com/ - personal blog about stuff
-- "James Gifford":http://blog.jamesrgifford.com - personal bloggy thingy.
-- "Duling-dulingan":http://si-pepe-ang.heroku.com - personal blog of a Pinoy layabout (Filipino)
-- "redbluemagenta":http://redbluemagenta.com - Technical blog by Christian Paredes.
-- "Algorithm Zoo":http://algorithmzoo.com - Capturing Markets with Code
-- "octoverbs":http://octoverbs.heroku.com - Personal Blog
-- "CodeFixes.com":http://www.codefixes.com - Programming and Optimization Blog
-- "Aaron Malone":http://blog.munge.net - personal blog
-- "Das Nerdlabor":http://nerdlabor.de/ - tech blog in german
-- "nerdrug":http://nerdrug.org/ - nerd stuff for nerdness addicted (in italian)
-- "uru.ch":http://www.uru.ch/ - Personal Blog (German/ Deutsch)
-- "Brandon Invergo":http://brandon.invergo.net - biology, programming and music (oh my)
-- "WebSymphony":http://websymphony.net - Ruby, Rails, Javascript and Web Development in general.
-- "Kyle Hayes":http://kylehayes.info - Kyle Hayes' personal blog on tech, musings, and life
-- "Koolistov":http://www.koolistov.net - Website with blog for iOS development company
-- "Karthik Hariharan":http://hkarthik.me - Thoughts on Software Development
-- "Louis Peng":http://blog.vlpeng.com - ALU personal blog, hack and coffee (zh-tw)
-- "Mark":http://heterodoxic.com - Personal Blog
-- "Portway Point":http://www.portwaypoint.co.uk - Sharing my solutions to problems
-- "Jake McCrary":http://jakemccrary.com (somewhat custom theme) - software development, mainly Clojure
-- "Prasanna N":http://www.nprasanna.com - Personal Blog
-- "Paradox Designs":http://paradoxdgn.com/blog/2011/11/19/whats-wrong-with-google-talk/ (Completely custom theme) - Designer, dabbler, tinkerer, technocrat
-- "Kindle Pyre":http://www.kindlepyre.com - Website following the successes and failures of the Kindle Fire.
-- "Bindiry's Blog":http://blog.junnan.org - Personal Blog (China)
-- "FormEnvy":http://formenvy.com - A showcase and critique of beautiful forms
-- "Steve Tendon":http://tendon.net - My personal vanity page as a software "management consultant"... (After 13 years with a single "Some day, something will happen here" line, Octopress finally made me add some content to that domain. Thanks, Octopress!)
-- "Fancyoung's Blog":http://fancyoung.com ("source":https://github.com/fancyoung/fancyoung.github.com) --- Personal Chinese Blog
-- "Kevin Ridgway":http://kevinridgway.com - Personal Blog
-- "cafe.code":http://brian.rarevisions.net - Brian Mathiyakom's personal blog
-- "shapeshed":http://shapeshed.com/ 
-- "My Musings":http://www.saewitz.com - (Custom Theme) Daniel Saewitz's Musings
-- "Rodrigo Flores's Corner": http://blog.rlmflores.me/
-- "Gilles Fabio":http://gillesfabio.com - Gilles Fabio's personal website
-- "Sajith's Musings":http://sajithdilshan.github.com/ - Sajith Dilshan's personal blog
-- "Bigdinosaur Blog":http://blog.bigdinosaur.org/ - Personal blog, with talk about Nginx and Ubuntu and things (including specifics about Octopress on Nginx)
-- "John Costanzo":http://jcwebconcepts.net/ - Custom Web Developments
-- "ZelluX":http://blog.yxwang.me - Tech Blog, in Chinese
-- "125px":http://125px.com - Personal blog, photography and computer stuff.
-- "DotNetSurfers":http://www.dotnetsurfers.com - Personal Site, Blog.
-- "Neer Sighted":http://stuff.neer.fizzcraft.com - Development blog and Portfolio
-- "Alessandro Vermeulen":http://alessandrovermeulen.me - Development, Photography blog and CV.
-- "I am Agassi":http://yuzhuohui.info/ - personal blog
-- "Limbo Avenue":http://manuelgrabowski.de/ - Personal Blog
-- "Tom Hoover":http://tomhoover.net/ - personal blog
-- "Uğur Özyılmazel":http://vigodome.com - Personal and Development blog
-- "Ahmet AYGÜN":http://blog.ahmetaygun.net - Blog
-- "Cihan Okyay":http://cihanokyay.com - Personal Blog
-- "felix.tl Octopress blog":http://felix.tl/ - Personal/Tech Blog
-- "Davander Mobile Corporation":http://mobile.davander.com - iOS app developer site
-- "gzruby - The Guangzhou Ruby User Group":http://gzruby.org - blog for our ruby group
-- Dilantha Redux: http://dilantha.info/ - personal/tech blog 
-- Aron Cedercrantz: http://aron.cedercrantz.com/ - personal/tech (custom theme)
-- Nerdcode: http://camdez.github.com - coding blog
-- ErikDaRed: http://erikdared.com - Erik Nelson's personal blog
-- "Boguste Hameyie": http://bhameyie.com - Boguste Hameyie's personal blog
-- "the candler blog": http://www.candlerblog.com - A film theory and criticism (and other stuff) site by Jonathan Poritsky.
-- "Alessandro Melandri": http://alessandro.melandri.net/ - Personal Blog
-- "Stellar Chariot": http://stellarchariot.com/ - Arun Neelakandan's personal blog
-- "m.igrs.jp": http://m.igrs.jp/ - Masato Igarashi's Personal/Tech Blog in Japanese
-- "Nathan Manzi does things with computers": http://nmanzi.com/ - Nathan Manzi's personal blog
-- "Mike Fowler": http://mikefowler.me/ - Development and Personal blog
-- "Taybin Rutkin": http://tayb.in - Engineering and Personal blog
-- "OJ Reeves": http://buffered.io/ - Software, development, tutorials and other tech stuff
-- "~Δ~":http://bcomnes.github.com - Bret Comnes's Bio and Blog
-- "hSATAC": http://blog.hsatac.net/ - hSATAC's Blog (Traditional Chinese)
-- "Moirae Software:" http://MoiraeSoftware.com - Software, development, F# and coding blog
-- "White Feather Astrology": http://whitefeatherastrology.com - my Astrology blog (blog colours based on solarized)
-- "joet3ch": http://joet3ch.com - code stuff
-- "JJAppCo": http://jjapp.co - company blog
-- "superjessi.com": http://superjessi.com - coding blog and articles
-- "Am Blog": http://amblog.heroku.com/ - Bloggings of a girl learning to code
-- "Vitor Pellegrino" : http://vitorpellegrino.com - Personal/Tech blog and other random geek stuff
-- "帐前卒专栏" : http://chillyc.info - Personal/Tech blog
-- "T.I.D": http://tokkonopapa.github.com - Technologies Inspire Design
-- "論盡蛋": http://peterwongpp.com - Personal/Tech blog and sharing of my life ;)
-- "Paolo Perego": http://thesp0nge.com - Application security, ruby, and funny stuff
-- "Prithvi Raj": http://vprithvi.com - Personal blog
-- "Ethan Turkeltaub": http://ethan.heroku.com - Personal blog
-- "Giuseppe Ragusa": http://gragusa.org - Personal
-- "EmacsMovies": http://emacsmovies.org - Emacs tutorial screencast blog. 
-- "Scott W. Bradley": http://scottwb.com - Personal/Tech/Code blog.
-- "David Jack Wange Olrik": http://david.olrik.dk - Technology/Development/Entrepreneur/Personal blog.
-- "Matt Gemmell": http://mattgemmell.com - Design, Development and User Experience articles (amongst other topics).
-- "Zachary Weston Lewis": http://zacharylew.is/ - Personal/Game Development/UI/UX/Flash/Scaleform
-- "Adventures in Front-End Development": http://rmurphey.com
-- "Toura Mulberry": http://mulberry.toura.com
-- "Abhinav": http://posts.abhinavrastogi.com - Personal (_1 day old_) blog
-- "Mike Keith - Ziggurat": http://ziggurat.co.nz - iOS/OSX development
-- "The Joy of Hack": http://aijazansari.com - Technology, Photography, Fitness, and other stuff for people who like to make things.
-- "Derek Barber": http://derekbarber.ca - Technology/Development/Personal Blog
-- "Franco Mariluis": http://fmariluis.com.ar - Personal blog
-- "citizen428.blog()": http://citizen428.net - Software development, news and politics
-- "Astralbodies' Blog": http://astralbodies.net - Ramblings of a geek; iOS/Java/Android development, other crap from my brain
-- "Preliminary Inventory of Digital Collections": http://jronallo.github.com/ - Digital Libraries
-- "Ludicrous Software": http://www.ludicroussoftware.com/ - Mobile software development
-- "Zespia" : http://zespia.tw/ - Personal blog
-- "Agirei" : http://pzol.agirei.com - Blog about Agile, Ruby and Software Craftmanship
-- "Jim Pravetz": http://jimpravetz.com - Technology/Development/Personal Blog
-- "Botanic Organic": http://botanicorganic.com - Natural Skincare e-commerce site (and blog)
+- [Walking Smarts](http://blog.walkingsmarts.com/) - OSX/iOS Programming blog
+- [Zounds of Joes](http://www.zoundsofjoes.com/) - Technical/Everything Else/Community blog
+- [Mario Visic](http://www.mariovisic.com/) - Rails / personal blog
+- [Brandon Mathis](http://brandonmathis.com) - (custom theme) - _I passionately blog about design_
+- [Matt Harrison](http://hairysun.com/) - Python, eBooks, emacs
+- [yagnesh raghava](http://yagnesh.org) - personal blog/site boring stuff
+- [Nome do Jogo](http://nomedojogo.com) - Carlos Brando's blog
+- [Trucs de Dev](http://trucsdedev.com) - programming blog
+- [Duff OMelia](http://duffomelia.com)
+- [The Rails Rumble Blog](http://blog.railsrumble.com) (custom theme)
+- [blog.skaiciuokim.lt](http://blog.skaiciuokim.lt) (custom theme) - blog in Lithuanian for budget tracking application
+- [Depth-First](http://depth-first.com) - Cheminformatics, Ruby/Rails, JavaScript
+- [SciRuby](http://sciruby.com) - The SciRuby Project: Tools for Scientific Computing in Ruby
+- [Telenet Networks](http://www.telenet.com.au)
+- [Luke Armstrong](http://lukearmstrong.co.uk/)
+- [Chris Sims](http://chrissims.org/) - personal blog
+- [Nathan Williams](http://nathanewilliams.com/) - personal blog
+- [Kenny Meyer](http://kennym.github.com/) - personal blog
+- [Dan Higham](http://high.am/) - personal blog
+- [Frederic Cambus](http://www.cambus.net/) - personal blog
+- [Sam who?](http://www.samwho.co.uk/) - personal blog
+- [Josh Comer](http://jjcomer.github.com/) - personal blog
+- [C0deMaver1ck](http://C0deMaver1ck.github.com/) - personal blog
+- [Zach Denton](http://zacharydenton.com/)
+- [Steve Iannopollo](http://iannopollo.com)
+- [Mark Nichols](http://zanshin.net) - mildly curated nerdy site
+- [Mark Nichols](http://cello.zanshin.net) - web log about an adult learning to play the violoncello
+- [Ted Kulp](http://tedkulp.com) - tech/photo blog
+- [Mark Szymanski](http://mrminimalist.net/) - My personal blog about programming and anything else I want to write about
+- [0x5f3759df](http://0x5f3759df.org/) - Specialised optimization blog. (Maintained by Chris Miller)
+- [Chuck Norris](http://nserror.github.com/Chuck-Norris/) - Needs no explanation. (Slightly hacked up theme; it's a good example of how you can (ab)use Octopress' default styling to create attractive pages for small projects).
+- [Balint Erdi](http://balinterdi.github.com) - personal tech blog
+- [Artem Dudarev](http://dudarev.com/blog) - personal blog
+- [Marc's Blog](http://blog.marc-seeger.de) - personal tech blog
+- [Linux Radio](http://www.linux.fm) - An online radio broadcasting the Linux kernel!
+- [Yevgenko](http://yevgenko.me/) - blog by Yevgeniy A. Viktorov
+- [yourcodeismyhell.com](http://yourcodeismyhell.com) - A collection of funny coding stories.
+- [Yodiaditya Researcher](http://www.yodi.me) - Build apps with Python, NodeJS, Ruby & many great tools!
+- [Connor Montgomery](http://cnnr.me/b) - (custom theme) blog by Connor Montgomery
+- [Practice Over Theory](http://practiceovertheory.com) - mild theme and typographic changes.
+- [PolicyStat's Dev Blog](http://devblog.policystat.com) - Company engineering blog, minor color tweaks
+- [In Defiance of Titles](http://jazzslider.org) - Personal blog of Adam Jensen, web manager and jazz trombonist
+- [./victor.sh](http://victor.sh) and [Principia Programmatica](http://principia.info) - Development blogs by Victor Jalencas, successfully migrated from Mephisto
+- [Frederic Hemberger](http://frederic-hemberger.de) - (custom theme) Personal website with articles about web development, Ruby, Node.js, et al. (German)
+- [Jason Morrison](http://jayunit.net/) - programming, startups, blahg.
+- [Franklin Chen](http://franklinchen.com/) - my blog about anything I want to share
+- [Physician Care Direct](http://pcdforphysicians.com/) - Grassroots healthcare reform for physicians
+- [Physician Care Direct for Employers](http://pcdforemployers.com/) - Grassroots healthcare reform for employers
+- [The Chronologist](http://chronologist.com) - Software Business & Entrepreneurship
+- [Felipe Cypriano](http://felipecypriano.com) - Developer Blog
+- [Kieran Healy](http://kieranhealy.org) - Website and blog (the latter migrated from WordPress).
+- [make.bettermistak.es](http://make.bettermistak.es) - Personal blog of B Strand, who is learning Rails and related tech.
+- [Brandon E Mathis](http://blog.brandonmathis.me) - Ruby, Apps, and shortbash/vim stuff that will make your life easier.
+- [Mel Riffe](http://melriffe.github.com/) - personal blog about stuff
+- [James Gifford](http://blog.jamesrgifford.com) - personal bloggy thingy.
+- [Duling-dulingan](http://si-pepe-ang.heroku.com) - personal blog of a Pinoy layabout (Filipino)
+- [redbluemagenta](http://redbluemagenta.com) - Technical blog by Christian Paredes.
+- [Algorithm Zoo](http://algorithmzoo.com) - Capturing Markets with Code
+- [octoverbs](http://octoverbs.heroku.com) - Personal Blog
+- [CodeFixes.com](http://www.codefixes.com) - Programming and Optimization Blog
+- [Aaron Malone](http://blog.munge.net) - personal blog
+- [Das Nerdlabor](http://nerdlabor.de/) - tech blog in german
+- [nerdrug](http://nerdrug.org/) - nerd stuff for nerdness addicted (in italian)
+- [uru.ch](http://www.uru.ch/) - Personal Blog (German/ Deutsch)
+- [Brandon Invergo](http://brandon.invergo.net) - biology, programming and music (oh my)
+- [WebSymphony](http://websymphony.net) - Ruby, Rails, Javascript and Web Development in general.
+- [Kyle Hayes](http://kylehayes.info) - Kyle Hayes' personal blog on tech, musings, and life
+- [Koolistov](http://www.koolistov.net) - Website with blog for iOS development company
+- [Karthik Hariharan](http://hkarthik.me) - Thoughts on Software Development
+- [Louis Peng](http://blog.vlpeng.com) - ALU personal blog, hack and coffee (zh-tw)
+- [Mark](http://heterodoxic.com) - Personal Blog
+- [Portway Point](http://www.portwaypoint.co.uk) - Sharing my solutions to problems
+- [Jake McCrary](http://jakemccrary.com) (somewhat custom theme) - software development, mainly Clojure
+- [Prasanna N](http://www.nprasanna.com) - Personal Blog
+- [Paradox Designs](http://paradoxdgn.com/blog/2011/11/19/whats-wrong-with-google-talk/) (Completely custom theme) - Designer, dabbler, tinkerer, technocrat
+- [Kindle Pyre](http://www.kindlepyre.com) - Website following the successes and failures of the Kindle Fire.
+- [Bindiry's Blog](http://blog.junnan.org) - Personal Blog (China)
+- [FormEnvy](http://formenvy.com) - A showcase and critique of beautiful forms
+- [Steve Tendon](http://tendon.net) - My personal vanity page as a software "management consultant"... (After 13 years with a single "Some day, something will happen here" line, Octopress finally made me add some content to that domain. Thanks, Octopress!)
+- [Fancyoung's Blog](http://fancyoung.com) ([source](https://github.com/fancyoung/fancyoung.github.com)) --- Personal Chinese Blog
+- [Kevin Ridgway](http://kevinridgway.com) - Personal Blog
+- [cafe.code](http://brian.rarevisions.net) - Brian Mathiyakom's personal blog
+- [shapeshed](http://shapeshed.com/)
+- [My Musings](http://www.saewitz.com) - (Custom Theme) Daniel Saewitz's Musings
+- [Rodrigo Flores's Corner](http://blog.rlmflores.me/)
+- [Gilles Fabio](http://gillesfabio.com) - Gilles Fabio's personal website
+- [Sajith's Musings](http://sajithdilshan.github.com/) - Sajith Dilshan's personal blog
+- [Bigdinosaur Blog](http://blog.bigdinosaur.org/) - Personal blog, with talk about Nginx and Ubuntu and things (including specifics about Octopress on Nginx)
+- [John Costanzo](http://jcwebconcepts.net/) - Custom Web Developments
+- [ZelluX](http://blog.yxwang.me) - Tech Blog, in Chinese
+- [125px](http://125px.com) - Personal blog, photography and computer stuff.
+- [DotNetSurfers](http://www.dotnetsurfers.com) - Personal Site, Blog.
+- [Neer Sighted](http://stuff.neer.fizzcraft.com) - Development blog and Portfolio
+- [Alessandro Vermeulen](http://alessandrovermeulen.me) - Development, Photography blog and CV.
+- [I am Agassi](http://yuzhuohui.info/) - personal blog
+- [Limbo Avenue](http://manuelgrabowski.de/) - Personal Blog
+- [Tom Hoover](http://tomhoover.net/) - personal blog
+- [Uğur Özyılmazel](http://vigodome.com) - Personal and Development blog
+- [Ahmet AYGÜN](http://blog.ahmetaygun.net) - Blog
+- [Cihan Okyay](http://cihanokyay.com) - Personal Blog
+- [felix.tl Octopress blog](http://felix.tl/) - Personal/Tech Blog
+- [Davander Mobile Corporation](http://mobile.davander.com) - iOS app developer site
+- [gzruby - The Guangzhou Ruby User Group](http://gzruby.org) - blog for our ruby group
+- [Dilantha Redux](http://dilantha.info/) - personal/tech blog 
+- [Aron Cedercrantz](http://aron.cedercrantz.com/) - personal/tech (custom theme)
+- [Nerdcode](http://camdez.github.com) - coding blog
+- [ErikDaRed](http://erikdared.com) - Erik Nelson's personal blog
+- [Boguste Hameyie](http://bhameyie.com) - Boguste Hameyie's personal blog
+- [the candler blog](http://www.candlerblog.com) - A film theory and criticism (and other stuff) site by Jonathan Poritsky.
+- [Alessandro Melandri](http://alessandro.melandri.net/) - Personal Blog
+- [Stellar Chariot](http://stellarchariot.com/) - Arun Neelakandan's personal blog
+- [m.igrs.jp](http://m.igrs.jp/) - Masato Igarashi's Personal/Tech Blog in Japanese
+- [Nathan Manzi does things with computers](http://nmanzi.com/) - Nathan Manzi's personal blog
+- [Mike Fowler](http://mikefowler.me/) - Development and Personal blog
+- [Taybin Rutkin](http://tayb.in) - Engineering and Personal blog
+- [OJ Reeves](http://buffered.io/) - Software, development, tutorials and other tech stuff
+- [~Δ~](http://bcomnes.github.com) - Bret Comnes's Bio and Blog
+- [hSATAC](http://blog.hsatac.net/) - hSATAC's Blog (Traditional Chinese)
+- [Moirae Software:](http://MoiraeSoftware.com) - Software, development, F# and coding blog
+- [White Feather Astrology](http://whitefeatherastrology.com) - my Astrology blog (blog colours based on solarized)
+- [joet3ch](http://joet3ch.com) - code stuff
+- [JJAppCo](http://jjapp.co) - company blog
+- [superjessi.com](http://superjessi.com) - coding blog and articles
+- [Am Blog](http://amblog.heroku.com/) - Bloggings of a girl learning to code
+- [Vitor Pellegrino](http://vitorpellegrino.com) - Personal/Tech blog and other random geek stuff
+- [帐前卒专栏](http://chillyc.info) - Personal/Tech blog
+- [T.I.D](http://tokkonopapa.github.com) - Technologies Inspire Design
+- [論盡蛋](http://peterwongpp.com) - Personal/Tech blog and sharing of my life ;)
+- [Paolo Perego](http://thesp0nge.com) - Application security, ruby, and funny stuff
+- [Prithvi Raj](http://vprithvi.com) - Personal blog
+- [Ethan Turkeltaub](http://ethan.heroku.com) - Personal blog
+- [Giuseppe Ragusa](http://gragusa.org) - Personal
+- [EmacsMovies](http://emacsmovies.org) - Emacs tutorial screencast blog. 
+- [Scott W. Bradley](http://scottwb.com) - Personal/Tech/Code blog.
+- [David Jack Wange Olrik](http://david.olrik.dk) - Technology/Development/Entrepreneur/Personal blog.
+- [Matt Gemmell](http://mattgemmell.com) - Design, Development and User Experience articles (amongst other topics).
+- [Zachary Weston Lewis](http://zacharylew.is/) - Personal/Game Development/UI/UX/Flash/Scaleform
+- [Adventures in Front-End Development](http://rmurphey.com)
+- [Toura Mulberry](http://mulberry.toura.com)
+- [Abhinav](http://posts.abhinavrastogi.com) - Personal (_1 day old_) blog
+- [Mike Keith - Ziggurat](http://ziggurat.co.nz) - iOS/OSX development
+- [The Joy of Hack](http://aijazansari.com) - Technology, Photography, Fitness, and other stuff for people who like to make things.
+- [Derek Barber](http://derekbarber.ca) - Technology/Development/Personal Blog
+- [Franco Mariluis](http://fmariluis.com.ar) - Personal blog
+- [citizen428.blog()](http://citizen428.net) - Software development, news and politics
+- [Astralbodies' Blog](http://astralbodies.net) - Ramblings of a geek; iOS/Java/Android development, other crap from my brain
+- [Preliminary Inventory of Digital Collections](http://jronallo.github.com/) - Digital Libraries
+- [Ludicrous Software](http://www.ludicroussoftware.com/) - Mobile software development
+- [Zespia](http://zespia.tw/) - Personal blog
+- [Agirei](http://pzol.agirei.com) - Blog about Agile, Ruby and Software Craftmanship
+- [Jim Pravetz](http://jimpravetz.com) - Technology/Development/Personal Blog
+- [Botanic Organic](http://botanicorganic.com) - Natural Skincare e-commerce site (and blog)
