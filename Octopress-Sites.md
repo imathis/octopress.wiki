@@ -157,3 +157,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [P. F. Hawkins' Dot-Com](http://pfhawkins.com) - Personal blog, emphasis on writing and stories
 - [gravitropic.net](http://gravitropic.net) - blog covering science (biology), teaching, writing, and technology
 - [The Hiltmon](http://www.hiltmon.com) - Software Design, Development, links to great articles and some odd rants.
+- [Fnord](http://fnord.phfactor.net) - Personal blog, a mixture of tech and commentary.
+
