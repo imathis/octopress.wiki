@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- [Rolinh](http://blog.rolinh.ch/) - Personnal blog (in french, modified theme) / programing, linux stuff
 - [Walking Smarts](http://blog.walkingsmarts.com/) - OSX/iOS Programming blog
 - [Zounds of Joes](http://www.zoundsofjoes.com/) - Technical/Everything Else/Community blog
 - [Mario Visic](http://www.mariovisic.com/) - Rails / personal blog
