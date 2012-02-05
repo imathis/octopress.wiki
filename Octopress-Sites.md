@@ -161,3 +161,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Glide Note](http://blog.glidenote.com/) - Akira Maeda's Tech Blog in Japanese.CentOS,Scientific Linux. (theme customized)
 - [dch](http://muse.net.nz/) - Dave Cottlehuber's Musings, CouchDB, personal, open data
 - [Jerad Bitner](http://jeradbitner.com) - Personal blog
+- [Intridea East](http://cn.intridea.com) - Intridea East team blog, customized for multi-authors.
