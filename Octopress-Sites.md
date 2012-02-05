@@ -160,3 +160,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Fnord](http://fnord.phfactor.net) - Personal blog, a mixture of tech and commentary.
 - [Glide Note](http://blog.glidenote.com/) - Akira Maeda's Tech Blog in Japanese.CentOS,Scientific Linux. (theme customized)
 - [dch](http://muse.net.nz/) - Dave Cottlehuber's Musings, CouchDB, personal, open data
+- [Jerad Bitner](http://jeradbitner.com) - Personal blog
