@@ -163,3 +163,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jerad Bitner](http://jeradbitner.com) - Personal blog
 - [Intridea East](http://cn.intridea.com) - Intridea East team blog, customized for multi-authors.
 - [Robert Kowalski](http://robert-kowalski.de) - Personal coding blog. Language: German.
+- [NerDitya] (http://nerditya.com) - Tech blog about Linux. Customized theme.
