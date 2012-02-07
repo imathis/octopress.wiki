@@ -165,3 +165,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Robert Kowalski](http://robert-kowalski.de) - Personal coding blog. Language: German.
 - [NerDitya] (http://nerditya.com) - Tech blog about Linux. Customized theme.
 - [jcftang](http://jcftang.github.com)
+- [about:benjie](http://www.benjiegillam.com/) - Personal coding blog
