@@ -166,3 +166,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [NerDitya] (http://nerditya.com) - Tech blog about Linux. Customized theme.
 - [jcftang](http://jcftang.github.com)
 - [about:benjie](http://www.benjiegillam.com/) - Personal coding blog
+- [Simon Bartlett](http://www.simonbartlett.co.uk/) - Personal coding blog
