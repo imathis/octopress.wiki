@@ -1,4 +1,4 @@
-Many of these can be installed with the following command:
+Many of these can be installed with the following commands:
 
     $ git clone GIT_URL .themes/THEME_NAME
     $ rake install['THEME_NAME']
