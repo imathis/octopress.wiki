@@ -7,3 +7,6 @@ These can be installed with the following command:
 Please include a link to the repo and preview url.
 
 * [slash](https://github.com/tommy351/Octopress-Theme-Slash) - [preview](http://zespia.tw/Octopress-Theme-Slash/)
+
+
+(This is a brand new list - please help out by adding others)
