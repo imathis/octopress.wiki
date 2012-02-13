@@ -168,3 +168,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [about:benjie](http://www.benjiegillam.com/) - Personal coding blog
 - [Simon Bartlett](http://www.simonbartlett.co.uk/) - Personal coding blog
 - [Christopher D. Cera](http://cera.us) - Personal blog
+- [Solitr blog](http://www.solitr.com/blog/) - Tech blog about HTML5/CoffeeScript development
