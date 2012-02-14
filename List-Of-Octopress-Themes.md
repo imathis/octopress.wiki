@@ -11,5 +11,6 @@ Please include a link to the repo and preview url.
 * [BlogTheme](https://github.com/rastersize/BlogTheme) - [preview](http://aron.cedercrantz.com/)
 * [ji-octopress-theme](https://github.com/ivanjovanovic/ji-octopress-theme) - [preview](http://ivanjovanovic.com/)
 * [k-ui-octopress-theme](https://github.com/kui/k-ui-octopress-theme) - [preview](http://k-ui.jp/)
+* [Alessandro Melandri's blog](http://melandri.net/2012/02/14/octopress-theme-customization/) - [preview](http://melandri.net/)
 
 (This is a brand new list - please help out by adding others)
