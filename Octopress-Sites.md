@@ -171,3 +171,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Solitr blog](http://www.solitr.com/blog/) - Tech blog about HTML5/CoffeeScript development
 - [Dasroot](http://blog.dasroot.net) - Full Stack development / sysadmin blog
 - [alblue.bandlem.com](http://alblue.bandlem.com) - Personal blog of @alblue
+- [Terse Systems](http://tersesystems.com) - Personal blog
