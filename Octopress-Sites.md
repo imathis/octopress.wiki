@@ -172,3 +172,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Dasroot](http://blog.dasroot.net) - Full Stack development / sysadmin blog
 - [alblue.bandlem.com](http://alblue.bandlem.com) - Personal blog of @alblue
 - [Terse Systems](http://tersesystems.com) - Personal blog
+- [rothwell.im](http://rothwell.im) - Personal blog of a CompSci student and would-be writer (custom theme, linklog)
