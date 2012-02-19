@@ -174,3 +174,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Terse Systems](http://tersesystems.com) - Personal blog
 - [rothwell.im](http://rothwell.im) - Personal blog of a CompSci student and would-be writer (custom theme, link log)
 - [Stirred Bits](http://stirredbits.com) - Simone D'Amico's personal blog
+- [Sound and Complete](http://soundandcomplete.com) - Piotr Kaźmierczak's homepage and blog (customized theme). 
