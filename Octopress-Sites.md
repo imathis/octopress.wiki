@@ -176,3 +176,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Stirred Bits](http://stirredbits.com) - Simone D'Amico's personal blog
 - [Sound and Complete](http://soundandcomplete.com) - Piotr Kaźmierczak's homepage and blog (customized theme). 
 - [Almir 'm3nd3s'](http://www.almirmendes.com) - Personal blog of [@m3nd3s](https://github.com/m3nd3s)
+
+- [Jumplink Blog](http://jumplinkdesign.heroku.com/blog/2012/02/11/L-appel_du_francais/)-Design,language and discoveries blog(French).
