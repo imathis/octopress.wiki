@@ -182,3 +182,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [homeservermind Blog](http://home-server-mind.com)- Private technical Blog
 - [Stephanie H. Chang](http://blog.stchangg.com/) - _Coding and product design blog. Octopress is awesome._
 - [jsjsjs](http://ainformatico.github.com/jsjsjs) - a javascript WTFs compilation
+- [Kiril Kirov](http://blog.kirov.be/) - Personal blog about programming, photography and lifestyle
