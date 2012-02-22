@@ -181,3 +181,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jumplink Blog](http://jumplinkdesign.heroku.com/blog/2012/02/11/L-appel_du_francais/)-Design,language and discoveries blog(French).
 - [homeservermind Blog](http://home-server-mind.com)- Private technical Blog
 - [Stephanie H. Chang](http://blog.stchangg.com/) - _Coding and product design blog. Octopress is awesome._
+- [jsjsjs](http://ainformatico.github.com/jsjsjs) - a javascript WTFs compilation
