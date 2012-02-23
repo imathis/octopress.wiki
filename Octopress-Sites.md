@@ -184,3 +184,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [jsjsjs](http://ainformatico.github.com/jsjsjs) - a javascript WTFs compilation
 - [Kiril Kirov](http://blog.kirov.be/) - Personal blog about programming, photography and lifestyle
 - [DSIW](http://blog.dsiw-it.de/) - Technical blog of [DSIW](https://github.com/DSIW)
+- [Frank's blog](http://frank.be) - Personal blog in Dutch. About little-company-no-vcmoney-management, servers, networking etc
