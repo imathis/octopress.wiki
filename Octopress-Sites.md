@@ -156,7 +156,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Lucifr](http://lucifr.com) - Personal blog (in Chinese) reviewing mac softwares and other stuff. (_theme customized_)
 - [Газета «Шум»](http://first.gazeta-shum.ru) - Archive of a local russian webzine (customized a bit to add categories to the sidebar)
 - [P. F. Hawkins' Dot-Com](http://pfhawkins.com) - Personal blog, emphasis on writing and stories
-- [gravitropic.net](http://gravitropic.net) - blog covering science (biology), teaching, writing, and technology
 - [The Hiltmon](http://www.hiltmon.com) - Software Design, Development, links to great articles and some odd rants.
 - [Fnord](http://fnord.phfactor.net) - Personal blog, a mixture of tech and commentary.
 - [Glide Note](http://blog.glidenote.com/) - Akira Maeda's Tech Blog in Japanese.CentOS,Scientific Linux. (theme customized)
