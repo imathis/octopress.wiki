@@ -19,6 +19,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Telenet Networks](http://www.telenet.com.au)
 - [Luke Armstrong](http://lukearmstrong.co.uk/)
 - [Ranchao Zhang](http://rc-z.me/blog/) - Personal blog (Custom Theme)
+- [Richard Thai](http://suitandthai.heroku.com/) - Personal / programming blog
 - [Chris Sims](http://chrissims.org/) - personal blog
 - [Nathan Williams](http://nathanewilliams.com/) - personal blog
 - [Kenny Meyer](http://kennym.github.com/) - personal blog
