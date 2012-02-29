@@ -189,3 +189,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Luke Codes](http://lukecod.es) - Personal coding blog. Recently updated to use HTML5 pushState for internal links.
 - [instant-thinking.de](http://instant-thinking.de) - Personal blog in german. Contains my personal tidbits and the occasional tech post.
 - [shime the rubyist](http://shimetherubyist.com) - devblog
+- [Matt Morris](http://mattmorr.is) - Personal blog.
