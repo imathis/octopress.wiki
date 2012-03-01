@@ -6,3 +6,5 @@ You have written a plug in for Octopress? Let us know!
 - [paper.li headlines widget](https://github.com/rajeshpg/octopress-paperli) - Plugin to embed a [paper.li](http://paper.li) widget in the sidebar.  
 - [Gravatar](https://github.com/joet3ch/gravatar-octopress) - Plugin to embed your Gravatar in the sidebar.
 - [NuGet](https://github.com/kmees/Octopress-NuGet-Aside) - Aside that shows NuGet packages from an author in the sidebar. Similar to the github aside.
+- [QR-Code](https://github.com/sailor79/Octopress-dynamic-QR-Code-aside) - Aside that shows QR-Code-image of each page/post in the sidebar. 
+
