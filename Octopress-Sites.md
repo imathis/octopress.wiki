@@ -192,3 +192,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [shime the rubyist](http://shimetherubyist.com) - devblog
 - [Matt Morris](http://mattmorr.is) - Personal blog.
 - [Trevor Oakes](http://trevoroakes.com/) - About becoming a better programmer, Software Engineering, Programming Languages
+- [Roland Kurmann](http://rolandkurmann.ch/) - Personal website of a developer (German and English)
