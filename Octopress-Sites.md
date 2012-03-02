@@ -190,3 +190,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [instant-thinking.de](http://instant-thinking.de) - Personal blog in german. Contains my personal tidbits and the occasional tech post.
 - [shime the rubyist](http://shimetherubyist.com) - devblog
 - [Matt Morris](http://mattmorr.is) - Personal blog.
+- [Trevor Oakes](http://trevoroakes.com/) - About becoming a better programmer, Software Engineering, Programming Languages
