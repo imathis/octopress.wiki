@@ -193,4 +193,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Matt Morris](http://mattmorr.is) - Personal blog.
 - [Trevor Oakes](http://trevoroakes.com/) - About becoming a better programmer, Software Engineering, Programming Languages
 - [Roland Kurmann](http://rolandkurmann.ch/) - Personal website of a developer (German and English)
-- [wo_is神仙](http://mrzhang.me/) - (Custom theme) Personal blog about F2E.
+- [wo_is神仙](http://mrzhang.me/) - (Custom theme) Personal Blog Of A Front-End Developer.
