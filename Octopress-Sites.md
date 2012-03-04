@@ -194,3 +194,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Trevor Oakes](http://trevoroakes.com/) - About becoming a better programmer, Software Engineering, Programming Languages
 - [Roland Kurmann](http://rolandkurmann.ch/) - Personal website of a developer (German and English)
 - [wo_is神仙](http://mrzhang.me/) - (Custom theme) Personal Blog Of A Front-End Developer.
+- [唐巧的开发博客](http://blog.devtang.com/) - Personal Blog about iOS development.
