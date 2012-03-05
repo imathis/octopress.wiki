@@ -195,3 +195,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Roland Kurmann](http://rolandkurmann.ch/) - Personal website of a developer (German and English)
 - [wo_is神仙](http://mrzhang.me/) - (Custom theme) Personal Blog Of A Front-End Developer.
 - [唐巧的开发博客](http://blog.devtang.com/) - Personal Blog about iOS development.
+- [武眉博](http://huobazi.aspxboy.com/) - Marble Wu's personal blog.
