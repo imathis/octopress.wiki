@@ -201,3 +201,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Dmytrii Nagirniak](http://ApproachE.com) - Programming related blog and a personal web site (Approach Excellence).
 - [jacobwg.com](http://jacobwg.com) - (customized theme) personal blog
 - [blog.routinetap.com](http://blog.routinetap.com) - (customized theme) Blog of RoutineTap application. About developing a SaaS product to track daily routines
+- [xarx.es - deries](http://xarx.es/deries) - Fernando Ochera's personal blog, tiny how-tos.
