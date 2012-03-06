@@ -7,6 +7,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Rolinh](http://blog.rolinh.ch/) - Personnal blog (in french, modified theme) / programing, linux stuff
 - [Walking Smarts](http://blog.walkingsmarts.com/) - OSX/iOS Programming blog
 - [Zounds of Joes](http://www.zoundsofjoes.com/) - Technical/Everything Else/Community blog
+- [Christian Oestreich](http://www.christianoestreich.com/) - Grails, Groovy & Java blog
 - [Mario Visic](http://www.mariovisic.com/) - Rails / personal blog
 - [Brandon Mathis](http://brandonmathis.com) - (custom theme) - _I passionately blog about design_
 - [Matt Harrison](http://hairysun.com/) - Python, eBooks, emacs
