@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- [Kirk Patrick](http://www.kirk-patrick.com/) - (custom theme) Personal blog about behavior, development and startups.
 - [Lokesh Dhakar](http://www.lokeshdhakar.com/) - (custom theme) Personal blog about UI design and development.
 - [Ryan Deussing](http://www.ryandeussing.com/) - (custom theme) personal blog
 - [cloudaice](http://www.cloudaice.com/) - personal blog about python django and c
