@@ -13,5 +13,6 @@ Please include a link to the repo and preview url.
 * [k-ui-octopress-theme](https://github.com/kui/k-ui-octopress-theme) - [preview](http://k-ui.jp/)
 * [Alessandro Melandri's blog](http://melandri.net/2012/02/14/octopress-theme-customization/) - [preview](http://melandri.net/)
 * [Diffboard blog powered by twitter bootstrap](https://github.com/bkutil/bootstrap-theme) - [preview](http://blog.diffboard.com/)
+* [MrZhang.me](http://mrzhang.me/blog/blog-equals-github-plus-octopress.html) - Chinese - [preview](http://MrZhang.me/)
 
 (This is a brand new list - please help out by adding others)
