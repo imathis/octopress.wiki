@@ -206,3 +206,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Adam Dymitruk](http://www.dymitruk.com) - Development blog
 - [Hong Xu](http://xuhdev.github.com) - Hong Xu's Personal Homepage and Blog for Software Development
 - [Lars Bilke](http://lars.bilke.info) - Personal coding blog
+- [Uncluttah](http://uncluttah.com) - A blog about simplifying web development
