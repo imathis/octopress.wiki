@@ -7,5 +7,5 @@ You have written a plug in for Octopress? Let us know!
 - [Gravatar](https://github.com/joet3ch/gravatar-octopress) - Plugin to embed your Gravatar in the sidebar.
 - [NuGet](https://github.com/kmees/Octopress-NuGet-Aside) - Aside that shows NuGet packages from an author in the sidebar. Similar to the github aside.
 - [QR-Code](https://github.com/sailor79/Octopress-dynamic-QR-Code-aside) - Aside that shows QR-Code-image of each page/post in the sidebar. 
-- [Highlights](http://mrzhang.me/blog/using-shjs-for-jekyll.html) - To highlight source code in an HTML document using SHJS for Jekyll. 
-
+- [Highlights](http://mrzhang.me/blog/using-shjs-for-jekyll.html) - To highlight source code in an HTML document using SHJS for Jekyll.
+- [Related Posts](https://github.com/jcftang/octopress-relatedposts) not really a plugin, but more of a recipe.
