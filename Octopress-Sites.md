@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- [Josh Kerr](http://joshkerr.com) - Personal blog   
 - [Lowstz Chen](https://lowstz.org/blog) - Personnal blog   
 - [Kirk Patrick](http://www.kirk-patrick.com/) - (custom theme) Personal blog about behavior, development and startups.
 - [Lokesh Dhakar](http://www.lokeshdhakar.com/) - (custom theme) Personal blog about UI design and development.
