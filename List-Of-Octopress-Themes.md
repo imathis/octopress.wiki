@@ -6,6 +6,7 @@ Many of these can be installed with the following commands:
 
 Please include a link to the repo and preview url.
 
+* [octopress-bootstrap](https://github.com/barmstrong/octopress-bootstrap) (based on Twitter Bootstrap) - [preview](http://brianarmstrong.org/)
 * [slash](https://github.com/tommy351/Octopress-Theme-Slash) - [preview](http://zespia.tw/Octopress-Theme-Slash/)
 * [ethan](https://github.com/eturk/ethan/tree/master/.themes/ethan) - [preview](http://ethan.heroku.com)
 * [BlogTheme](https://github.com/rastersize/BlogTheme) - [preview](http://aron.cedercrantz.com/)
