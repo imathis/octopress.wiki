@@ -211,3 +211,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Uncluttah](http://uncluttah.com) - A blog about simplifying web development
 - [/boot](http://k.ernel.org) - (custom theme) Personal blog. The theme can be found at [object-octopress-theme](https://github.com/g1u770ny/object-octopress-theme)
 - [TJ VanToll](http://tjvantoll.com) - Front end web development blog.
+- [Toy.new](http://toy.linuxtoy.org) - About Linux, Perl, Ruby and more.
