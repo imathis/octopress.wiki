@@ -213,3 +213,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [TJ VanToll](http://tjvantoll.com) - Front end web development blog.
 - [Toy.new](http://toy.linuxtoy.org) - About Linux, Perl, Ruby and more.
 - [Seraphyn Blog](http://seraphyn.teiko.org) - About FreeBSD, Debian, Perl, Shell and more (German).
+- [Heartcode Blog](http://heartcode.github.com) - Flash and other Front-End development goodies.
