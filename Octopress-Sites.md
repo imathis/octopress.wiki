@@ -215,3 +215,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Seraphyn Blog](http://seraphyn.teiko.org) - About FreeBSD, Debian, Perl, Shell and more (German).
 - [Heartcode Blog](http://heartcode.github.com) - Flash and other Front-End development goodies.
 - [Torbjörn Klatt](http://blog.torbjoern-klatt.de) - Personal blog about semesters abroad, science and linux/KDE. (mostly German)
+- [Gathan Beaga](http://gath.co.nz/) - Yet another personal blog... painstakingly migrated over from Textpattern.
