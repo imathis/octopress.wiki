@@ -217,3 +217,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Torbjörn Klatt](http://blog.torbjoern-klatt.de) - Personal blog about semesters abroad, science and linux/KDE. (mostly German)
 - [Gathan Beaga](http://gath.co.nz/) - Yet another personal blog... painstakingly migrated over from Textpattern.
 - [Three of a Kind](http://threeofakind.ca) - family blog
+- [Tim Krüger](http://timkrueger.me) - About (Mac, iOS, Java, Eclipse, SQL) development, simpleness, open source, ...
