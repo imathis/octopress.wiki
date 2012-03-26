@@ -220,3 +220,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Three of a Kind](http://threeofakind.ca) - family blog
 - [Tim Krüger](http://timkrueger.me) - About (Mac, iOS, Java, Eclipse, SQL) development, simpleness, open source, ...
 - [The Insufferable Dan Avery](http://theinsufferabledanavery.com) - Personal Blog on local politics.
+- [Kevin Mees](http://kmees.github.com) - (Customized Theme) Personal Dev Blog
