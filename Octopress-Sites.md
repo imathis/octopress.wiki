@@ -223,3 +223,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Kevin Mees](http://kmees.github.com) - (Customized Theme) Personal Dev Blog
 - [Daniel Kerwin](http://linuxaddicted.de) - Personal blog
 - [koraktor's $stdout](http://stdout.koraktor.de) - Programming and other related stuff
+- [dechiffre.me](http://dechiffre.me/) - iOS and Symfony development blog + personal blog (french) 
