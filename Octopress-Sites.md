@@ -222,3 +222,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [The Insufferable Dan Avery](http://theinsufferabledanavery.com) - Personal Blog on local politics.
 - [Kevin Mees](http://kmees.github.com) - (Customized Theme) Personal Dev Blog
 - [Daniel Kerwin](http://linuxaddicted.de) - Personal blog
+- [koraktor's $stdout](http://stdout.koraktor.de) - Programming and other relaxed stuff
