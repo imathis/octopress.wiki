@@ -224,3 +224,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Daniel Kerwin](http://linuxaddicted.de) - Personal blog
 - [koraktor's $stdout](http://stdout.koraktor.de) - Programming and other related stuff
 - [dechiffre.me](http://dechiffre.me/) - iOS and Symfony development blog + personal blog (french) 
+- [Erich Menge](http://www.erichmenge.com/) - Erich Menge's personal blog.
