@@ -225,3 +225,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [koraktor's $stdout](http://stdout.koraktor.de) - Programming and other related stuff
 - [dechiffre.me](http://dechiffre.me/) - iOS and Symfony development blog + personal blog (french) 
 - [Erich Menge](http://www.erichmenge.com/) - Erich Menge's personal blog.
+- [Codigo Ergo Sum](http://codigoergosum.com/) - Balint Erdi's tech blog
