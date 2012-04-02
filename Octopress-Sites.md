@@ -227,3 +227,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Erich Menge](http://www.erichmenge.com/) - Erich Menge's personal blog.
 - [Codigo Ergo Sum](http://codigoergosum.com/) - Balint Erdi's tech blog
 - [Orokana Pekoponjin](http://df1.github.com/) - df1's tech and cat blog (Taiwan)
+- [Commentary by Wes](http://wes.skeweredrook.com/) - Personal blog
