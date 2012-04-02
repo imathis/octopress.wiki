@@ -1,6 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
-- [DU.^Art_%Dev](http://hivan.me/) - Maya, Zbrush, Android and more... about CG and Android!
+- [DU.^Art_%Dev](http://hivan.me/) -  DUART-About CG and Android! /Maya/Zbrush/Android/and more...
 - [Luoluo](http://luoluo.github.com/) -Personal blog cs/life/note/math
 - [Nikolaj Raahauge](http://blog.phoobar.org) - Personal blog w. music/vinyl/hifi/project mgt & software dev
 - [Josh Kerr](http://joshkerr.com) - Personal blog   
