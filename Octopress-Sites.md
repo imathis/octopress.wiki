@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- [Tzeng Yuxio](http://tzengyuxio.me) - A blog of a developer lived in Taipei.
 - [DU.^Art_%Dev](http://hivan.me/) -  DUART-About CG and Android! /Maya/Zbrush/Android/and more...
 - [Luoluo](http://luoluo.github.com/) -Personal blog cs/life/note/math
 - [Nikolaj Raahauge](http://blog.phoobar.org) - Personal blog w. music/vinyl/hifi/project mgt & software dev
