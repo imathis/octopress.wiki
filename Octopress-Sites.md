@@ -229,3 +229,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Codigo Ergo Sum](http://codigoergosum.com/) - Balint Erdi's tech blog
 - [Orokana Pekoponjin](http://df1.github.com/) - df1's tech and cat blog (Taiwan)
 - [Commentary by Wes](http://wes.skeweredrook.com/) - Personal blog
+- [ywen](http://ywen.github.com) - Personal Blog
