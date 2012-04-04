@@ -16,5 +16,6 @@ Please include a link to the repo and preview url.
 * [Alessandro Melandri's blog](http://melandri.net/2012/02/14/octopress-theme-customization/) - [preview](http://melandri.net/)
 * [MrZhang.me](http://mrzhang.me/blog/blog-equals-github-plus-octopress.html) - Chinese - [preview](http://MrZhang.me/)  
 * [object-octopress-theme](https://github.com/g1u770ny/object-octopress-theme) - [preview](http://k.ernel.org)
+* [compbits](https://github.com/iwinux/compbits) - [preview](http://blog.iwinux.info/)
 
 (This is a brand new list - please help out by adding others)
