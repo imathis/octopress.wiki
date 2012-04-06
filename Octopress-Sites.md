@@ -232,3 +232,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Orokana Pekoponjin](http://df1.github.com/) - df1's tech and cat blog (Taiwan)
 - [Commentary by Wes](http://wes.skeweredrook.com/) - Personal blog
 - [ywen](http://ywen.github.com) - Personal Blog
+- [ZeroSharp](http://blog.zerosharp.com) - Developer blog
