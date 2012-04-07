@@ -233,3 +233,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Commentary by Wes](http://wes.skeweredrook.com/) - Personal blog
 - [ywen](http://ywen.github.com) - Personal Blog
 - [ZeroSharp](http://blog.zerosharp.com) - Developer blog
+- [Mauro Taraborelli](http://www.maurotaraborelli.com) - Personal Web Site
