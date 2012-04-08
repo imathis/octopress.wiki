@@ -234,4 +234,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [ywen](http://ywen.github.com) - Personal Blog
 - [ZeroSharp](http://blog.zerosharp.com) - Developer blog
 - [Mauro Taraborelli](http://www.maurotaraborelli.com) - Personal Web Site
-- [Pronoy Chopra](htp://blog.pronoy.in) - Hardware/Software Developer blog
+- [Pronoy Chopra](http://blog.pronoy.in) - Hardware/Software Developer blog
