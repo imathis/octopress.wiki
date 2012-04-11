@@ -9,3 +9,4 @@ You have written a plug in for Octopress? Let us know!
 - [QR-Code](https://github.com/sailor79/Octopress-dynamic-QR-Code-aside) - Aside that shows QR-Code-image of each page/post in the sidebar. 
 - [Highlights](http://mrzhang.me/blog/using-shjs-for-jekyll.html) - To highlight source code in an HTML document using SHJS for Jekyll.
 - [Related Posts](https://github.com/jcftang/octopress-relatedposts) not really a plugin, but more of a recipe.
+- [Spotify Play Button](https://github.com/mrcasals/octopress_spotify_play_plugin) - Adds `spotify` liquid tag to add [Spotify Play Buttons](https://developer.spotify.com/technologies/spotify-play-button/) widgets on your posts.
