@@ -236,3 +236,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Mauro Taraborelli](http://www.maurotaraborelli.com) - Personal Web Site
 - [Pronoy Chopra](http://blog.pronoy.in) - Hardware/Software Developer blog
 - [Sagar Behere] (http://sagar.se) - Personal blog
+- [Epoch's Blog](http://epochwolf.com) - Personal blog + some short fiction
