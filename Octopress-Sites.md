@@ -6,7 +6,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Luoluo](http://luoluo.github.com/) -Personal blog cs/life/note/math
 - [Nikolaj Raahauge](http://blog.phoobar.org) - Personal blog w. music/vinyl/hifi/project mgt & software dev
 - [Josh Kerr](http://joshkerr.com) - Personal blog   
-- [Lowstz Chen](https://blog.lowstz.org) - Personnal blog   
+- [Lowstz Chen](https://blog.lowstz.org) - Personal blog   
 - [Kirk Patrick](http://www.kirk-patrick.com/) - (custom theme) Personal blog about behavior, development and startups.
 - [Lokesh Dhakar](http://www.lokeshdhakar.com/) - (custom theme) Personal blog about UI design and development.
 - [Ryan Deussing](http://www.ryandeussing.com/) - (custom theme) personal blog
@@ -237,3 +237,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Pronoy Chopra](http://blog.pronoy.in) - Hardware/Software Developer blog
 - [Sagar Behere] (http://sagar.se) - Personal blog
 - [Epoch's Blog](http://epochwolf.com) - Personal blog + some short fiction
+- [Lumenlog](http://lumenlog.com) - (custom theme) blog about stuff
