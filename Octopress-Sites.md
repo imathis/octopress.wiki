@@ -238,3 +238,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Sagar Behere] (http://sagar.se) - Personal blog
 - [Epoch's Blog](http://epochwolf.com) - Personal blog + some short fiction
 - [Lumenlog](http://lumenlog.com) - (custom theme) blog about stuff
+- [Concrete5 Tips](http://c5blog.jordanlev.com) - Concrete5 CMS development blog
