@@ -240,3 +240,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Lumenlog](http://lumenlog.com) - (custom theme) blog about stuff
 - [Concrete5 Tips](http://c5blog.jordanlev.com) - Concrete5 CMS development blog
 - [Abstract2paradox](http://gautamk.heroku.com) - A personal Blog in coding and movies
+- [Fabio Pozzi](http://fabiopozzi.com) - Just Another Personal Website: notes from my life
