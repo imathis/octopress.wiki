@@ -245,3 +245,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Fabio Pozzi](http://fabiopozzi.com) - Just Another Personal Website: notes from my life
 - [Sam's World of No](http://samsworldofno.com) - Building great companies with technology and agile.
 - [九原山区](http://ninehills.github.com) - Personal Blog
+- [Justin Kelly](http://blog.justin.kelly.org.au) - Personal blog
+- [p.ostero.us](http://p.ostero.us) - Octopress hosting service
