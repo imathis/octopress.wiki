@@ -247,3 +247,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [九原山区](http://ninehills.github.com) - Personal Blog
 - [Justin Kelly](http://blog.justin.kelly.org.au) - Personal blog
 - [p.ostero.us](http://p.ostero.us) - Octopress hosting service
+- [張旭](http://zx1986.github.com) - zx1986's Personal Blog, notes for Linux & Web Development.
