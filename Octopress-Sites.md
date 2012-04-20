@@ -251,3 +251,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [張旭](http://zx1986.github.com) - zx1986's Personal Blog, notes for Linux & Web Development.
 - [doruby's blog](http://doruby.github.com) - Personal blog
 - [Greg Franko](http://gregfranko.com) - Personal Development blog
+- [Lincoln Mullen](http://lincolnmullen.com) - Personal academic blog
