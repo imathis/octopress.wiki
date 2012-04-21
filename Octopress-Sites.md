@@ -252,3 +252,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [doruby's blog](http://doruby.github.com) - Personal blog
 - [Greg Franko](http://gregfranko.com) - Personal Development blog
 - [Lincoln Mullen](http://lincolnmullen.com) - Personal academic blog
+- [Tom Purl](http://tompurl.com) - Dorking around with Java and Linux and Ruby and stuff :-)
