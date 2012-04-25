@@ -256,3 +256,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [This is Where I Tell You Stuff](http://blog.poteland.com) - Epic tales of Awesome Code.
 - [Cubox Blog](http://blog.cuboxlabs.com) - Company Blog (powered by [planet.rb](http://github.com/pote/planet.rb)!)
 - [Darren Woodiwiss](http://woodiwiss.me) - Personal portfolio/blog site for student developer.
+- [Ghost Opera, Lori Holden](http://ghostopera.org) - Software development, games, technology, and general mischief.
