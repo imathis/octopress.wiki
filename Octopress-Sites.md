@@ -216,7 +216,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Hong Xu](http://dev.hongxu.me) - Hong Xu's Personal Homepage and Blog for Software Development
 - [Lars Bilke](http://lars.bilke.info) - Personal coding blog
 - [Uncluttah](http://uncluttah.com) - A blog about simplifying web development
-- [/boot](http://k.ernel.org) - (custom theme) Personal blog. The theme can be found at [object-octopress-theme](https://github.com/g1u770ny/object-octopress-theme)
+- [/boot](http://k.ernel.org) - (custom theme) Personal blog. The theme can be found at [object-octopress-theme](https://github.com/gluttony/object-octopress-theme)
 - [TJ VanToll](http://tjvantoll.com) - Front end web development blog.
 - [Toy.new](http://toy.linuxtoy.org) - About Linux, Perl, Ruby and more.
 - [Seraphyn Blog](http://seraphyn.teiko.org) - About FreeBSD, Debian, Perl, Shell and more (German).
