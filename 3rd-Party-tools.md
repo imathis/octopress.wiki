@@ -1,0 +1,1 @@
+* [Octopress-snippets](http://abizern.org/octopress-snippets/) YASnippets that makes it easier to insert the boilerplate for some of the plugins
