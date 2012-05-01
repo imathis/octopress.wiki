@@ -19,5 +19,6 @@ See the full documentation at [Octopress.org](http://octopress.org)
 ## Additional resources
 
 * [[Octopress Sites]]
-* [[3rd party plug-ins]]
+* [[3rd party plugins]]
 * [[List Of Octopress Themes]]
+* [[3rd Party Tools]]
