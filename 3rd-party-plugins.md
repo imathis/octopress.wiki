@@ -12,3 +12,4 @@ You have written a plug in for Octopress? Let us know!
 - [Spotify Play Button](https://github.com/mrcasals/octopress_spotify_play_plugin) - Adds `spotify` liquid tag to add [Spotify Play Buttons](https://developer.spotify.com/technologies/spotify-play-button/) widgets on your posts.
 - [Indexer for Octopress](http://tonytonyjan.github.com/blog/octopress-indexer/) - A tool for Octopress to automatically generate IDs in heading tags and index list aside. It helps you easily build a tutorial page with many chapters. [See Demo](http://tonytonyjan.github.com/blog/octopress-indexer/).
 - [Octopress Tag Cloud](https://github.com/tokkonopapa/octopress-tagcloud) - A simple tag cloud and category list in the sidebar for Octopress.
+- [Drupal Tag](https://github.com/arshad/Drupal-Tag) - Easily link to Drupal.org pages for Octopress
