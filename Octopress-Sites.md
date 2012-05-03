@@ -263,3 +263,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [SearchBox.io Blog](http://blog.searchbox.io) - Company blog - ElasticSearch as service.
 - [HFase.com h4x0r bl06](http://hfase.com) - Absolute randomness from the brain of Hans Fase.
 - [adam parnes dot com](http://adamparnes.com) - A personal blog about technology, culture and what's on my mind.
+- [Hong Xu](http://www.hongxu.me) - Personal website and blog
