@@ -118,7 +118,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Uğur Özyılmazel](http://vigodome.com) - Personal and Development blog
 - [Ahmet AYGÜN](http://blog.ahmetaygun.net) - Blog
 - [Cihan Okyay](http://cihanokyay.com) - Personal Blog
-- [felix.tl Octopress blog](http://felix.tl/) - Personal/Tech Blog
+- [felix.tl Octopress blog](http://felix.tl/) - Personal
 - [Davander Mobile Corporation](http://mobile.davander.com) - iOS app developer site
 - [gzruby - The Guangzhou Ruby User Group](http://gzruby.org) - blog for our ruby group
 - [Dilantha Redux](http://dilantha.info/) - personal/tech blog 
