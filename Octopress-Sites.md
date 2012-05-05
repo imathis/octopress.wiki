@@ -265,3 +265,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [adam parnes dot com](http://adamparnes.com) - A personal blog about technology, culture and what's on my mind.
 - [Hong Xu](http://www.hongxu.me) - Personal website and blog
 - [donothackcore](http://www.donothackcore.com) - Notes on Drupal, Node, Ruby, Mobile and other Programming Ramblings.
+- [Binary Thoughts](http://www.riaanhanekom.com) - Personal technology blog.
