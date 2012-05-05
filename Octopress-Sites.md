@@ -267,3 +267,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [donothackcore](http://www.donothackcore.com) - Notes on Drupal, Node, Ruby, Mobile and other Programming Ramblings.
 - [Binary Thoughts](http://www.riaanhanekom.com) - Personal technology blog.
 - [Virendra Rajput](http://bkvirendra.github.com/) - Code the WWW
+- [電気羊の執務室(Office of Electric Sheep)](http://blog.satrex.jp) - [custom theme] About scripts, tools & designs in Japanese.
