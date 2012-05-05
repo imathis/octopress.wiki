@@ -266,3 +266,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Hong Xu](http://www.hongxu.me) - Personal website and blog
 - [donothackcore](http://www.donothackcore.com) - Notes on Drupal, Node, Ruby, Mobile and other Programming Ramblings.
 - [Binary Thoughts](http://www.riaanhanekom.com) - Personal technology blog.
+- [Virendra Rajput](http://bkvirendra.github.com/) - Code the WWW
