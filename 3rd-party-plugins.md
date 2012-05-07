@@ -14,3 +14,4 @@ You have written a plug in for Octopress? Let us know!
 - [Octopress Tag Cloud](https://github.com/tokkonopapa/octopress-tagcloud) - A simple tag cloud and category list in the sidebar for Octopress.
 - [Drupal Tag](https://github.com/arshad/Drupal-Tag) - Easily link to Drupal.org pages for Octopress
 - [Gravatar Tag](https://github.com/thesp0nge/octopress_gravatar_plugin) - Add a gravatar tag to include gravatars in your post markdown code
+- [OctoLayer](https://github.com/mguentner/octolayer) - Embed beautiful maps into Octopress posts. [See Demo](http://mguentner.github.com/octolayer/)
