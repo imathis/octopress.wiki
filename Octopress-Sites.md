@@ -269,3 +269,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Virendra Rajput](http://bkvirendra.github.com/) - Code the WWW
 - [電気羊の執務室(Office of Electric Sheep)](http://blog.satrex.jp) - [custom theme] About scripts, tools & designs in Japanese.
 - [d3j](http://d3j.de/) – Personal blog, mostly in German. Will feature more English posts in the future.
+- [Dear Coding Diary](http://d-g-h.co) - Diary of a Coder
