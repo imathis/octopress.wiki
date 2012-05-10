@@ -15,3 +15,4 @@ You have written a plug in for Octopress? Let us know!
 - [Drupal Tag](https://github.com/arshad/Drupal-Tag) - Easily link to Drupal.org pages for Octopress
 - [Gravatar Tag](https://github.com/thesp0nge/octopress_gravatar_plugin) - Add a gravatar tag to include gravatars in your post markdown code
 - [OctoLayer](https://github.com/mguentner/octolayer) - Embed beautiful maps into Octopress posts. [See Demo](http://mguentner.github.com/octolayer/)
+- [Various Octopress Plugins](https://github.com/bmc/octopress-plugins) - A few Octopress plugins, including one to embed a GitHub commit in a post, and one to create a clickable image popup.
