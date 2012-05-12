@@ -215,7 +215,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [blog.routinetap.com](http://blog.routinetap.com) - (customized theme) Blog of RoutineTap application. About developing a SaaS product to track daily routines
 - [xarx.es - deries](http://xarx.es/deries) - Fernando Ochera's personal blog, tiny how-tos.
 - [Adam Dymitruk](http://www.dymitruk.com) - Development blog
-- [Hong Xu](http://dev.hongxu.me) - Hong Xu's Personal Homepage and Blog for Software Development
+- [Hong Xu](http://dev.hong.me) - Hong Xu's Personal Homepage and Blog for Software Development
 - [Lars Bilke](http://lars.bilke.info) - Personal coding blog
 - [Uncluttah](http://uncluttah.com) - A blog about simplifying web development
 - [/boot](http://k.ernel.org) - (custom theme) Personal blog. The theme can be found at [object-octopress-theme](https://github.com/gluttony/object-octopress-theme)
@@ -262,7 +262,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Life on the 86](http://lifeonthe86.heroku.com) - [Custom theme] Personal blog about Ruby, Rails, Coffee, etc.
 - [SearchBox.io Blog](http://blog.searchbox.io) - Company blog - ElasticSearch as service.
 - [adam parnes dot com](http://adamparnes.com) - A personal blog about technology, culture and what's on my mind.
-- [Hong Xu](http://www.hongxu.me) - Personal website and blog
+- [Hong Xu](http://www.hong.me) - Personal website and blog
 - [donothackcore](http://www.donothackcore.com) - Notes on Drupal, Node, Ruby, Mobile and other Programming Ramblings.
 - [Binary Thoughts](http://www.riaanhanekom.com) - Personal technology blog.
 - [Virendra Rajput](http://bkvirendra.github.com/) - Code the WWW
