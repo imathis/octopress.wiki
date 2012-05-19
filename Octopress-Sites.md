@@ -8,7 +8,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [DU.^Art_%Dev](http://hivan.me/) -  DUART-About CG and Android! /Maya/Zbrush/Android/and more...
 - [Luoluo](http://luoluo.github.com/) -Personal blog cs/life/note/math
 - [Nikolaj Raahauge](http://blog.phoobar.org) - Personal blog w. music/vinyl/hifi/project mgt & software dev
-- [Josh Kerr](http://joshkerr.com) - Personal blog   
 - [Lowstz Chen](https://blog.lowstz.org) - Personal blog   
 - [Kirk Patrick](http://www.kirk-patrick.com/) - (custom theme) Personal blog about behavior, development and startups.
 - [Corey Smith](http://www.coreynsmith.com/) - (custom theme) Personal blog, mostly nonsense and gibberish.
