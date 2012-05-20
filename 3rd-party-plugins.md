@@ -1,5 +1,5 @@
 Have you written a plug in for Octopress? Let us know!  
-(Disclaimer: These plugins are maintained only by their authors. This list is maintained by the community and inclusion does not equate endorsement.)
+*Disclaimer: These plugins are maintained only by their authors. This list is maintained by the community and inclusion does not equate endorsement.*
 
 - [Jekyll Plugins](https://github.com/mojombo/jekyll/wiki/Plugins#wiki-available-plugins) - List of available plugins for Jekyll
 - [Stackoverflow flair aside](https://github.com/viggiosoft/stackoverflow-octopress) - Simple plug-in to add the stack overflow flair in the blog aside
