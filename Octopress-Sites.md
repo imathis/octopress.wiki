@@ -271,3 +271,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Rubies in the cloud](http://dnlz.nl) - Blog about force.com and ruby development
 - [mattmccomb.com](http://www.mattmccomb.com/blog) - A personal blog about software development and specifically mobile development
 - [Hot Chocolate](http://hot-chocolate.herokuapp.com) - A personal blog on development mainly with Java/Coffeescript and Ruby.
+- [James Lutley](http://jameslutley.com) (custom theme) - A front-end development blog (SASS/Compass/RWD) and personal portfolio.
