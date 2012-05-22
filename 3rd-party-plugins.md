@@ -17,4 +17,4 @@
 - [OctoLayer](https://github.com/mguentner/octolayer) - Embed beautiful maps into Octopress posts. [See Demo](http://mguentner.github.com/octolayer/)
 - [Various Octopress Plugins](https://github.com/bmc/octopress-plugins) - A few Octopress plugins, including one to embed a GitHub commit in a post, and one to create a clickable image popup.
 - [Octopress Coderwall](https://github.com/robertkowalski/octopress-coderwall) - Adds your coderwall.com badges to the octopress sidebar
-- [Google Form](https://github.com/arshad/Google-Form-Octopress) - For embedding Google Forms in Octopress with custom CSS and validation. See a guide [here](http://www.donothackcore.com/blog/2012/05/06/contact-form-in-octopress/)
+- [Google Form](https://github.com/arshad/Google-Form-Octopress) - For embedding Google Forms in Octopress with custom CSS and validation. See a guide [here](http://www.donothackcore.com/blog/2012/05/06/contact-form-in-octopress/).
