@@ -273,3 +273,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Hot Chocolate](http://hot-chocolate.herokuapp.com) - A personal blog on development mainly with Java/Coffeescript and Ruby.
 - [James Lutley](http://jameslutley.com) (custom theme) - A front-end development blog (SASS/Compass/RWD) and personal portfolio.
 - [Thaiblogi](http://thaiblogi.net) - personal blog about Thailand in finnish
+- [bad.robot](http://baddotrobot.com) - Java and agile musings 
