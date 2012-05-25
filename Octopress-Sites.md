@@ -1,6 +1,7 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 - [Dann Luciano](http://blog.dannluciano.com.br) - A lifelong student of the art of programming computers!
 - [The Author Alcove Blog](http://authoralcove.com/blog/) - Tell us what authors you like and we'll let you know when they publish new books. 
+- [OX Is Me!](http://oxis.me) - oxcoder's blog,just like some new things.
 - [Anonymous Dragoon's Blog](http://dragoonz.github.com) - A Chinese Octopress Blog ACG/*nix/Mac/WP7/G+ 
 - [Rodrigo Martins](http://rrmartins.github.com) - Ruby Developer Blog, and passionate about technology. Used slash. [@rrmartins](https://github.com/rrmartins)
 - [AnthonyJoseph](http://makerbreaker.com) - A blog of a hacker, maker, and entrepreneur.
