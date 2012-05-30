@@ -276,3 +276,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [James Lutley](http://jameslutley.com) (custom theme) - A front-end development blog (SASS/Compass/RWD) and personal portfolio.
 - [Thaiblogi](http://thaiblogi.net) - personal blog about Thailand in finnish
 - [bad.robot](http://baddotrobot.com) - Java and agile musings 
+- [Jeff Klukas](http://jeff.klukas.net) - A personal site with a hacked version of the default theme using [FontAwesome](http://fortawesome.github.com/Font-Awesome/) for icons.
