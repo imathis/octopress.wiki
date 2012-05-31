@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Tiny](http://www.tinyxd.tk) - A personal blog about software development and Embedded development.
 - [Agis on Rails](http://agis.heroku.com) - A blog of a new Rails developer
 - [Dann Luciano](http://blog.dannluciano.com.br) - A lifelong student of the art of programming computers!
 - [The Author Alcove Blog](http://authoralcove.com/blog/) - Tell us what authors you like and we'll let you know when they publish new books. 
@@ -277,4 +278,3 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Thaiblogi](http://thaiblogi.net) - personal blog about Thailand in finnish
 - [bad.robot](http://baddotrobot.com) - Java and agile musings 
 - [Jeff Klukas](http://jeff.klukas.net) - A personal site with a hacked version of the default theme using [FontAwesome](http://fortawesome.github.com/Font-Awesome/) for icons.
-- [Tiny](http://www.tinyxd.tk) - A personal blog about software development and Embedded development.
