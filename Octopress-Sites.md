@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [brycv.com](http://brycv.com) - Personal blog about hardware, OS X, iOS, BSD, Linux, and much more. Slightly customized theme.
 - [Tiny](http://www.tinyxd.tk) - A personal blog about software development and Embedded development.
 - [Agis on Rails](http://agis.heroku.com) - A blog of a new Rails developer
 - [Dann Luciano](http://blog.dannluciano.com.br) - A lifelong student of the art of programming computers!
