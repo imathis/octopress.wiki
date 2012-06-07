@@ -281,3 +281,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jeff Klukas](http://jeff.klukas.net) - A personal site with a hacked version of the default theme using -  - [FontAwesome](http://fortawesome.github.com/Font-Awesome/) for icons.
 - [Scott Muc](http://scottmuc.com/) - software dev blog with an extremely minimal theme
 - [Devin Wadsworth](http://devinwadsworth.com/) - personal blog using the slash theme
+- [HFASE - Octospora! :D](https://hfase.com/blog/archives) - HFase Diaspora* pod blog.
