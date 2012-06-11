@@ -284,3 +284,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [HFASE - Octospora! :D](https://hfase.com/blog/archives) - HFase Diaspora* pod blog.
 - [Use Your Loaf](http://useyourloaf.com) - iOS development blog
 - [Sébastien Han](http://sebastien-han.fr) - Personal website, Linux How-to
+- [noqqe.de](http://noqqe.de) - Personal Blog
