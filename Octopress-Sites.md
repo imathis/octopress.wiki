@@ -287,3 +287,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Sébastien Han](http://sebastien-han.fr) - Personal website, Linux How-to
 - [noqqe.de](http://noqqe.de) - Personal Blog
 - [tempus-fugit](http://tempusfugitlibrary.org) - Open source Java library project page, theme based on [alemelandri](https://twitter.com/#!/alemelandri)'s
+- [童童爸](http://jinleileiking.github.com) - 爱技术爱老婆爱童童的童童爸爸的博客
