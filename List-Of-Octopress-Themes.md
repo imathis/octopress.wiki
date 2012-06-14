@@ -19,5 +19,6 @@ Please include a link to the repo and preview url.
 * [compbits](https://github.com/iwinux/compbits) - [preview](http://blog.iwinux.info/)
 * [solarized](https://github.com/erikzaadi/solarized-octopress-theme) - Screenshots [dark](https://github.com/erikzaadi/solarized-octopress-theme/raw/master/images/dark.png) [light](https://github.com/erikzaadi/solarized-octopress-theme/raw/master/images/light.png)
 * [cocoaist](https://github.com/ahmet/cocoaist-octopress-theme) - [preview](http://cocoaist.github.com)
+* [oct2](https://github.com/bijumon/oct2) - [screenshot](https://raw.github.com/bijumon/oct2/master/oct2.png)
 
 (This is a brand new list - please help out by adding others)
