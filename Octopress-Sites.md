@@ -194,6 +194,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Terse Systems](http://tersesystems.com) - Personal blog
 - [rothwell.im](http://rothwell.im) - Personal blog of a CompSci student and would-be writer (custom theme, link log)
 - [Stirred Bits](http://stirredbits.com) - Simone D'Amico's personal blog
+- [Sindhu Kurnia](http://jgn.sokt.eu) - Personal Blog, tiny how-tos, life talks and more. Mostly in Bahasa.
 - [Sound and Complete](http://soundandcomplete.com) - Piotr Kaźmierczak's homepage and blog (customized theme). 
 - [Almir 'm3nd3s'](http://www.almirmendes.com) - Personal blog of [@m3nd3s](https://github.com/m3nd3s)
 
