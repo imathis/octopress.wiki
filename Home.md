@@ -22,3 +22,4 @@ See the full documentation at [Octopress.org](http://octopress.org)
 * [[3rd party plugins]]
 * [[List Of Octopress Themes]]
 * [[3rd Party Tools]]
+* [Use Simple Form to integrate a simple contact form.](http://getsimpleform.com/)
