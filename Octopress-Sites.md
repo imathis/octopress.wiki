@@ -293,3 +293,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [童童爸](http://jinleileiking.github.com) - 爱技术爱老婆爱童童的童童爸爸的博客
 - [Manufacturing Big Data](www.manufacturingbigdata.com) - System Insights corporate blog talking about manufacturing, big data, and technology
 - [I am maddy](http://iamaddy.com) - Personal Blog
+- [Murali KG](http://www.muralikg.in) - Personal Blog
