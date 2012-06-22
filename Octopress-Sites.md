@@ -294,3 +294,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Manufacturing Big Data](www.manufacturingbigdata.com) - System Insights corporate blog talking about manufacturing, big data, and technology
 - [I am maddy](http://iamaddy.com) - Personal Blog
 - [Murali KG](http://www.muralikg.in) - Personal Blog
+- [Nico Kaiser](http://siriux.net) - Personal Blog
