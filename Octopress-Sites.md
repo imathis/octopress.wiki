@@ -295,3 +295,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [I am maddy](http://iamaddy.com) - Personal Blog
 - [Murali KG](http://www.muralikg.in) - Personal Blog
 - [Nico Kaiser](http://siriux.net) - Personal Blog
+- [Roadfire Software](http://roadfiresoftware.com/) - Articles about Design, Development, and the Business of Software.
