@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 - [Eric Rafaloff](http://blog.ericrafaloff.com) - Personal blog about Ruby, Rails, tech, business, and anything else I think about.
+- [Geekbeing](http://www.geekbeing.com) - Blog about technology, programming, recently - design.  Mostly focused on Microsoft's stack and client-side.
 - [Tom Torsney-Weir](http://www.tomtorsneyweir.com) - Personal blog along with details about my Visualization research
 - [Project Hydraulics](http://projecthydraulics.org) - Blog about Project Hydraulics, a digital library workflow and request management tool developed by the University of Virginia Library.
 - [brycv.com](http://brycv.com) - Personal blog about hardware, OS X, iOS, BSD, Linux, and much more. Slightly customized theme.
