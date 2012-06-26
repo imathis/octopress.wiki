@@ -299,3 +299,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Roadfire Software](http://roadfiresoftware.com/) - Articles about Design, Development, and the Business of Software.
 - [ctrld.me](http://ctrld.me/) - Personal Blog (Russian)
 - [myhduck's](http://myhduck.github.com/) - Personal Blog
+- [Joe Jordan](http://joe-jordan.co.uk/) - Personal Blog
