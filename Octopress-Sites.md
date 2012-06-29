@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Snupt's Blog](http://snupt.com/) - Personal blog about Apple, Photography, Games, Films and anything else. (Russian language)
 - [Eric Rafaloff](http://blog.ericrafaloff.com) - Personal blog about Ruby, Rails, tech, business, and anything else I think about.
 - [Geekbeing](http://www.geekbeing.com) - Blog about technology, programming, recently - design.  Mostly focused on Microsoft's stack and client-side.
 - [Tom Torsney-Weir](http://www.tomtorsneyweir.com) - Personal blog along with details about my Visualization research
