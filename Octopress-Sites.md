@@ -303,3 +303,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [ctrld.me](http://ctrld.me/) - Personal Blog (Russian)
 - [myhduck's](http://myhduck.github.com/) - Personal Blog
 - [Joe Jordan](http://joe-jordan.co.uk/) - Personal Blog
+- [Shunz 顺子](http://shunz.me/) - Personal Blog (Chinese)
