@@ -305,3 +305,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Joe Jordan](http://joe-jordan.co.uk/) - Personal Blog
 - [Shunz 顺子](http://shunz.me/) - Personal Blog (Chinese)
 - [Dru Riley](http://www.drurly.com/) - Tutorials, Tips, and Troubleshooting
+- [Log4D](http://log4d.com/) - alswl's blog
