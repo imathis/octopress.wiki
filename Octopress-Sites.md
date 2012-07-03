@@ -308,3 +308,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Log4D](http://log4d.com/) - alswl's blog
 - [Simply David Nelson](http://www.simplydavidnelson.com) Software Engineering And Architecture
 - [leanagiletoolkit](http://leanagiletoolkit.com) - Open Source training and implementation materials for agile practitioners.
+- [Behind the GUI](http://behinder.github.com) - Personal Blog with some Tex, Emacs and development stuff (in progress)
