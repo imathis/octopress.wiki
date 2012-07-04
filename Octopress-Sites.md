@@ -8,6 +8,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Tiny](http://www.tinyxd.me) - A personal blog about software development and Embedded development.
 - [Agis on Rails](http://agis.heroku.com) - A blog of a new Rails developer
 - [Dann Luciano](http://blog.dannluciano.com.br) - A lifelong student of the art of programming computers!
+- [Herminio Torres](http://herminiotorres.com.br) - Don't ever give up!
 - [The Author Alcove Blog](http://authoralcove.com/blog/) - Tell us what authors you like and we'll let you know when they publish new books. 
 - [thekindofme](http://thekindof.me) - thoughts, rants and writeups from a geeky soul
 - [OX Is Me!](http://oxis.me) - oxcoder's blog,just like some new things.
