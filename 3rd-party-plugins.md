@@ -18,3 +18,4 @@
 - [Various Octopress Plugins](https://github.com/bmc/octopress-plugins) - A few Octopress plugins, including one to embed a GitHub commit in a post, and one to create a clickable image popup.
 - [Octopress Coderwall](https://github.com/robertkowalski/octopress-coderwall) - Adds your coderwall.com badges to the octopress sidebar
 - [Google Form](https://github.com/arshad/Google-Form-Octopress) - For embedding Google Forms in Octopress with custom CSS and validation. See a guide [here](http://www.donothackcore.com/blog/2012/05/06/contact-form-in-octopress/).
+- [Wikipedia Tag](https://github.com/pferreir/octopress-wikipedia) - Embeds a Wikipedia article summary in a post;
