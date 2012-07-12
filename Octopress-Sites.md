@@ -314,3 +314,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [chico @ blog](http://oblita.com/blog) - Octopress with kramdown personal blog
 - [Dissociated Press](http://dissociatedpress.net) - Personal Blog about open source, Linux, tech journalism, cloud computing, and random pop culture.
 - [made with tea](http://www.madewithtea.com) - Tea and Programming, Personal Blog
+- [eSteve's Blog](http://blog.earaya.com) - Code, Tech, Personal Blog
