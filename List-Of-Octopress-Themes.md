@@ -1,4 +1,3 @@
-
 Many of these can be installed with the following commands:
 
     $ git clone GIT_URL .themes/THEME_NAME
@@ -15,12 +14,12 @@ Please include a link to the repo and preview url.
 | [ethan][ethan]                    | [Preview][ethanp]                          | |
 | [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | |
 | [ji-octopress-theme][jot]         | [Preview][jotp]                            | |
-| [k-ui-octopress-theme][kuot]      | [Preview][kuotp]                           | |
+| [k-ui-octopress-theme][kuot]      | [Preview][kuotp]                           | Chinese |
 | [Alessandro Melandri's blog][amb] | [Preview][ambp]                            | |
 | [MrZhang.me][mzm]                 | [Preview][mzmp]                            | Chinese |
-| [object-octopress-theme][oot]     | [Preview][ootp]                            | |
-| [libingcun-octopress-theme][lot]  | [Preview][lotp]                            | |
-| [compbits][compbits]              | [Preview][compbitsp]                       | |
+| [object-octopress-theme][oot]     | [Preview][ootp]                            | Chinese |
+| [libingcun-octopress-theme][lot]  | [Preview][lotp]                            | Chinese |
+| [compbits][compbits]              | [Preview][compbitsp]                       | Chinese |
 | [solarized][sol]                  | Screenshots: [dark](solp1), [light][solp2] | |
 | [cocoaist][cocoaist]              | [Preview][cocoaistp]                       | |
 | [oct2][oct2]                      | [Screenshot][oct2p]                        | |
