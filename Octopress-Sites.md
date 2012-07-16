@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Christian Mauceri](http://www.mauceri.me) - Personal blog on what I do on AWS and IOS
 - [Codigo Minerva](http://www.codigominerva.com/) - A defunct fictional tabloid about bizarre news, satirical opinions and a guest column by a serial killer. (Spanish language)
 - [Snupt's Blog](http://snupt.com/) - Personal blog about Apple, Photography, Games, Films and anything else. (Russian language)
 - [Eric Rafaloff](http://blog.ericrafaloff.com) - Personal blog about Ruby, Rails, tech, business, and anything else I think about.
