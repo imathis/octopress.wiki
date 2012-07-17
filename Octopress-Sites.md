@@ -319,3 +319,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [eSteve's Blog](http://blog.earaya.com) - Code, Tech, Personal Blog
 - [Henning Glatter-Gotz](http://www.glatter-gotz.com) - Personal Bog about software development
 - [Techilm - Mustapha](http://techilm.com) - Site/Blog of a Freelance iOS Developer, talking about programming and technology
+- [jerry2yu@blog](http://blog.bookmark8.com) - Personal blog about code and tech.
