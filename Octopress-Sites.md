@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [halfss](http://blog.halfss.com) - blog life
 - [perl4science.github.com](http://perl4science.github.com) - A new site devoted to doing science with Perl
 - [Christian Mauceri](http://www.mauceri.me) - Personal blog on what I do on AWS and IOS
 - [Codigo Minerva](http://www.codigominerva.com/) - A defunct fictional tabloid about bizarre news, satirical opinions and a guest column by a serial killer. (Spanish language)
