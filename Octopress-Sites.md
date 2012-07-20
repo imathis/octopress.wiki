@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [The Pug Automatic](http://henrik.nyh.se) – Customized theme. Programming topics.
 - [halfss](http://blog.halfss.com) - blog life
 - [perl4science.github.com](http://perl4science.github.com) - A new site devoted to doing science with Perl
 - [Christian Mauceri](http://www.mauceri.me) - Personal blog on what I do on AWS and IOS
