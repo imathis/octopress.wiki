@@ -323,4 +323,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Techilm - Mustapha](http://techilm.com) - Site/Blog of a Freelance iOS Developer, talking about programming and technology
 - [jerry2yu@blog](http://blog.bookmark8.com) - Personal blog about code and tech.
 - [William's Blog](http://williamherry.com) - William's personal blog about Linux
+- [Mark Szymanski](http://mrminimalist.net/) - 
 - [Mark Szymanski](http://mrminimalist.net/) - Be Geeker.
