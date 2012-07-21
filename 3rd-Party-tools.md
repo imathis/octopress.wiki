@@ -1,1 +1,2 @@
 * [Octopress-snippets](http://abizern.org/octopress-snippets/) YASnippets that makes it easier to insert the boilerplate for some of the plugins
+* [Bloctoquote](https://addons.mozilla.org/en-US/firefox/addon/bloctoquote/) Adds a context-menu item to Firefox allowing you to quickly generate pre-formatted blockquotes from selected text in a web page.
