@@ -325,3 +325,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [William's Blog](http://williamherry.com) - William's personal blog about Linux
 - [Mark Szymanski](http://mrminimalist.net/) - 
 - [Lauyu’s teatable](https://lauyu.me/) - Be Geeker.
+- [Angelo Stavrow](http://angelostavrow.com) - Code, Tech & Photography -- creator of the [Bloctoquote for Octopress](https://addons.mozilla.org/en-US/firefox/addon/bloctoquote/) Firefox add-on.
