@@ -329,3 +329,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Angelo Stavrow](http://angelostavrow.com) - Code, Tech & Photography -- creator of the [Bloctoquote for Octopress](https://addons.mozilla.org/en-US/firefox/addon/bloctoquote/) Firefox add-on.
 - [Itnig Engineering Blog](http://engineering.itnig.net) - All the things we learn in our everyday work developing web applications.
 - [Worth Mentioning](http://blog.riemann.cc) – Personal Blog (linux, kde, ruby)
+- [Wakatta!](http://blog.wakatta.jp/) - Blog about Math, artificial intelligence and cool software examples of both.
+- [Carl's Dev Blog](http://carlhoerberg.github.com/blog/2012/03/29/run-jruby-on-heroku/) - Notes from a polyglot programmer (ruby).
