@@ -332,3 +332,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Wakatta!](http://blog.wakatta.jp/) - Blog about Math, artificial intelligence and cool software examples of both.
 - [Carl's Dev Blog](http://carlhoerberg.github.com/blog/2012/03/29/run-jruby-on-heroku/) - Notes from a polyglot programmer (ruby).
 - [Live geek or die tryin'](http://www.dinduks.com/) - A blog mainly about programming and web development.
+- [Martin Madsen](http://martinbmadsen.dk) - Personal tech blog with profile and portfolio
