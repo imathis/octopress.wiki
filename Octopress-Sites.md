@@ -334,3 +334,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Live geek or die tryin'](http://www.dinduks.com/) - A blog mainly about programming and web development.
 - [Martin Madsen](http://martinbmadsen.dk) - Personal tech blog with profile and portfolio
 - [Sachin Patil](http://sachinpatil.com) - Programming blog, mostly related to Java
+- [Yunus Durmus](http://homepage.tudelft.nl/9u76q) - Personal web page
