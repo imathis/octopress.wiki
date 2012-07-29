@@ -335,3 +335,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Martin Madsen](http://martinbmadsen.dk) - Personal tech blog with profile and portfolio
 - [Sachin Patil](http://sachinpatil.com) - Programming blog, mostly related to Java
 - [Yunus Durmus](http://homepage.tudelft.nl/9u76q) - Personal web page
+- [Valentin Bud](http://ing.enia.re/) - Personal technology blog.
