@@ -336,3 +336,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Sachin Patil](http://sachinpatil.com) - Programming blog, mostly related to Java
 - [Yunus Durmus](http://homepage.tudelft.nl/9u76q) - Personal web page
 - [Valentin Bud](http://ing.enia.re/) - Personal technology blog.
+- [Scott Cheng](http://scottcheng.com/) - Personal Website
