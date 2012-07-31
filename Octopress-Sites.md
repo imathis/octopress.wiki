@@ -339,3 +339,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Scott Cheng](http://scottcheng.com/) - Personal Website
 - [Aris S Ripandi](http://ardhe.web.id/) - Personal blog. Customized theme. About Linux, tech, computing, and programming
 - [Blog.SamWhited.com](http://blog.samwhited.com) — Physics, ecology, and computers (oh my!)
+- [davidcelis.com](http://davidcelis.com/) - Programming blog for Ruby and Rails.
