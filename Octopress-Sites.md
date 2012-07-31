@@ -337,3 +337,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Yunus Durmus](http://homepage.tudelft.nl/9u76q) - Personal web page
 - [Valentin Bud](http://ing.enia.re/) - Personal technology blog.
 - [Scott Cheng](http://scottcheng.com/) - Personal Website
+- [Aris S Ripandi](http://ardhe.web.id/) - Personal blog. Customized theme. About Linux, tech, computing, and programming
