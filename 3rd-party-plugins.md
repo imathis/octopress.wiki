@@ -19,3 +19,4 @@
 - [Octopress Coderwall](https://github.com/robertkowalski/octopress-coderwall) - Adds your coderwall.com badges to the octopress sidebar
 - [Google Form](https://github.com/arshad/Google-Form-Octopress) - For embedding Google Forms in Octopress with custom CSS and validation. See a guide [here](http://www.donothackcore.com/blog/2012/05/06/contact-form-in-octopress/).
 - [Wikipedia Tag](https://github.com/pferreir/octopress-wikipedia) - Embeds a Wikipedia article summary in a post;
+- [Octopress Category List](https://github.com/alswl/octopress-category-list) - This is a plugin based on [Octopress Tag Cloud](https://github.com/tokkonopapa/octopress-tagcloud), it fixed for utf-8, and use `category_cloud` instead of `tag_cloud`.
