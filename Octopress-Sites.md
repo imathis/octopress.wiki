@@ -27,6 +27,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Nikolaj Raahauge](http://blog.phoobar.org) - Personal blog w. music/vinyl/hifi/project mgt & software dev
 - [Lowstz Chen](https://blog.lowstz.org) - Personal blog   
 - [Kirk Patrick](http://www.kirk-patrick.com/) - (custom theme) Personal blog about behavior, development and startups.
+- [Abdullah Diaa](http://abdullahdiaa.com) -  (custom theme) Personal blog about web and mobile development .
 - [Corey Smith](http://www.coreynsmith.com/) - (custom theme) Personal blog, mostly nonsense and gibberish.
 - [Lokesh Dhakar](http://www.lokeshdhakar.com/) - (custom theme) Personal blog about UI design and development.
 - [Ryan Deussing](http://www.ryandeussing.com/) - (custom theme) personal blog
