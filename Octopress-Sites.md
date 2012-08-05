@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Fungible Clouds](http://blog.fungibleclouds.com) -  web log using Octopress
 - [icodewithlizard](http://icodewithlizard.com) -  Personal blog
 - [Krafft Prinzmetal](http://octo.thafaker.de) -  Trying the Octopress and playing around.
 - [The Pug Automatic](http://henrik.nyh.se) – Customized theme. Programming topics.
