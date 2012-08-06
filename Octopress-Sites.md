@@ -345,3 +345,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [enric.me](http://enric.me) - A personal blog.
 - [davidcelis.com](http://davidcelis.com/) - Programming blog for Ruby and Rails.
 - [Au coin d'une table](http://blog.isammoc.net) - Personnal blog about programming [fr].
+- [bascht.com](http://bascht.com) -  Baschts personal blog. Monospaced. [de]
