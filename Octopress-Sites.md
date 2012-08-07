@@ -346,3 +346,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Au coin d'une table](http://blog.isammoc.net) - Personnal blog about programming [fr].
 - [bascht.com](http://bascht.com) -  Baschts personal blog. Monospaced. [de]
 - [_here be dragons_](http://sajithdilshan.github.com/blog) - Sajith Dilshan's personal blog.
+- [One plus One is a slightly bigger One!](http://blog.sdqali.in) - Sadique Ali's blog on programming, football and other stuff.
