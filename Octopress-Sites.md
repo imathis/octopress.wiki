@@ -122,7 +122,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [My Musings](http://www.saewitz.com) - (Custom Theme) Daniel Saewitz's Musings
 - [Rodrigo Flores's Corner](http://blog.rlmflores.me/)
 - [Gilles Fabio](http://gillesfabio.com) - Gilles Fabio's personal website
-- [Sajith's Musings](http://sajithdilshan.github.com/) - Sajith Dilshan's personal blog
 - [Bigdinosaur Blog](http://blog.bigdinosaur.org/) - Personal blog, with talk about Nginx and Ubuntu and things (including specifics about Octopress on Nginx)
 - [Alejandro Soto](http://www.alejandrosoto.net) - Website with the blog as a news section. Customized the default theme to not look so 'blog-like'.
 - [John Costanzo](http://jcwebconcepts.net/) - Custom Web Developments
@@ -346,3 +345,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [davidcelis.com](http://davidcelis.com/) - Programming blog for Ruby and Rails.
 - [Au coin d'une table](http://blog.isammoc.net) - Personnal blog about programming [fr].
 - [bascht.com](http://bascht.com) -  Baschts personal blog. Monospaced. [de]
+- [_here be dragons_](http://sajithdilshan.github.com/blog) - Sajith Dilshan's personal blog.
