@@ -7,3 +7,7 @@ How do I keep Octopress, Ruby, and gem versions synchronized?
 **6 August 2012:** The most complete solution is to use [rbenv](https://github.com/sstephenson/rbenv) with the [bundler plugin](https://github.com/carsomyr/rbenv-bundler/). You should follow the installation and configuration instructions for [rbenv](https://github.com/sstephenson/rbenv) and then follow the Octopress [configuration instructions](http://octopress.org/docs/setup/). If you do not have the correct version of Ruby, be sure to follow [these instructions](http://octopress.org/docs/setup/rbenv/).
 
 A unsupported alternative is to modify the `.../octopress/Gemfile.lock` file. For example, if the version of Octopress that you are using specifies the 3.1.18 version of the `sass` gem but you have the 3.1.20 version of the gem installed, you can change the required version in the Gemfile.lock. **NOTE:** While this solution is expected to work, we cannot provide support for modified versions of Octopress.
+
+Why isn't Octopress a gem?
+------------
+**6 August 2012:** Octopress didn't start out as a gem converting it to a gem requires additional effort. Converting Octopress to a gem is in our plans but has not yet been targeted for a specific release. We are doing our best to weigh the effort and benefits of converting Octopress to a gem vs. adding new features and fixing bugs in the existing Octopress installation.
