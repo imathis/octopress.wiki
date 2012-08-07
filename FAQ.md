@@ -1,3 +1,9 @@
 Is Octopress's Disqus plugin compatible with the new Disqus 2012 format?
 -------------------
 **6 August 2012:** The existing Octopress Disqus plugin works with [Disqus 2012](http://blog.disqus.com/post/25017922977/the-new-disqus-2012) and no problems have been reported.
+
+How do I keep Octopress, Ruby, and gem versions synchronized? 
+-------------------
+**6 August 2012:** The most complete solution is to use [rbenv](https://github.com/sstephenson/rbenv) with the [bundler plugin](https://github.com/carsomyr/rbenv-bundler/). You should follow the installation and configuration instructions for [rbenv](https://github.com/sstephenson/rbenv) and then follow the Octopress [configuration instructions](http://octopress.org/docs/setup/). If you do not have the correct version of Ruby, be sure to follow [these instructions](http://octopress.org/docs/setup/rbenv/).
+
+A unsupported alternative is to modify the `.../octopress/Gemfile.lock` file. For example, if the version of Octopress that you are using specifies the 3.1.18 version of the `sass` gem but you have the 3.1.20 version of the gem installed, you can change the required version in the Gemfile.lock. **NOTE:** While this solution is expected to work, we cannot provide support for modified versions of Octopress.
