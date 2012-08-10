@@ -21,4 +21,5 @@
 - [Wikipedia Tag](https://github.com/pferreir/octopress-wikipedia) - Embeds a Wikipedia article summary in a post;
 - [Octopress Category List](https://github.com/alswl/octopress-category-list) - This is a plugin based on [Octopress Tag Cloud](https://github.com/tokkonopapa/octopress-tagcloud), it fixed for utf-8, and use `category_cloud` instead of `tag_cloud`.
 - [Octopress responsive video embed](https://github.com/optikfluffel/octopress-responsive-video-embed) - Helps you embed Youtube and Vimeo videos responsively to your Octopress since 2012.
-- [SoundCloud plugin for Jekyll](https://github.com/soupdiver/octopress-soundcloud) - Helps you embed stuff from soundcloud more easily to your Octopress.
+- [SoundCloud plugin for Jekyll](https://github.com/soupdiver/octopress-soundcloud) - Helps you embed stuff -from soundcloud more easily to your Octopress.
+- [Calendar plugin](https://github.com/neerajcse/octopress-calendar-aside) - Shows a calendar with navigable months and the dates on which posts are available link to the posts page. 
