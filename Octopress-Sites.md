@@ -351,3 +351,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [ylitalot.net](http://www.ylitalot.net/) - Personal photo blog [fi]
 - [阿宝的Blog](http:kiikoo.github.com)- Personal blog
 - [Vinh Nguyen](http://vinhnx.github.com) - Blog/Home site
+- [Eric Guo's blog.cloud-mes.com](http://blog.cloud-mes.com) - in HTML5, JavaScript, Ruby & Rails, Python, and Cloud MES!
