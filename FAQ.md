@@ -11,3 +11,7 @@ A unsupported alternative is to modify the `.../octopress/Gemfile.lock` file. Fo
 Why isn't Octopress a gem?
 ------------
 **6 August 2012:** Octopress didn't start out as a gem converting it to a gem requires additional effort. Converting Octopress to a gem is in our plans but has not yet been targeted for a specific release. We are doing our best to weigh the effort and benefits of converting Octopress to a gem vs. adding new features and fixing bugs in the existing Octopress installation.
+
+Misc Questions Discussed In Issues
+------------
+* How do I use images from my repository in my Octopress blog. See [issue 170](https://github.com/imathis/octopress/issues/701#issuecomment-7664070).
