@@ -350,3 +350,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Unlogic : I've got a keyboard, a compiler, and a whole lot of luck](http://unlogic.co.uk) - Personal blog on programming and related stuff
 - [ylitalot.net](http://www.ylitalot.net/) - Personal photo blog [fi]
 - [阿宝的Blog](http:kiikoo.github.com)- Personal blog
+- [Vinh Nguyen](http://vinhnx.github.com) - Blog/Home site
