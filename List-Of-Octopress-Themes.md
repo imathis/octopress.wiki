@@ -40,7 +40,7 @@ Please include a link to the repo and preview url.
 [jotp]: http://ivanjovanovic.com/
 [kuot]: https://github.com/kui/k-ui-octopress-theme
 [kuotp]: http://k-ui.jp/
-[darkstripes]: http://melandri.net/2012/07/23/darkstripes-octopress-theme-released/
+[darkstripes]: https://github.com/amelandri/darkstripes
 [amb]: http://melandri.net/2012/02/14/octopress-theme-customization/
 [ambp]: http://melandri.net/
 [mzm]: http://mrzhang.me/blog/blog-equals-github-plus-octopress.html
