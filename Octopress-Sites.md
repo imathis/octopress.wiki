@@ -356,3 +356,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Problem, Solving, and Failure](http://insikk.github.com) - share trails of problem solving.
 - [Ambidextrous Thoughts](http://matthewcopeland.me) - personal blog on sass, css, and visual design.
 - [Alertoid.com - Online media, brand and reputation monitoring for busy professionals](http://www.alertoid.com) - Blog for the SASS media/brand/reputation webapp.
+- [sub-reality.org - sub quality blogging](http://sub-reality.org) blog from [@optikfluffel](https://twitter.com/optikfluffel)
+- [Felix's sub-reality](http://felix.sub-reality.org) blog from [@soupdiver](https://twitter.com/soupdiver)
