@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Aspyct.org](http://aspyct.org) - open source, unix, algorithms... geek stuff :)
 - [Fungible Clouds](http://blog.fungibleclouds.com) -  web log using Octopress
 - [icodewithlizard](http://icodewithlizard.com) -  Personal blog
 - [Krafft Prinzmetal](http://octo.thafaker.de) -  Trying the Octopress and playing around.
