@@ -24,3 +24,4 @@
 - [SoundCloud plugin for Jekyll](https://github.com/soupdiver/octopress-soundcloud) - Helps you embed stuff -from soundcloud more easily to your Octopress.
 - [Calendar plugin](https://github.com/neerajcse/octopress-calendar-aside) - Shows a calendar with navigable months and the dates on which posts are available link to the posts page. 
 - [Liquid Tweet Tag for Jekyll and Octopress](https://github.com/scottwb/jekyll-tweet-tag) - A simple Liquid tag that makes it easy to embed tweets
+- [Twitter generated "about me" aside](https://github.com/dharFr/octo-about-me-from-twitter#octo-about-me-from-twitter) - Loads a few data from your twitter profile (avatar, name, location & description) and displays it on the octopress sidebar.
