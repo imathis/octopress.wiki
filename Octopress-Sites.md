@@ -360,3 +360,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [sub-reality.org - sub quality blogging](http://sub-reality.org) blog from [@optikfluffel](https://twitter.com/optikfluffel)
 - [Felix's sub-reality](http://felix.sub-reality.org) blog from [@soupdiver](https://twitter.com/soupdiver)
 - [Simply Patrick](http://simplypatrick.heroku.com) - Personal blog about software programming, in Traditional Chinese.
+- [Odino.org](http://odino.org) - REST, PHP, agile and development team
