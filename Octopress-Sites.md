@@ -362,3 +362,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Simply Patrick](http://simplypatrick.heroku.com) - Personal blog about software programming, in Traditional Chinese.
 - [Odino.org](http://odino.org) - REST, PHP, agile and development team
 - [Jane.ai](http://jane.ai) - Rico on the praxis of building Software
+- [Log(frac)](http://www.fraclog.com) - A blog about globality, efficience, education and recreation
