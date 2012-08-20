@@ -363,3 +363,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Odino.org](http://odino.org) - REST, PHP, agile and development team
 - [Jane.ai](http://jane.ai) - Rico on the praxis of building Software
 - [Log(frac)](http://www.fraclog.com) - A blog about globality, efficience, education and recreation
+- [/home/mike](http://www.ekd123.org) - about UNIX, *BSDs, Desktop, Programming, Chinese, ... and so on. Most are for hackers! =)
