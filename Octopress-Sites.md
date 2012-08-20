@@ -364,3 +364,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jane.ai](http://jane.ai) - Rico on the praxis of building Software
 - [Log(frac)](http://www.fraclog.com) - A blog about globality, efficience, education and recreation
 - [/home/mike](http://www.ekd123.org) - about UNIX, *BSDs, Desktop, Programming, Chinese, ... and so on. Most are for hackers! =)
+- [Mine of Unglittery Gold](http://blog.herenvarno.com) - [Edward] about Programming, Linux, Linnya and everything. 
