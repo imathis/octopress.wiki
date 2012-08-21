@@ -366,3 +366,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [/home/mike](http://www.ekd123.org) - about UNIX, *BSDs, Desktop, Programming, Chinese, ... and so on. Most are for hackers! =)
 - [Mine of Unglittery Gold](http://blog.herenvarno.com) - [Edward] about Programming, Linux, Linnya and everything. 
 - [SuperCat's Home](http://supercat-lab.org) - about Debian, GTK+, Programming, and RhythmCat Music Development.
+- [Nilesh Govindrajan](http://nileshgr.com) - A personal blog, to blog geeky stuff and rants.
