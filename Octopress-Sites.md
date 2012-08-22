@@ -369,3 +369,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Nilesh Govindrajan](http://nileshgr.com) - A personal blog, to blog geeky stuff and rants.
 - [three99](http://three99.com) - Blogging about programming and web development
 - [david m. johnson](http://davidmjohnson.me) - Tech blog 
+- [Gaël Gillard](http://blog.gaelgillard.com) - A personal blog mostly on programming and music
