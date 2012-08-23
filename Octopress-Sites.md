@@ -371,4 +371,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [three99](http://three99.com) - Blogging about programming and web development
 - [david m. johnson](http://davidmjohnson.me) - Tech blog 
 - [Gaël Gillard](http://blog.gaelgillard.com) - A personal blog mostly on programming and music
-- [Shiny Sparkly](http://shinysparkly.com) - A personal blog (DocBookXML, writing, Ruby, iOS, OSX, some ranting, and some Octopress hacking now ;-) )
+- [Shiny Sparkly](http://shinysparkly.com) - A personal blog (DocBookXML, writing, Ruby, iOS, OSX, Octopress hacking, and also ponies)
