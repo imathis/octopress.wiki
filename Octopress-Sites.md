@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [my.life.logging.Blog](http://www.shafranov.net) - Personal blog about my experience in development for Java Platform
 - [BrainDiscover.com](http://www.braindiscover.com/) - Personal Blog about self-development and internet business
 - [Aspyct.org](http://aspyct.org) - open source, unix, algorithms... geek stuff :)
 - [Fungible Clouds](http://blog.fungibleclouds.com) -  web log using Octopress
