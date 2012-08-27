@@ -26,3 +26,4 @@
 - [Liquid Tweet Tag for Jekyll and Octopress](https://github.com/scottwb/jekyll-tweet-tag) - A simple Liquid tag that makes it easy to embed tweets
 - [Twitter generated "about me" aside](https://github.com/dharFr/octo-about-me-from-twitter#octo-about-me-from-twitter) - Loads a few data from your twitter profile (avatar, name, location & description) and displays it on the octopress sidebar.
 - [Last.fm Recently listened tracks aside](https://github.com/roadhead/Octopress-LastFM-Aside) - This is a simple aside for Octopress that uses the Last.fm API to pull the most recently listened tracks from your account and displays it on the octopress sidebar.
+- [Related posts](https://github.com/jcftang/octopress-relatedposts) - A plugin to show related posts in an aside.
