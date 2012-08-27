@@ -8,6 +8,15 @@ How do I keep Octopress, Ruby, and gem versions synchronized?
 
 A unsupported alternative is to modify the `.../octopress/Gemfile.lock` file. For example, if the version of Octopress that you are using specifies the 3.1.18 version of the `sass` gem but you have the 3.1.20 version of the gem installed, you can change the required version in the Gemfile.lock. **NOTE:** While this solution is expected to work, we cannot provide support for modified versions of Octopress.
 
+Using Non-ASCII Characters In Your Blog
+-------------
+From [issue 729](https://github.com/imathis/octopress/issues/729#issuecomment-8063013), adding these two environment variables
+```
+export LC_CTYPE = en_US.UTF-8
+export LANG = en_US.UTF-8
+```
+will fix the problem for UTF characters.
+
 Why isn't Octopress a gem?
 ------------
 **6 August 2012:** Octopress didn't start out as a gem. Converting it to a gem requires additional effort. Converting Octopress to a gem is in our plans but has not yet been targeted for a specific release. We are doing our best to weigh the effort and benefits of converting Octopress to a gem vs. adding new features and fixing bugs in the existing Octopress installation.
