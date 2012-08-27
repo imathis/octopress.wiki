@@ -44,6 +44,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Christian Oestreich](http://www.christianoestreich.com/) - Grails, Groovy & Java blog
 - [Mario Visic](http://www.mariovisic.com/) - Rails / personal blog
 - [Brandon Mathis](http://brandonmathis.com) - (custom theme) - _I passionately blog about design_
+- [Stanislav Spiridonov](http://spiridonov.pro) - Personal/programming/drawing blog (slightly customized theme)
 - [Matt Harrison](http://hairysun.com/) - Python, eBooks, emacs
 - [yagnesh raghava](http://yagnesh.org) - personal blog/site boring stuff
 - [Nome do Jogo](http://nomedojogo.com) - Carlos Brando's blog
