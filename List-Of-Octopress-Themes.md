@@ -22,7 +22,6 @@ Please include a link to the repo and preview url.
 | [libingcun-octopress-theme][lot]  | [Preview][lotp]                            | Chinese |
 | [compbits][compbits]              | [Preview][compbitsp]                       | Chinese |
 | [solarized][sol]                  | Screenshots: [dark][solp1], [light][solp2] | |
-| [cocoaist][cocoaist]              | [Preview][cocoaistp]                       | |
 | [oct2][oct2]                      | [Screenshot][oct2p]                        | |
  
 (This is a brand new list - please help out by adding others)
