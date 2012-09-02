@@ -378,4 +378,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Shiny Sparkly](http://shinysparkly.com) - A personal blog (DocBookXML, writing, Ruby, iOS, OSX, Octopress hacking, and also ponies)
 - [Rake Routes](http://rakeroutes.com) - A Ruby and Rails programming blog by Stephen Ball
 - [The Laughingmaus](http://laughingmaus.com) - Nancy Carroll's personal blog.  Mostly about books and writing with the occasional something else thrown in for good measure.
-- [Learning by example](http:erick2red.github.com) - A personal blog about programming stuff.
+- [Learning by example](http://erick2red.github.com) - A personal blog about programming stuff.
+- [Juan Antonio F. M.](http://juanantonio.fm) - A personal blog about sysadmin, programming and robotics
