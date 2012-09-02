@@ -28,3 +28,4 @@
 - [Last.fm Recently listened tracks aside](https://github.com/roadhead/Octopress-LastFM-Aside) - This is a simple aside for Octopress that uses the Last.fm API to pull the most recently listened tracks from your account and displays it on the octopress sidebar.
 - [Related posts](https://github.com/jcftang/octopress-relatedposts) - A plugin to show related posts in an aside.
 - [Highlight](https://github.com/thesp0nge/octopress_highlight_plugin) - A plugin to highlight a piece of text.
+- [Jekyll Datachart](https://github.com/punker76/jekyll_datachart) - Jekyll plugin to easily embed data charts with pace and elevation that you recorded in a tcx-file (gpx, kml later?).
