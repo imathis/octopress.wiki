@@ -23,6 +23,7 @@ Please include a link to the repo and preview url.
 | [compbits][compbits]              | [Preview][compbitsp]                       | Chinese |
 | [solarized][sol]                  | Screenshots: [dark][solp1], [light][solp2] | |
 | [oct2][oct2]                      | [Screenshot][oct2p]                        | |
+| [Villainy][vlny] (inspired by svbtle)                      | [Screenshot][vlnyp]                        | |
  
 (This is a brand new list - please help out by adding others)
 
@@ -58,3 +59,5 @@ Please include a link to the repo and preview url.
 [cocoaistp]: http://cocoaist.org/
 [oct2]: https://github.com/bijumon/oct2
 [oct2p]: https://raw.github.com/bijumon/oct2/master/oct2.png
+[vlny]: https://github.com/drunkdev/villainy-octopress-theme
+[vlnyp]: http://dl.dropbox.com/u/4479354/Screenshots/sih9btflej5s.png
