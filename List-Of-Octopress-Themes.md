@@ -15,7 +15,7 @@ Please include a link to the repo and preview url.
 | [ethan][ethan]                    | [Preview][ethanp]                          | |
 | [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | |
 | [ji-octopress-theme][jot]         | [Preview][jotp]                            | |
-| [k-ui-octopress-theme][kuot]      | [Preview][kuotp]                           | Chinese |
+| [k-ui-octopress-theme][kuot]      | [Preview][kuotp]                           | Japanese |
 | [DarkStripes][darkstripes] (was [Alessandro Melandri's blog][amb]) | [Preview][ambp]                            | Updated, now it's a full theme|
 | [MrZhang.me][mzm]                 | [Preview][mzmp]                            | Chinese |
 | [object-octopress-theme][oot]     | [Preview][ootp]                            | Chinese |
