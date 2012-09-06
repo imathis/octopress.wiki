@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Bastards Book of Photography](http://photography.bastardsbook.com) - A beginner's guide to manual photography
 - [Integrating Design](http://hilary.github.com) - Coder blog, full stack web dev
 - [Life of a Geek](http://geek.era.ee) - Personal blog of independant developer/geek, mostly about software tweaks on OSX, ruby, android. 
 - [my.life.logging.Blog](http://www.shafranov.net) - Personal blog about my experience in development for Java Platform
