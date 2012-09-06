@@ -29,3 +29,4 @@
 - [Related posts](https://github.com/jcftang/octopress-relatedposts) - A plugin to show related posts in an aside.
 - [Highlight](https://github.com/thesp0nge/octopress_highlight_plugin) - A plugin to highlight a piece of text.
 - [Jekyll Datachart](https://github.com/punker76/jekyll_datachart) - Jekyll plugin to easily embed data charts with pace and elevation that you recorded in a tcx-file (gpx, kml later?).
+- [File Binder](https://github.com/aycabta/octopress-file-binder) - Attach some images or other files to the entry.
