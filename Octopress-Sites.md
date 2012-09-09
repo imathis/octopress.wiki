@@ -1,4 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Jeremy Morgan Dot Com](http://www.jeremymorgan.com) - Blog about Programming, Web Development and SEO
+- [The Cloudy Sandbox](http://cloudysandbox.phpfogapp.com/) - A blog about Cloud Computing and Hosting
 - [Bastards Book of Photography](http://photography.bastardsbook.com) - A beginner's guide to manual photography
 - [Integrating Design](http://hilary.github.com) - Coder blog, full stack web dev
 - [Life of a Geek](http://geek.era.ee) - Personal blog of independant developer/geek, mostly about software tweaks on OSX, ruby, android. 
