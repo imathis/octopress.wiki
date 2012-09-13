@@ -362,7 +362,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [阿宝的Blog](http:kiikoo.github.com)- Personal blog
 - [Vinh Nguyen](http://vinhnx.github.com) - Blog/Home site
 - [Eric Guo's blog.cloud-mes.com](http://blog.cloud-mes.com) - in HTML5, JavaScript, Ruby & Rails, Python, and Cloud MES!
-- [James Brooks](http://jbrooks.me.uk) - Personal Blog, Web Development, Cocoa, etc
+- [James Brooks](http://james.brooks.so) - Personal Blog, Web Development, Cocoa, etc
 - [Problem, Solving, and Failure](http://insikk.github.com) - share trails of problem solving.
 - [Ambidextrous Thoughts](http://matthewcopeland.me) - personal blog on sass, css, and visual design.
 - [Alertoid.com - Online media, brand and reputation monitoring for busy professionals](http://www.alertoid.com) - Blog for the SASS media/brand/reputation webapp.
