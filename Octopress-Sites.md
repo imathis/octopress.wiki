@@ -384,3 +384,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [The Laughingmaus](http://laughingmaus.com) - Nancy Carroll's personal blog.  Mostly about books and writing with the occasional something else thrown in for good measure.
 - [Learning by example](http://erick2red.github.com) - A personal blog about programming stuff.
 - [Juan Antonio F. M.](http://juanantonio.fm) - A personal blog about sysadmin, programming and robotics
+- [Mark Dalgleish](http://markdalgleish.com) - Personal blog, JavaScript and front-end development.
