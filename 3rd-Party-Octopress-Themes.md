@@ -9,6 +9,7 @@ Please include a link to the repo and preview url.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
+| [foxslide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful hero
 | [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
 | [slash][slash]                    | [Preview][slashp]                          | |
@@ -28,6 +29,8 @@ Please include a link to the repo and preview url.
  
 (This is a brand new list - please help out by adding others)
 
+[foxs]: http://www.adrianartiles.com
+[foxr]: https://github.com/sevenadrian/foxslide
 [ob]: https://github.com/barmstrong/octopress-bootstrap
 [obp]: http://brianarmstrong.org/
 [bt]: https://github.com/bkutil/bootstrap-theme
