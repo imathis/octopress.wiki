@@ -9,7 +9,7 @@ Please include a link to the repo and preview url.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
-| [foxslide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slide-over hero
+| [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slide-over hero
 | [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
 | [slash][slash]                    | [Preview][slashp]                          | |
