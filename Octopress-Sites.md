@@ -385,3 +385,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Learning by example](http://erick2red.github.com) - A personal blog about programming stuff.
 - [Juan Antonio F. M.](http://juanantonio.fm) - A personal blog about sysadmin, programming and robotics
 - [Mark Dalgleish](http://markdalgleish.com) - Personal blog, JavaScript and front-end development.
+- [Lev Gorodinski](http://gorodinski.com) - Personal blog about software development, mathematics and philosophy.
