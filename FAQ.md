@@ -23,4 +23,5 @@ Why isn't Octopress a gem?
 
 Misc Questions Discussed In Issues
 ------------
-* How do I use images from my repository in my Octopress blog. See [issue 170](https://github.com/imathis/octopress/issues/701#issuecomment-7664070).
+* How do I use images from my repository in my Octopress blog. See [issue 701](https://github.com/imathis/octopress/issues/701#issuecomment-7664070).
+* How can I host 2 or more Octopress blogs in one domain. See [issue 708](https://github.com/imathis/octopress/issues/708) and [Gist 3734671](https://gist.github.com/3734671).
