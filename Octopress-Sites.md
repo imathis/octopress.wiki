@@ -387,4 +387,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Juan Antonio F. M.](http://juanantonio.fm) - A personal blog about sysadmin, programming and robotics
 - [Mark Dalgleish](http://markdalgleish.com) - Personal blog, JavaScript and front-end development.
 - [Lev Gorodinski](http://gorodinski.com) - Personal blog about software development, mathematics and philosophy.
-- [HM's BLOG](http://huangming.org) - Personal blog，nothing there but my diary. And just play it.
+- [HM's BLOG](http://huangming.org) - Personal blog，nothing there but my diary. And just play it.（chinese）
