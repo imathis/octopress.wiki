@@ -389,3 +389,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Lev Gorodinski](http://gorodinski.com) - Personal blog about software development, mathematics and philosophy.
 - [HM's BLOG](http://huangming.org) - Personal blog，nothing there but my diary. And just play it.（chinese）
 - [Technokracy](http://technokracy.net) - Pointless since 2004.
+- [Andrew Shuttleworth](http://ashuttleworth.com) - Personal blog about writing, typography, marketing, design, and other stuff.
