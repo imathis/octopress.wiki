@@ -34,7 +34,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Rodrigo Martins](http://rrmartins.github.com) - Ruby Developer Blog, and passionate about technology. Used slash. [@rrmartins](https://github.com/rrmartins)
 - [AnthonyJoseph](http://makerbreaker.com) - A blog of a hacker, maker, and entrepreneur.
 - [Tzeng Yuxio](http://tzengyuxio.me) - A blog of a developer lived in Taipei.
-- [DU.^Art_%Dev](http://hivan.me/) -  DUART-About CG and Android! /Maya/Zbrush/Android/and more...
+- [duart](http://hivan.me/) -  DUART- Design and Develop!
 - [Luoluo](http://luoluo.github.com/) -Personal blog cs/life/note/math
 - [Nikolaj Raahauge](http://blog.phoobar.org) - Personal blog w. music/vinyl/hifi/project mgt & software dev
 - [Lowstz Chen](https://blog.lowstz.org) - Personal blog   
