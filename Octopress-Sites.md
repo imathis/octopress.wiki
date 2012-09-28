@@ -391,3 +391,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Technokracy](http://technokracy.net) - Pointless since 2004.
 - [Andrew Shuttleworth](http://ashuttleworth.com) - Personal blog about writing, typography, marketing, design, and other stuff. Custom theme built from scratch.
 - [zorbash](http://zorbash.github.com) - Web development blog
+- [Perseo's Blog](http://perseo.desdelinux.net) - GNU/Linux, Free Culture and Software blog (spanish).
