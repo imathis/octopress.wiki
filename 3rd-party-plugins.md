@@ -30,4 +30,4 @@
 - [Highlight](https://github.com/thesp0nge/octopress_highlight_plugin) - A plugin to highlight a piece of text.
 - [Jekyll Datachart](https://github.com/punker76/jekyll_datachart) - Jekyll plugin to easily embed data charts with pace and elevation that you recorded in a tcx-file (gpx, kml later?).
 - [File Binder](https://github.com/aycabta/octopress-file-binder) - Attach some images or other files to the entry.
--[Douban favorite show](https://github.com/dongweiming/octopress-douban_favorite_show) - Display douban favorite show on the awesome blog system Octopress
+-[Douban favorite show](https://github.com/dongweiming/octopress-douban_favorite_show) - Display douban favorite show on the awesome blog system Octopress.
