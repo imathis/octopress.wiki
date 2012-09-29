@@ -26,6 +26,7 @@ Please include a link to the repo and preview url.
 | [oct2][oct2]                      | [Screenshot][oct2p]                        | |
 | [oct2-orange][oct2-o]                      | [Screenshot][oct2-op]                        | |
 | [Villainy][vlny] (inspired by svbtle)                      | [Screenshot][vlnyp]                        | |
+| [octopress-design][geekslondon]                     | [Preview here ][geeks] or [here][barcamp]                       | |
  
 (This is a brand new list - please help out by adding others)
 
@@ -67,3 +68,6 @@ Please include a link to the repo and preview url.
 [oct2-op]: https://raw.github.com/roberto/oct2-orange/master/screenshot.png
 [vlny]: https://github.com/drunkdev/villainy-octopress-theme
 [vlnyp]: http://dl.dropbox.com/u/4479354/Screenshots/sih9btflej5s.png
+[geeks]: http://geeksoflondon.com/
+[barcamp]: http://barcampberkshire.com
+[geekslondon]: https://github.com/geeksoflondon/octopress-design
