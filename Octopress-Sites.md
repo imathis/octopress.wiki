@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 - [Andres Marrugo Dot Net](http://andresmarrugo.net/) - Two octopress blogs in one domain (Spanish+English). A PhD student's personal blog and website (custom theme).
+- [Defidelis.com](http://defidelis.com/) - Rafael Fidelis personal blog :).
 - [Jeremy Morgan Dot Com](http://www.jeremymorgan.com) - Blog about Programming, Web Development and SEO
 - [The Cloudy Sandbox](http://cloudysandbox.phpfogapp.com/) - A blog about Cloud Computing and Hosting
 - [Bastards Book of Photography](http://photography.bastardsbook.com) - A beginner's guide to manual photography
