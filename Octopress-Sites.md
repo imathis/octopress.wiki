@@ -394,3 +394,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [zorbash](http://zorbash.github.com) - Web development blog
 - [Perseo's Blog](http://perseo.desdelinux.net) - GNU/Linux, Free Culture and Software blog (spanish).
 - [小明明s à domicile](http://www.dongwm.com) - Personal blog about gentoo, lisp, ruby, python in Chinese.
+- [雨吁](http://shadow.ma "雨吁 - 何以言知") - Personal blog (Chinese).
