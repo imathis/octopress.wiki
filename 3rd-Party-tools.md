@@ -1,2 +1,3 @@
 * [Octopress-snippets](http://abizern.org/octopress-snippets/) YASnippets that makes it easier to insert the boilerplate for some of the plugins
 * [Bloctoquote](https://addons.mozilla.org/en-US/firefox/addon/bloctoquote/) Adds a context-menu item to Firefox allowing you to quickly generate pre-formatted blockquotes from selected text in a web page.
+* [link-checker](http://www.ryanalynporter.com/2012/10/06/introducing-the-link-checker-ruby-gem/) Quickly and painlessly check all of the external links in your Octopress site.
