@@ -393,7 +393,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Technokracy](http://technokracy.net) - Pointless since 2004.
 - [Andrew Shuttleworth](http://ashuttleworth.com) - Personal blog about writing, typography, marketing, design, and other stuff. Custom theme built from scratch.
 - [zorbash](http://zorbash.github.com) - Web development blog
-- [Perseo's Blog](http://perseo.desdelinux.net) - GNU/Linux, Free Culture and Software blog (spanish).
+- [Perseo's Blog](http://perseo.desdelinux.net) - Octopress, GNU/Linux, Free Culture and Software blog (spanish).
 - [小明明s à domicile](http://www.dongwm.com) - Personal blog about gentoo, lisp, ruby, python in Chinese.
 - [雨吁](http://shadow.ma "雨吁 - 何以言知") - Personal blog (Chinese).
 - [brandon.si](http://brandon.si) - the code, projects and art of Brandon Simmons
