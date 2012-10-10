@@ -398,3 +398,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [雨吁](http://shadow.ma "雨吁 - 何以言知") - Personal blog (Chinese).
 - [brandon.si](http://brandon.si) - the code, projects and art of Brandon Simmons
 - [Anh Do's Blog](http://anhdo.net/) - Web development blog
+- [BobbyCox dot Net](http://www.bobbycox.net/octopress/blog/) - Personal blog about God in my life, family and Tech.
