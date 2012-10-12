@@ -294,7 +294,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [SearchBox.io Blog](http://blog.searchbox.io) - Company blog - ElasticSearch as service.
 - [adam parnes dot com](http://adamparnes.com) - A personal blog about technology, culture and what's on my mind.
 - [Hong Xu](http://www.hong.me) - Personal website and blog
-- [donothackcore](http://www.donothackcore.com) - Notes on Drupal, Node, Ruby, Mobile and other Programming Ramblings.
+- [Arshad](http://arshad.github.com) - Programming Ramblings.
 - [Binary Thoughts](http://www.riaanhanekom.com) - Personal technology blog.
 - [Virendra Rajput](http://bkvirendra.github.com/) - Code the WWW
 - [電気羊の執務室(Office of Electric Sheep)](http://blog.satrex.jp) - [custom theme] About scripts, tools & designs in Japanese.
