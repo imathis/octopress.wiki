@@ -27,7 +27,7 @@ Please include a link to the repo and preview url.
 | [oct2-orange][oct2-o]                      | [Screenshot][oct2-op]                        | |
 | [Villainy][vlny] (inspired by svbtle)                      | [Screenshot][vlnyp]                        | |
 | [octopress-design][geekslondon]                     | [Preview here ][geeks] or [here][barcamp]                       | |
- 
+| [classic dark and light][octopress-themes] | [Preview][octopress-themes] |  |
 (This is a brand new list - please help out by adding others)
 
 [foxs]: http://www.adrianartiles.com
@@ -71,3 +71,4 @@ Please include a link to the repo and preview url.
 [geeks]: http://geeksoflondon.com/
 [barcamp]: http://barcampberkshire.com
 [geekslondon]: https://github.com/geeksoflondon/octopress-design
+[octopress-themes]: http://octopressthemes.com
