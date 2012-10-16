@@ -32,3 +32,4 @@
 - [File Binder](https://github.com/aycabta/octopress-file-binder) - Attach some images or other files to the entry.
 - [Douban favorite show](https://github.com/dongweiming/octopress-douban_favorite_show) - Display douban favorite show on the awesome blog system Octopress.
 - [Flickr Badge](https://github.com/chronon/Octopress-Flickr-Badge) - Display Flickr photos in the Octopress sidebar, with some configurable options. This plugin does not require a Flickr API key.
+- [Feed Aggregator](http://erikerlandson.github.com/blog/2012/10/05/hosting-a-blog-feed-aggregator-with-octopress/) - Octopress plugin to allow turnkey support for hosting a blog feed aggregator.
