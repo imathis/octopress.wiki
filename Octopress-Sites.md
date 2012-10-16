@@ -400,3 +400,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [brandon.si](http://brandon.si) - the code, projects and art of Brandon Simmons
 - [Anh Do's Blog](http://anhdo.net/) - Web development blog
 - [BobbyCox dot Net](http://www.bobbycox.net/octopress/blog/) - Personal blog about God in my life, family and Tech.
+- [Lennu.net](http://www.lennu.net/) - Quality blog about programming and technology. News, tutorials and experiences about cool technologies.
