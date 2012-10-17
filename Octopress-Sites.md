@@ -401,4 +401,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Anh Do's Blog](http://anhdo.net/) - Web development blog
 - [BobbyCox dot Net](http://www.bobbycox.net/octopress/blog/) - Personal blog about God in my life, family and Tech.
 - [Lennu.net](http://www.lennu.net/) - Quality blog about programming and technology. News, tutorials and experiences about cool technologies.
-- [multunus.com](http://www.multunus.com) - Company Website
+- [Multunus.com](http://www.multunus.com) - Company Website. Key Features include:
+  - Blog with Author-wise and Category-wise filters
+  - Team Page with Lightboxes for details
+  - Tumblr Feed Integration
