@@ -405,3 +405,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
   - Blog with Author-wise and Category-wise filters
   - Team Page with Lightboxes for details
   - Tumblr Feed Integration
+- [piratecode.com.br](http://piratecode.com.br) - Personal website for Rafael Apocalypse. Based on BlogTheme by: [rastersize](https://github.com/rastersize/BlogTheme)
