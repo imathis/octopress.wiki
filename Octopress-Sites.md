@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Nicinabox](http://nicinabox.com) - Personal blog on beer and programming
 - [Coding and Me](http://hindol.github.com/) - A personal blog, :)
 - [Andres Marrugo Dot Net](http://andresmarrugo.net/) - Two octopress blogs in one domain (Spanish+English). A PhD student's personal blog and website (custom theme).
 - [Defidelis.com](http://defidelis.com/) - Rafael Fidelis personal blog :).
