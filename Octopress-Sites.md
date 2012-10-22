@@ -411,3 +411,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Swy.me](http://swy.me) - A blog about designing websites, local brews & gadgets.
 - [Larry Price](http://larryprice.github.com/) - Technical programming blog.
 - [Mufid](http://mufid.github.com/) - Personal programming and hacking stuff
+- [Goofansu](http://goofansu.com/) - Personal blog about Erlang
