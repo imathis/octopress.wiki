@@ -413,3 +413,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Larry Price](http://larryprice.github.com/) - Technical programming blog.
 - [Mufid](http://mufid.github.com/) - Personal programming and hacking stuff
 - [Goofansu](http://goofansu.com/) - Personal blog about Erlang
+- [Masayuki Hatta](http://www.mhatta.org/) - Personal blog from Japan
