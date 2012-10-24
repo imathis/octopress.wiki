@@ -35,3 +35,4 @@
 - [Feed Aggregator](http://erikerlandson.github.com/blog/2012/10/05/hosting-a-blog-feed-aggregator-with-octopress/) - Octopress plugin to allow turnkey support for hosting a blog feed aggregator.
 - [List by Author](https://github.com/multunus/jekyll-author-plugin) - Plugin to generate listing of posts by author. Also provides a Liquid filter for adding links for author to the listing page.
 - [Popular Posts](https://github.com/octopress-themes/popular-posts) - Plugin which generates a popular posts asides section. Popularity is calculated based on page rank.
+- [jekyll-assets](https://github.com/ixti/jekyll-assets/) - Rails-alike assets pipelines for Jekyll/Octopress
