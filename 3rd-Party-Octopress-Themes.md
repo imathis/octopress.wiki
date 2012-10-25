@@ -74,4 +74,4 @@ Please include a link to the repo and preview url.
 [geekslondon]: https://github.com/geeksoflondon/octopress-design
 [octopress-themes]: http://octopressthemes.com
 [greyshade]: https://github.com/shashankmehta/greyshade
-[sm]: http://shashankmehta.in
+[sm]: http://shashankmehta.in/archive/2012/greyshade.html
