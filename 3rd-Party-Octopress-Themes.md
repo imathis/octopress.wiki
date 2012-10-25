@@ -9,6 +9,7 @@ Please include a link to the repo and preview url.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
+| [Greyshade][greyshade]            | [Preview][sm]                              | Minimal
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
 | [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
@@ -72,3 +73,5 @@ Please include a link to the repo and preview url.
 [barcamp]: http://barcampberkshire.com
 [geekslondon]: https://github.com/geeksoflondon/octopress-design
 [octopress-themes]: http://octopressthemes.com
+[greyshade]: https://github.com/shashankmehta/greyshade
+[sm]: http://shashankmehta.in
