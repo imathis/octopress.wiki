@@ -36,7 +36,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [thekindofme](http://thekindof.me) - thoughts, rants and writeups from a geeky soul
 - [OX Is Me!](http://oxis.me) - oxcoder's blog,just like some new things.
 - [Anonymous Dragoon's Blog](http://dragoonz.github.com) - A Chinese Octopress Blog ACG/*nix/Mac/WP7/G+ 
-- [Rodrigo Martins](http://rrmartins.github.com) - Ruby Developer Blog, and passionate about technology. Used slash. [@rrmartins](https://github.com/rrmartins)
+- [Rodrigo Martins](http://rrmartins.github.com) - Ruby Developer Blog, and passionate about technology.  [@rrmartins](https://github.com/rrmartins)
 - [AnthonyJoseph](http://makerbreaker.com) - A blog of a hacker, maker, and entrepreneur.
 - [Tzeng Yuxio](http://tzengyuxio.me) - A blog of a developer lived in Taipei.
 - [duart](http://hivan.me/) -  DUART- Design and Develop!
