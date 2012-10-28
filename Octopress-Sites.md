@@ -74,6 +74,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Kenny Meyer](http://kennym.github.com/) - personal blog
 - [Dan Higham](http://high.am/) - personal blog
 - [Frederic Cambus](http://www.cambus.net/) - personal blog
+- [Frederic Cambus](http://www.cambus.org/) - text mode artist
 - [Sam who?](http://www.samwho.co.uk/) - personal blog
 - [Josh Comer](http://jjcomer.github.com/) - personal blog
 - [C0deMaver1ck](http://C0deMaver1ck.github.com/) - personal blog
