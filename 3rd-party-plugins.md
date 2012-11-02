@@ -38,4 +38,4 @@
 - [jekyll-assets](https://github.com/ixti/jekyll-assets/) - Rails-alike assets pipelines for Jekyll/Octopress
 - [Slideshare Plugin](https://github.com/PeterHamilton/Octopress-Slideshare-Plugin) A simple Liquid tag to include slideshare presentations
 - [Speaker Deck Plugin](https://github.com/saxonmatt/Octopress-SpeakerDeck-Plugin) A simple Liquid tag to include Speaker Deck presentations
-- [Sina Weibo Follow Button](https://github.com/zlu/octopress-sinaweibo) Adds follow button and follower count to side bar.
+- [Sina Weibo Follow and Share Buttons](https://github.com/zlu/octopress-sinaweibo) Adds follow button and follower count to side bar; adds share button at the bottom of blog entry.  Chinese audience cannot access Facebook/Twitter/GooglePlus, yet.
