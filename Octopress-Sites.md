@@ -420,3 +420,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Andrea Scarpino](http://www.andreascarpino.it/) - Personal blog, hosted on Dropbox
 - [Breaking the 5thWall](http://blog.the5thwall.net) - Personal blog
 - [João Víctor Rocon Maia](http://blog.joaovrmaia.com) - Personal blog
+- [Gray Duck Labs](http://www.grayducklabs.com) - Business site and blog for Gray Duck Labs, a web/mobile product design consultancy
