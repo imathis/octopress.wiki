@@ -423,4 +423,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Gray Duck Labs](http://www.grayducklabs.com) - Business site and blog for Gray Duck Labs, a web/mobile product design consultancy
 - [Brendan Tobolaski](http://tobolaski.com) - Personal blog
 - [mishadoff thoughts](http://mishadoff.github.com/) - Random thoughts about programming, mostly clojure
-- [roy dev blog](http://blog.roydev.me/) - Personal blog
+- [roy dev blog](http://blog.roydev.me/) - Personal blog, Blog about Programming
