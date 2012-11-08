@@ -39,3 +39,4 @@
 - [Slideshare Plugin](https://github.com/PeterHamilton/Octopress-Slideshare-Plugin) A simple Liquid tag to include slideshare presentations
 - [Speaker Deck Plugin](https://github.com/saxonmatt/Octopress-SpeakerDeck-Plugin) A simple Liquid tag to include Speaker Deck presentations
 - [Sina Weibo Follow and Share Buttons](https://github.com/zlu/octopress-sinaweibo) Adds follow button and follower count to side bar; adds share button at the bottom of blog entry.  Chinese audience cannot access Facebook/Twitter/GooglePlus, yet.
+- [CodePen Plugin](https://github.com/riddla/octopress-codepen) – Plugin to embed CodePens. [See Demo](http://volker-rose.de/blog/codepen-plugin-for-octopress/)
