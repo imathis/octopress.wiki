@@ -424,3 +424,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Brendan Tobolaski](http://tobolaski.com) - Personal blog
 - [mishadoff thoughts](http://mishadoff.github.com/) - Random thoughts about programming, mostly clojure
 - [roy dev blog](http://blog.roydev.me/) - Personal blog, Blog about Programming
+- [Sebastian Dahlgren](http://sebastiandahlgren.se) - Personal blog (programming, cloud computing etc)
