@@ -415,7 +415,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Mufid](http://mufid.github.com/) - Personal programming and hacking stuff
 - [Goofansu](http://goofansu.com/) - Personal blog about Erlang
 - [Masayuki Hatta a.k.a. mhatta](http://www.mhatta.org/) - Personal blog from Japan
-- [CosmologyTaskForce](http://cosmologytaskforce.github.com/) - A site for Cosmology surveys and probes
+- [CosmologyTaskForce](http://cosmologytaskforce.github.com/CosmologyTaskForce) - A site for Cosmology surveys and probes
 - [@zlu](http://www.zlu.me) - Programming, maybe more
 - [Andrea Scarpino](http://www.andreascarpino.it/) - Personal blog, hosted on Dropbox
 - [Breaking the 5thWall](http://blog.the5thwall.net) - Personal blog
