@@ -410,6 +410,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
   - Tumblr Feed Integration
 - [piratecode.com.br](http://piratecode.com.br) - Personal website for Rafael Apocalypse. Based on BlogTheme by: [rastersize](https://github.com/rastersize/BlogTheme)
 - [notehub.ru](http://notehub.ru/) - Notes of programmer(russian).
+- [Compass-blueprint.org](http://compass-blueprint.org) - A CSS Framework extension for Compass.
 - [Swy.me](http://swy.me) - A blog about designing websites, local brews & gadgets.
 - [Larry Price](http://larryprice.github.com/) - Technical programming blog.
 - [Mufid](http://mufid.github.com/) - Personal programming and hacking stuff
