@@ -427,3 +427,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [roy dev blog](http://blog.roydev.me/) - Personal blog, Blog about Programming
 - [Sebastian Dahlgren](http://sebastiandahlgren.se) - Personal blog (programming, cloud computing etc)
 - [Jake Trent](http://jaketrent.com) - Power Ballad Coding
+- [devops Derek](http://derektamsen.github.com) - Personal blog about IT, Devops, Linux, and other things
