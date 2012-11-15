@@ -428,3 +428,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Sebastian Dahlgren](http://sebastiandahlgren.se) - Personal blog (programming, cloud computing etc)
 - [Jake Trent](http://jaketrent.com) - Power Ballad Coding
 - [devops Derek](http://derektamsen.github.com) - Personal blog about IT, Devops, Linux, and other things
+- [Blended Cocoa](http://www.blendedcocoa.com) - Adventures in Objective-C and Cocoa
