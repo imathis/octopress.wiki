@@ -430,3 +430,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [devops Derek](http://derektamsen.github.com) - Personal blog about IT, Devops, Linux, and other things
 - [Blended Cocoa](http://www.blendedcocoa.com) - Adventures in Objective-C and Cocoa
 - [AireadFan](http://www.aireadfun.com) - Personal blog, love programing, creating and technology
+- [Kung Fu Coding](kungfucoding.com) - Personal blog about mastering the art of software development
