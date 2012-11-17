@@ -431,4 +431,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Blended Cocoa](http://www.blendedcocoa.com) - Adventures in Objective-C and Cocoa
 - [AireadFan](http://www.aireadfun.com) - Personal blog, love programing, creating and technology
 - [Kung Fu Coding](http://kungfucoding.com) - Personal blog about mastering the art of software development
-- [good uncle](http://gooduncle.org) - Personal blog about how to be a good uncle
+- [good uncle](http://gooduncle.org) - Personal blog about how to be a good uncle (Chinese Language)
