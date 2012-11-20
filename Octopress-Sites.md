@@ -434,3 +434,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Kung Fu Coding](http://kungfucoding.com) - Personal blog about mastering the art of software development
 - [good uncle](http://gooduncle.org) - Personal blog about how to be a good uncle (Chinese Language)
 - [Kirk Miller](http://kmil.us) - A personal tech blog.
+- [Drawrect](http://drawrect.com) - A personal blog hosted on github.
