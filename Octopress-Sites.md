@@ -436,4 +436,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Kirk Miller](http://kmil.us) - A personal tech blog.
 - [Drawrect](http://drawrect.com) - A personal blog hosted on github.
 - [David Anguita: I solve problems](http://blog.davidanguita.name) - Personal blog, hosted on GitHub (Spanish)
-- [CiudadReal-rb](http://ciudadrealrb.org) - Local user group website and blog, hosted on GitHub
+- [CiudadReal-rb](http://ciudadrealrb.org) - Local user group website and blog, hosted on GitHub (Spanish)
