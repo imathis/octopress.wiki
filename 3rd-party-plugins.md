@@ -42,3 +42,5 @@
 - [Sina Weibo Follow and Share Buttons](https://github.com/zlu/octopress-sinaweibo) Adds follow button and follower count to side bar; adds share button at the bottom of blog entry.  Chinese audience cannot access Facebook/Twitter/GooglePlus, yet.
 - [CodePen Plugin](https://github.com/riddla/octopress-codepen) – Plugin to embed CodePens. [See Demo](http://volker-rose.de/blog/codepen-plugin-for-octopress/)
 - [Extra Post Filters](https://github.com/davidagee/jekyll-octopress-filters) – Plugins to filter collections of posts.
+- [group-categories](https://github.com/matthiasbeyer/jekyll_group_categories) - Plugin to group categories
+- [category-tree](https://github.com/matthiasbeyer/jekyll_category_tree) - Plugin to organize categories in a tree
