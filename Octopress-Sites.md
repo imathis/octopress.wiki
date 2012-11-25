@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
-- [**LINUXMOZ**](http://linuxmoz.com) - Linux System Admin Blog, HowTo Guides & Scripting
+- [djbender.com](http://www.djbender.com) - (Personal Blog) Ruby, Javascript, development processes, Buddhism, paleo, weightlifting, and Coffee. Not necessarily in that order. xoxo [@djbender](http://www.twitter.com/djbender)
+- [LINUXMOZ](http://linuxmoz.com) - Linux System Admin Blog, HowTo Guides & Scripting
 - [Coding Praxis](http://codingpraxis.com) - Coding blog, mainly about search and Erlang.
 - [Nicinabox](http://nicinabox.com) - Personal blog on beer and programming
 - [Coding and Me](http://hindol.github.com/) - A personal blog, :)
