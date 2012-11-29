@@ -439,4 +439,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [David Anguita: I solve problems](http://blog.davidanguita.name) - Personal blog, hosted on GitHub (Spanish)
 - [CiudadReal-rb](http://ciudadrealrb.org) - Local user group website and blog, hosted on GitHub (Spanish)
 - [Jarhead.me](http://jarhead.me) - A personal blog. Hacks, Macs & Bullshit
-- [Ypnose - tetedulinuxien](tetedulinuxien.fr) - A blog about my tweaks and feelings
+- [Ypnose](tetedulinuxien.fr) - A blog about my tweaks and feelings
