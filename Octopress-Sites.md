@@ -439,3 +439,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [CiudadReal-rb](http://ciudadrealrb.org) - Local user group website and blog, hosted on GitHub (Spanish)
 - [Jarhead.me](http://jarhead.me) - A personal blog. Hacks, Macs & Bullshit
 - [Ypnose](http://tetedulinuxien.fr) - A blog about my tweaks and feelings
+- [We Build Envato](http://webuild.envato.com/) - The Envato developer blog
