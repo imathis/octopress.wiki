@@ -9,7 +9,7 @@ Please include a link to the repo and preview url.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
-| [Greyshade][greyshade]            | [Preview][sm]                              | Minimal
+| [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
 | [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
