@@ -47,4 +47,3 @@
 - [category-tree](https://github.com/matthiasbeyer/jekyll_category_tree) - Plugin to organize categories in a tree
 - [Facebook Likebox](https://github.com/geetotes/octopress-facebook-likebox) - Plugin to add a Facebook likebox aside to collect likes for your Facebook page.
 
-- [Arabic octopress](https://github.com/khaledalissa/octopress-arabic) - octopress tool modified to support arabic permalinks, tags, and RTL writing
