@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [appsunited.net](http://appsunited.net) - Blog about HTML5, JavaScript, CSS3, Web Design, Agile Development
 - [djbender.com](http://www.djbender.com) - (Personal Blog) Ruby, Javascript, development processes, Buddhism, paleo, weightlifting, and Coffee. Not necessarily in that order. xoxo [@djbender](http://www.twitter.com/djbender)
 - [LINUXMOZ](http://linuxmoz.com) - Linux System Admin Blog, HowTo Guides & Scripting
 - [Coding Praxis](http://codingpraxis.com) - Coding blog, mainly about search and Erlang.
