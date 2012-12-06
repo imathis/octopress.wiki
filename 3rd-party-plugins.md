@@ -13,6 +13,7 @@
 - [Spotify Play Button](https://github.com/mrcasals/octopress_spotify_play_plugin) - Adds `spotify` liquid tag to add [Spotify Play Buttons](https://developer.spotify.com/technologies/spotify-play-button/) widgets on your posts.
 - [Indexer for Octopress](http://tonytonyjan.github.com/blog/octopress-indexer/) - A tool for Octopress to automatically generate IDs in heading tags and index list aside. It helps you easily build a tutorial page with many chapters. [See Demo](http://tonytonyjan.github.com/blog/octopress-indexer/).
 - [Octopress Tag Cloud](https://github.com/tokkonopapa/octopress-tagcloud) - A simple tag cloud and category list in the sidebar for Octopress.
+- [Storify Tag](https://github.com/zthomae/octopress-storify) - Embed Storify stories in your posts.
 - [Drupal Tag](https://github.com/arshad/Drupal-Tag) - Easily link to Drupal.org pages for Octopress
 - [Gravatar Tag](https://github.com/thesp0nge/octopress_gravatar_plugin) - Add a gravatar tag to include gravatars in your post markdown code
 - [OctoLayer](https://github.com/mguentner/octolayer) - Embed beautiful maps into Octopress posts. [See Demo](http://mguentner.github.com/octolayer/)
@@ -46,4 +47,3 @@
 - [group-categories](https://github.com/matthiasbeyer/jekyll_group_categories) - Plugin to group categories
 - [category-tree](https://github.com/matthiasbeyer/jekyll_category_tree) - Plugin to organize categories in a tree
 - [Facebook Likebox](https://github.com/geetotes/octopress-facebook-likebox) - Plugin to add a Facebook likebox aside to collect likes for your Facebook page.
-
