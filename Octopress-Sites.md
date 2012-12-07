@@ -443,3 +443,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Ypnose](http://tetedulinuxien.fr) - A blog about my tweaks and feelings
 - [We Build Envato](http://webuild.envato.com/) - The Envato developer blog
 - [Armoredcode.com](http://armoredcode.com) - The application security blog that gets the job done 
+- [Embedthis](http://embedthis.github.com) - Embedded web technologies
