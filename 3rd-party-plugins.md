@@ -47,3 +47,4 @@
 - [group-categories](https://github.com/matthiasbeyer/jekyll_group_categories) - Plugin to group categories
 - [category-tree](https://github.com/matthiasbeyer/jekyll_category_tree) - Plugin to organize categories in a tree
 - [Facebook Likebox](https://github.com/geetotes/octopress-facebook-likebox) - Plugin to add a Facebook likebox aside to collect likes for your Facebook page.
+- [Nicovideo Plugin](https://github.com/futoase/Octopress-Nicovideo-Plugin) - Plugin to nicovideo.
