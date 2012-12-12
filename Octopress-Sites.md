@@ -446,3 +446,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Embedthis](http://embedthis.github.com) - Embedded web technologies
 - [A Slack Wire](http://tommclean.co.nz) - Litblog
 - [Ruby 迷](http://rubyer.me) - Camel Song's blog
+- [Dorafmon's blog](dorafmon.com)-Bob Fang's blog
