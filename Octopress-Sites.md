@@ -450,3 +450,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Dorafmon's blog](dorafmon.com)-Bob Fang's blog
 - [KevinEJohn](http://kevinejohn.com) - A personal blog about hardware and software projects
 - [Ray Hilton](http://www.rayh.com.au) - Ray Hilton's blog about iOS and mobile product dev
+- [Philipp Hoffmann](http://www.philipphoffmann.de) - Personal blog about software development stuff
