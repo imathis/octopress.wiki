@@ -30,6 +30,7 @@ Please include a link to the repo and preview url.
 | [octopress-design][geekslondon]                     | [Preview here ][geeks] or [here][barcamp]                       | |
 | [classic dark and light][octopress-themes] | [Preview][octopress-themes] |  |
 | [phase] | [Screenshot][phase1] |  |
+| [justin-kelly] | [Preview][justin-kelly-preview] | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
 (This is a brand new list - please help out by adding others)
 
 [foxs]: http://www.adrianartiles.com
@@ -78,3 +79,5 @@ Please include a link to the repo and preview url.
 [sm]: http://shashankmehta.in/archive/2012/greyshade.html
 [phase]: https://github.com/tommy351/octopress-theme-phase
 [phase1]: http://i.minus.com/ib2irNq6Ejjpm7.png
+[justin-kelly]: https://github.com/wallace/justin-kelly-theme
+[justin-kelly-preview]: http://blog.justin.kelly.org.au/octopress-theme/
