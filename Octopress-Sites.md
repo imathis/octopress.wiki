@@ -454,3 +454,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Matthias Beyer](http://beyermatthias.de) - Personal blog about software development, music, other stuff (German)
 - [dolphive](http://dolphive.com) - Personal blog about life, NGO, gadgets and more.
 - [小过的布拉格](http://xiaoguo.net) - xiaoguo's blog (Chinese)
+- [luoxin.net](http://luoxin.net) - still crazy after all these years
