@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [mneorr | blog](http://blog.mneorr.com) - iOS / Ruby developer's stories
 - [Parker Moore](http://blog.parkermoore.de) - Thoughts from a twenty-something web developer. Tech, politics.
 - [Moncef Belyamani](http://www.moncefbelyamani.com) - Coding, productivity, and Mac automation tutorials for beginners and beyond.
 - [appsunited.net](http://appsunited.net) - Blog about HTML5, JavaScript, CSS3, Web Design, Agile Development
