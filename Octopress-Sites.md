@@ -459,3 +459,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Sergey Klimov](http://darvin.github.com) - Personal blog about open-source & stuff
 - [Puttin](http://puttin.github.com) - Puttin's blog (Chinese) about IT, life & stuff
 - [TYGRLabs](http://www.tygrlabs.com) - TYGRLabs official dev blog. Uses Foundation framework.
+- [Yrom's blog](http://www.yrom.net) - Personal blog.
