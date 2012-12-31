@@ -49,3 +49,4 @@
 - [Facebook Likebox](https://github.com/geetotes/octopress-facebook-likebox) - Plugin to add a Facebook likebox aside to collect likes for your Facebook page.
 - [Nicovideo Plugin](https://github.com/futoase/Octopress-Nicovideo-Plugin) - Plugin to nicovideo.
 - [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-asset-pipeline) - Powerful asset pipeline that collects, converts and compresses JS and CSS assets
+- [octopress-gauges](https://github.com/aussielunix/octopress-gauges) - Plugin for tracking your octopress analytics with [Gaug.es](http://gaug.es)
