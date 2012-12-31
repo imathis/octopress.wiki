@@ -1,5 +1,0 @@
-`
-#include <shit>
-int main() {
-}
-`
