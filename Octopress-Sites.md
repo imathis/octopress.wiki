@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [jamessann](http://www.jamessann.com) - Personal site of Melbourne digital designer & pop-culture aficionado
 - [mneorr | blog](http://blog.mneorr.com) - iOS / Ruby developer's stories
 - [Parker Moore](http://blog.parkermoore.de) - Thoughts from a twenty-something web developer. Tech, politics.
 - [Moncef Belyamani](http://www.moncefbelyamani.com) - Coding, productivity, and Mac automation tutorials for beginners and beyond.
@@ -463,4 +464,3 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Ramp me up, Scotty!](http://www.rampmeupscotty.com) - Self-Study Notes of a Nerd.
 - [Perry's blog](http://blog.perry.asia) - Personal blog.
 - [Tech Helper](http://techhelper.info) - A blog about technology and filled with tutorials for Linux.
-
