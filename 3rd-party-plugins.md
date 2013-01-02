@@ -50,3 +50,4 @@
 - [Nicovideo Plugin](https://github.com/futoase/Octopress-Nicovideo-Plugin) - Plugin to nicovideo.
 - [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-asset-pipeline) - Powerful asset pipeline that collects, converts and compresses JS and CSS assets
 - [octopress-gauges](https://github.com/aussielunix/octopress-gauges) - Plugin for tracking your octopress analytics with [Gaug.es](http://gaug.es)
+- [jekyll_zeit](https://github.com/matthiasbeyer/jekyll_zeit) - A plugin for including content from german newspaper "Die Zeit"/"Zeit online"
