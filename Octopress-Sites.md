@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Carl Mercier](http://blog.carlmercier.com) - Personal blog of [@cmercier](http://twitter.com/cmercier)
 - [jamessann](http://www.jamessann.com) - Personal site of Melbourne digital designer & pop-culture aficionado
 - [mneorr | blog](http://blog.mneorr.com) - iOS / Ruby developer's stories
 - [Parker Moore](http://blog.parkermoore.de) - Thoughts from a twenty-something web developer. Tech, politics.
