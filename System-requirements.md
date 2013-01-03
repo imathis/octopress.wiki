@@ -2,13 +2,13 @@ Before you can begin writing posts for your brand new Octopress blog, you'll nee
 
 For all systems, ensure that you have a recent version of Ruby installed. Consider using [rbenv](https://github.com/sstephenson/rbenv) to manage your installed rubies.
 
-### Ubuntu
+## Ubuntu
 
 ```bash
 sudo apt-get install ruby-dev 
 ```
 
-### Fedora/CentOS
+## Fedora/CentOS
 
 ```bash
 sudo yum install ruby-devel
