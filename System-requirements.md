@@ -16,6 +16,4 @@ sudo yum install ruby-devel
 
 ## OS X
 
-OS X ships with an outdated version of Ruby (as of [Mountain Lion it is 1.8.7](http://stackoverflow.com/questions/11866372/default-ruby-version-on-osx-mountain-lion-still-1-8-x-or-1-9-x)) so you will need to install a newer version.
-
-A tool like rbenv or rvm will almost certainly make your life easier in this regard. It will determine and manage the necessary Ruby versions automatically.
+OS X ships with an outdated version of Ruby (as of [Mountain Lion it is 1.8.7](http://stackoverflow.com/questions/11866372/default-ruby-version-on-osx-mountain-lion-still-1-8-x-or-1-9-x)) so you will need to install a newer version. See the note above about installing a tool like rbenv or rvm in order to use a newer version.
