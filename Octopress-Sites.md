@@ -467,3 +467,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Tech Helper](http://techhelper.info) - A blog about technology and filled with tutorials for Linux.
 - [Vincent Toms](http://vincenttoms.com) - My Personal blog
 - [Atomic Playboy](http://atomicplayboy.net/) - A personal blog of low moral fiber.
+- [Austin Robertson](http://austinrobertson.com/) - a dev blog
