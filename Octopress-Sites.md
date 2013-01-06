@@ -471,3 +471,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Austin Robertson](http://austinrobertson.com/) - a dev blog
 - [Ulalume](http://ulalume.github.com/) - Code & Poetry
 - [ahtan.org] (http://ahtan.org/) - Personal blog
+- [fusion94.org] (http://fusion94.org/) - Personal blog
