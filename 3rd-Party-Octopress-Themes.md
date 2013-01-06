@@ -9,6 +9,7 @@ Please include a link to the repo and preview url.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
+| [Fabric][fabric]                  | [Preview][panks]                           | Minimal, Responsive, Ajaxified page navigation and uses tapirgo search
 | [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
 | [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
@@ -33,6 +34,8 @@ Please include a link to the repo and preview url.
 | [justin-kelly] | [Preview][justin-kelly-preview] | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
 (This is a brand new list - please help out by adding others)
 
+[fabric]: https://github.com/panks/fabric
+[panks]: http://panks.me/blog/2013/01/new-octopress-theme-fabric/
 [foxs]: http://www.adrianartiles.com
 [foxr]: https://github.com/sevenadrian/foxslide
 [ob]: https://github.com/barmstrong/octopress-bootstrap
