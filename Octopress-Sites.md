@@ -472,3 +472,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Ulalume](http://ulalume.github.com/) - Code & Poetry
 - [ahtan.org] (http://ahtan.org/) - Personal blog
 - [fusion94.org] (http://fusion94.org/) - Personal blog
+- [anselmolsm.org] (http://anselmolsm.org/) - Personal site and blog about development & random stuff
