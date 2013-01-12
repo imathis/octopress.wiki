@@ -475,3 +475,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [anselmolsm.org] (http://anselmolsm.org/) - Personal site and blog about development & random stuff
 - [AudioPlastic] (http://audioplastic.github.com) - Audio technology blog covering hardware and software
 - [Colorful](http://kukywin.me) - Personal blog
+- [Andy Regan's Blog](http://andyregan.net) - Personal Blog
