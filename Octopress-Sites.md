@@ -476,3 +476,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [AudioPlastic] (http://audioplastic.github.com) - Audio technology blog covering hardware and software
 - [Colorful](http://kukywin.me) - Personal blog
 - [Andy Regan's Blog](http://andyregan.net) - Personal Blog
+- [Kevin Burnett's blog](http://notkeepingitreal.com) - Personal blog
