@@ -478,3 +478,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Colorful](http://kukywin.me) - Personal blog
 - [Andy Regan's Blog](http://andyregan.net) - Personal Blog
 - [Kevin Burnett's blog](http://notkeepingitreal.com) - Personal blog
+- [flickrdownloadr.com blog](http://flickrdownloadr.com/blogs) - flickrdownloadr is a windows client to download one's own photos from flickr
