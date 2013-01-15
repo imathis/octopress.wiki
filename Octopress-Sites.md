@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Jatin Ganhotra | blog](http://jatinganhotra.com) - My Tech Blog on C++, Web Development
 - [RayHightower.com](http://rayhightower.com) - Thoughts on Ruby, Rails, RubyMotion, iOS, and Business Growth.
 - [Carl Mercier](http://blog.carlmercier.com) - Personal blog of [@cmercier](http://twitter.com/cmercier)
 - [jamessann](http://www.jamessann.com) - Personal site of Melbourne digital designer & pop-culture aficionado
