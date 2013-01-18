@@ -482,3 +482,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [flickrdownloadr.com blog](http://flickrdownloadr.com/blogs) - flickrdownloadr is a windows client to download one's own photos from flickr
 - [TheAshwaniK Blog](http://blog.ashwani.co.in) - Ashwani Kumar's Personal Blog
 - [Jaydson Gomes](http://jaydson.org) - Jaydson's Blog (Personal Blog about HTML5 && JavaScript)
+- [Technology & Me](http://technology.harimenon.com/) - Personal blog migrated from blogger
