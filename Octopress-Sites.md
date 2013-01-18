@@ -483,3 +483,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [TheAshwaniK Blog](http://blog.ashwani.co.in) - Ashwani Kumar's Personal Blog
 - [Jaydson Gomes](http://jaydson.org) - Jaydson's Blog (Personal Blog about HTML5 && JavaScript)
 - [Technology & Me](http://technology.harimenon.com/) - Personal blog migrated from blogger
+- [Joel Jacobson](http://www.joeljacobson.com) - Personal Blog 
