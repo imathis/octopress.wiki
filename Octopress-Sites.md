@@ -484,4 +484,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jaydson Gomes](http://jaydson.org) - Jaydson's Blog (Personal Blog about HTML5 && JavaScript)
 - [Technology & Me](http://technology.harimenon.com/) - Personal blog migrated from blogger
 - [Joel Jacobson](http://www.joeljacobson.com) - Personal Blog
-- [Mark Struzinski](http://markstruzinski.com) - Personal blog, mostly iOS dev topics
+- [Mark Struzinski](http://markstruzinski.com) - Personal blog, mostly iOS dev 
+- [Hosted CI Blog](http://hosted-ci.com/blog) – Hosted continuous integration service for iOS and Mac apps
