@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [yr](http://blog.yr.sa) - Personal blog of [Yaser Alaraddadi](https://plus.google.com/106275081470874250475/posts)
 - [Taylor Gibb](http://www.taylorgibb.com) - PowerShell, HTML, CSS, Javascript, Ruby, Python, C, C++, C# and someday F#
 - [Jatin Ganhotra | blog](http://jatinganhotra.com) - My Tech Blog on C++, Web Development
 - [RayHightower.com](http://rayhightower.com) - Thoughts on Ruby, Rails, RubyMotion, iOS, and Business Growth.
