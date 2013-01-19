@@ -487,3 +487,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Joel Jacobson](http://www.joeljacobson.com) - Personal Blog
 - [Mark Struzinski](http://markstruzinski.com) - Personal blog, mostly iOS dev 
 - [Hosted CI Blog](http://hosted-ci.com/blog) – Hosted continuous integration service for iOS and Mac apps
+- [Blendertrend](http://www.blendertrend.com) - Personal site about markets and trends. See my post on how I use Amazon AWS/EC2 to generate my site.
