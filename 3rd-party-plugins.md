@@ -1,7 +1,8 @@
 *Disclaimer: These plugins are maintained only by their authors. This list is maintained by the community and inclusion does not equate endorsement.*
 
 - [Jekyll Plugins](https://github.com/mojombo/jekyll/wiki/Plugins#wiki-available-plugins) - List of available plugins for Jekyll
-- [octopress-culumnus](https://github.com/bizkit/octopress-cumulus) - 3D rotating tagcloud for Octopress, ported from WP-cumulus
+- [octopress-culumnus](https://github.com/bizkit/octopress-cumulus) - 3D rotating tagcloud for Octopress, ported from WP-cumulus.    
+UPDATE: This plugin is now updated to handle creation of Tag clouds also.Find the updates plugin here also [octopress-culumnus](https://github.com/TheAshwanik/octopress-cumulus.git)  
 - [Stackoverflow flair aside](https://github.com/viggiosoft/stackoverflow-octopress) - Simple plug-in to add the stack overflow flair in the blog aside
 - [Readability](https://github.com/kevinSuttle/Readability-Octopress-Plugin) - Readability support for Octopress
 - [paper.li headlines widget](https://github.com/rajeshpg/octopress-paperli) - Plugin to embed a [paper.li](http://paper.li) widget in the sidebar.  
