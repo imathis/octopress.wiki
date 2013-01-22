@@ -17,7 +17,7 @@ export LANG = en_US.UTF-8
 ```
 will fix the problem for UTF characters.
 
-Will you add support for tags?
+Will Octopress support tags?
 ------------
 No.
 
