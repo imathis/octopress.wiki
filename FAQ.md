@@ -17,6 +17,16 @@ export LANG = en_US.UTF-8
 ```
 will fix the problem for UTF characters.
 
+Will you add support for tags?
+------------
+No.
+
+1. Category support is built in to Jekyll tags are not.
+2. Using categories is straightforward and one type of taxonomy should be enough.
+3. "Should this be a category or a tag" is a waste of a writer's time.
+4. Creating tag index pages adds time to generation.
+5. Tag clouds look like SEO vomit.
+
 Why isn't Octopress a gem?
 ------------
 **6 August 2012:** Octopress didn't start out as a gem. Converting it to a gem requires additional effort. Converting Octopress to a gem is in our plans but has not yet been targeted for a specific release. We are doing our best to weigh the effort and benefits of converting Octopress to a gem vs. adding new features and fixing bugs in the existing Octopress installation.
