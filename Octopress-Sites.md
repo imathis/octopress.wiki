@@ -489,3 +489,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Hosted CI Blog](http://hosted-ci.com/blog) – Hosted continuous integration service for iOS and Mac apps
 - [Blendertrend](http://www.blendertrend.com) - Personal site about markets and trends. See my post on how I use Amazon AWS/EC2 to generate my site.
 - [Codin](http://odinodin.io) - Odin Standal's ramblings on development.
+- [geekdave dot com](http://geekdave.com) - Musings on JavaScript, Backbone, and large-scale web app development.
