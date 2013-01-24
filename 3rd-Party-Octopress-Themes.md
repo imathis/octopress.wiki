@@ -16,7 +16,7 @@ Please include a link to the repo and preview url.
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
 | [slash][slash]                    | [Preview][slashp]                          | |
 | [ethan][ethan]                    | [Preview][ethanp]                          | |
-| [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | |
+| [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | Minimal and responsive |
 | [ji-octopress-theme][jot]         | [Preview][jotp]                            | |
 | [k-ui-octopress-theme][kuot]      | [Preview][kuotp]                           | Japanese |
 | [DarkStripes][darkstripes] (was [Alessandro Melandri's blog][amb]) | [Preview][ambp]                            | Updated, now it's a full theme|
