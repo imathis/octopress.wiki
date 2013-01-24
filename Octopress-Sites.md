@@ -169,7 +169,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Davander Mobile Corporation](http://mobile.davander.com) - iOS app developer site
 - [gzruby - The Guangzhou Ruby User Group](http://gzruby.org) - blog for our ruby group
 - [Dilantha Redux](http://dilantha.info/) - personal/tech blog 
-- [Aron Cedercrantz](http://aron.cedercrantz.com/) - personal/tech (custom theme)
+- [Aron Cedercrantz](http://aron.cedercrantz.com/) - Personal blog (mostly development and design related) ([custom theme](https://github.com/rastersize/BlogTheme))
 - [Nerdcode](http://camdez.github.com) - coding blog
 - [ErikDaRed](http://erikdared.com) - Erik Nelson's personal blog
 - [Boguste Hameyie](http://bhameyie.com) - Boguste Hameyie's personal blog
