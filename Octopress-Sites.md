@@ -492,3 +492,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [geekdave dot com](http://geekdave.com) - Musings on JavaScript, Backbone, and large-scale web app development.
 - [icocoa](http://icocoa.github.com/) - Personal Blog
 - [ABlog](http://blog.shirui.me/) - Personal Blog
+- [Ministry of Intrigue](http://www.andrlik.org/) - Personal Blog
