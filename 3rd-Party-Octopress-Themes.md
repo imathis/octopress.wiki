@@ -14,6 +14,7 @@ Please include a link to the repo and preview url.
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
 | [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
+| [WhiteLake][whitelake] | [Preview][whitelakep] | Octopress theme derived from Wordpress' Twenty Twelve |
 | [slash][slash]                    | [Preview][slashp]                          | |
 | [ethan][ethan]                    | [Preview][ethanp]                          | |
 | [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | Minimal and responsive |
@@ -84,3 +85,5 @@ Please include a link to the repo and preview url.
 [phase1]: http://i.minus.com/ib2irNq6Ejjpm7.png
 [justin-kelly]: https://github.com/wallace/justin-kelly-theme
 [justin-kelly-preview]: http://blog.justin.kelly.org.au/octopress-theme/
+[whitelake]: https://github.com/gehaxelt/CSS-WhiteLake
+[whitelakep]: http://whitelake.gehaxelt.in/
