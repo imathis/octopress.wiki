@@ -493,3 +493,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [icocoa](http://icocoa.github.com/) - Personal Blog
 - [ABlog](http://blog.shirui.me/) - Personal Blog
 - [Ministry of Intrigue](http://www.andrlik.org/) - Personal Blog
+- [baltdad](http://www.baltdad.com/) - Personal blog, software etc.
