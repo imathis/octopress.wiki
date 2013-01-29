@@ -52,4 +52,4 @@ UPDATE: This plugin is now updated to handle creation of Tag clouds also.Find th
 - [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-asset-pipeline) - Powerful asset pipeline that collects, converts and compresses JS and CSS assets
 - [octopress-gauges](https://github.com/aussielunix/octopress-gauges) - Plugin for tracking your octopress analytics with [Gaug.es](http://gaug.es)
 - [jekyll_zeit](https://github.com/matthiasbeyer/jekyll_zeit) - A plugin for including content from german newspaper "Die Zeit"/"Zeit online"
-- [App Store Plugin](https://gist.github.com/4660183) - Octopress plugin that displays app info from Apple's AppStore.
+- [App Store Plugin](https://github.com/otaviocc/octopress-appstore) - Octopress plugin that displays app info from Apple's AppStore.
