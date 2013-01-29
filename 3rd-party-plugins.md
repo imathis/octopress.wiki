@@ -53,3 +53,5 @@ UPDATE: This plugin is now updated to handle creation of Tag clouds also.Find th
 - [octopress-gauges](https://github.com/aussielunix/octopress-gauges) - Plugin for tracking your octopress analytics with [Gaug.es](http://gaug.es)
 - [jekyll_zeit](https://github.com/matthiasbeyer/jekyll_zeit) - A plugin for including content from german newspaper "Die Zeit"/"Zeit online"
 - [App Store Plugin](https://github.com/otaviocc/octopress-appstore) - Octopress plugin that displays app info from Apple's AppStore.
+
+- [AWS S3 Image Tag](https://github.com/TheAshwanik/aws_s3_imagetag) - An example plugin for Octopress. An octopress plugin to upload files to AWS S3 account and Provide a tag to reference the files in your views.
