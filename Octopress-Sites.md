@@ -494,3 +494,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [ABlog](http://blog.shirui.me/) - Personal Blog
 - [Ministry of Intrigue](http://www.andrlik.org/) - Personal Blog
 - [baltdad](http://www.baltdad.com/) - Personal blog, software etc.
+- [wongdev](http://www.wongdev.com/) - Personal blog, code, Linux, software, etc.
