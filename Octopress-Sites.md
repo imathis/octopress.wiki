@@ -496,3 +496,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [baltdad](http://www.baltdad.com/) - Personal blog, software etc.
 - [wongdev](http://www.wongdev.com/) - Personal blog, code, Linux, software, etc.
 - [jadb](http://jadb.io) - Personal blog
+- [Harlan Lewis](http://www.harlanlewis.com/) - Product design blog and portfolio.
