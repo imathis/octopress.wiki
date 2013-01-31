@@ -498,3 +498,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [jadb](http://jadb.io) - Personal blog
 - [Harlan Lewis](http://www.harlanlewis.com/) - Product design blog and portfolio.
 - [Jim Gray](http://hackthing.com/) - Personal blog on software, electronics, data, interaction design, and product development
+- [Luisangonzalez](http://blog.luisangonzalez.es/) - Personal blog, code, linux, software & hardware, electronics, robots and above all Open Source.
