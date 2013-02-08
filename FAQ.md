@@ -21,7 +21,7 @@ Will Octopress support tags?
 ------------
 No.
 
-1. Category support is built in to Jekyll tags are not.
+1. Category support is built in to Jekyll. Tags are not.
 2. Using categories is straightforward and one type of taxonomy should be enough.
 3. "Should this be a category or a tag" is a waste of a writer's time.
 4. Creating tag index pages adds time to generation.
