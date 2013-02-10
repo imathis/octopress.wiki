@@ -503,3 +503,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jim Gray](http://hackthing.com/) - Personal blog on software, electronics, data, interaction design, and product development
 - [Luisangonzalez](http://blog.luisangonzalez.es/) - Personal blog, code, linux, software & hardware, electronics, robots and above all Open Source.
 - [Bowen Huang](http://www.huangbowen.net) - Personal blog, code, software, etc.
+- [Jonathan Ströbele](http://jonathanstroebele.de/) (custom theme) - Web Developer portfolio and blog about web technologies (German/Deutsch)
