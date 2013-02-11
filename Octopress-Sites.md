@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Rick Cogley Central](http://rick.cogley.info) - Rick Cogley's bio, photos, portfolio and blog articles. Using a Twitter Bootstrap based theme with Adobe web fonts. 
 - [Dennis Ideler](http://dennisideler.com/) - Personal blog, mainly software-related tips
 - [fedesvin](http://www.fedesv.in) - Personal blog about small hacks (In Danish)
 - [Marty Lavin](http://martylavin.net) - Personal blog about software, Ruby on Rails, Raspberry Pi and Meteor.
