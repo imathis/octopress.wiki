@@ -507,3 +507,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Bowen Huang](http://www.huangbowen.net) - Personal blog, code, software, etc.
 - [Jonathan Ströbele](http://jonathanstroebele.de/) (custom theme) - Web Developer portfolio and blog about web technologies (German/Deutsch)
 - [Machb.Io](http://machb.io/) - Personal blog of MachBio.
+- [SamuraiLink3.com](http://samurailink3.com/) - Personal blog of Tom Webster
