@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 - [Attaining Vision](http://dacamo76.com) - Developer notebook of Daniel Alberto Cañas
+- [Bob Jiang Blog](http://bobjiang.com) - Personal Blog focused on Agile and Scrum (Chinese version)
 - [Rick Cogley Central](http://rick.cogley.info) - Rick Cogley's bio, photos, portfolio and blog articles. Using a Twitter Bootstrap based theme with Adobe web fonts. 
 - [Dennis Ideler](http://dennisideler.com/) - Personal blog, mainly software-related tips
 - [fedesvin](http://www.fedesv.in) - Personal blog about small hacks (In Danish)
