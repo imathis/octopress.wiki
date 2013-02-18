@@ -512,3 +512,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [negativesign.com](http://negativesign.com) - Tech, politics, music, and photography blog.
 - [iamscottrogers.com](http://iamscottrogers.com) - Personal site, (soon to be) covering the App Academy experience.
 - [testdrivendomination.com](http://www.testdrivendomination.com) - Ruby, C#, and all things test-driven.
+- [alexwlchan](http://www.alexwlchan.net) - Personal blog of Alex Chan.
