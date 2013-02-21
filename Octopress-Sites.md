@@ -514,3 +514,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [testdrivendomination.com](http://www.testdrivendomination.com) - Ruby, C#, and all things test-driven.
 - [alexwlchan](http://www.alexwlchan.net) - Personal blog of Alex Chan.
 - [Roberto Aguilar](http://robertoaguilar.github.com/) - Un punto de encuentro para las ideas... un blog para desarrolladores
+- [Cinan's world](http://blog.cinan.sk/) - GNU/Linux & free software, howtos, web development, scripts and other geek stuff
