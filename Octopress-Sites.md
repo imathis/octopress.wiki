@@ -217,6 +217,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Franco Mariluis](http://fmariluis.com.ar) - Personal blog
 - [citizen428.blog()](http://citizen428.net) - Software development, news and politics
 - [Astralbodies' Blog](http://astralbodies.net) - Ramblings of a geek; iOS/Java/Android development, other crap from my brain
+- [The Red Gem of Programming](http://aavalam.github.com/aavalam) - Ruby Thoughts for Mortals (Unless otherwise denoted!)
 - [Preliminary Inventory of Digital Collections](http://jronallo.github.com/) - Digital Libraries
 - [Ludicrous Software](http://www.ludicroussoftware.com/) - Mobile software development
 - [Zespia](http://zespia.tw/) - Personal blog _(theme customized)_
