@@ -517,3 +517,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Roberto Aguilar](http://robertoaguilar.github.com/) - Un punto de encuentro para las ideas... un blog para desarrolladores
 - [Cinan's world](http://blog.cinan.sk/) - GNU/Linux & free software, howtos, web development, scripts and other geek stuff
 - [Alestanis' Blog](http://blog.alestanis.com/) - Personal blog from Alejandra Estanislao
+- [benjaminguillet.com](http://www.benjaminguillet.com) - Personal Website of Benjamin Guillet
