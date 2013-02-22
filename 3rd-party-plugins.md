@@ -54,4 +54,4 @@ UPDATE: This plugin is now updated to handle creation of Tag clouds also.Find th
 - [jekyll_zeit](https://github.com/matthiasbeyer/jekyll_zeit) - A plugin for including content from german newspaper "Die Zeit"/"Zeit online"
 - [App Store Plugin](https://github.com/otaviocc/octopress-appstore) - Octopress plugin that displays app info from Apple's AppStore.
 - [AWS S3 Image Tag](https://github.com/TheAshwanik/aws_s3_imagetag) - An octopress plugin to upload files to AWS S3 account and Provide a tag to reference the files in your views.
-- [Octopress Chuck Norris](https://github.com/alestanis/octopress-chuck-norris) - Add a random Chuck Norris joke to your Octopress blog asides.
+- [Octopress Chuck Norris](https://github.com/alestanis/octopress-chuck-norris) - Add a random Chuck Norris joke to your Octopress blog asides. [See Demo](http://blog.alestanis.com/)
