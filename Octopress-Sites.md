@@ -518,3 +518,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Cinan's world](http://blog.cinan.sk/) - GNU/Linux & free software, howtos, web development, scripts and other geek stuff
 - [Alestanis' Blog](http://blog.alestanis.com/) - Personal blog from Alejandra Estanislao
 - [benjaminguillet.com](http://www.benjaminguillet.com) - Personal Website of Benjamin Guillet
+- [What Hath Von Neumann Wrought?](http://znmeb.github.com) - M. Edward (Ed) Borasky - [@znmeb](https://twitter.com/znmeb) - Mostly about computational journalism and the R language
