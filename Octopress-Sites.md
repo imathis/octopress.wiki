@@ -519,3 +519,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Alestanis' Blog](http://blog.alestanis.com/) - Personal blog from Alejandra Estanislao
 - [benjaminguillet.com](http://www.benjaminguillet.com) - Personal Website of Benjamin Guillet
 - [What Hath Von Neumann Wrought?](http://znmeb.github.com) - M. Edward (Ed) Borasky - [@znmeb](https://twitter.com/znmeb) - Mostly about computational journalism and the R language
+- [[Dev] Folyam.info](http://dev.folyam.info) Node.js, Angular.js, CSS and other web related content in Hungarian language - Balazs Nadasdi (@yitsushi)
+- [Folyam.info](http://folyam.info) Howtos (not dev content) in Hungarian language - Balazs Nadasdi (@yitsushi)
