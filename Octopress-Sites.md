@@ -522,3 +522,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [[Dev] Folyam.info](http://dev.folyam.info) Node.js, Angular.js, CSS and other web related content in Hungarian language - Balazs Nadasdi (@yitsushi)
 - [Folyam.info](http://folyam.info) Howtos (not dev content) in Hungarian language - Balazs Nadasdi (@yitsushi)
 - [Ricardo García Fernández](http://ricardogarfe.github.com/) - Personal blog (@ricardogarfe) - Migrating from Blogger (Work in progress).
+- [too many ideas](http://toomanyideas.net/) - Lars Nordeide's blog about UX design, coding and stuff
