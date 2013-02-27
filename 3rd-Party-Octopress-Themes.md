@@ -32,6 +32,7 @@ Please include a link to the repo and preview url.
 | [classic dark and light][octopress-themes] | [Preview][octopress-themes] |  |
 | [phase] | [Screenshot][phase1] |  |
 | [justin-kelly] | [Preview][justin-kelly-preview] | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
+|[Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
 (This is a brand new list - please help out by adding others)
 
 [fabric]: https://github.com/panks/fabric
@@ -84,3 +85,6 @@ Please include a link to the repo and preview url.
 [justin-kelly-preview]: http://blog.justin.kelly.org.au/octopress-theme/
 [whitelake]: https://github.com/gehaxelt/CSS-WhiteLake
 [whitelakep]: http://whitelake.gehaxelt.in/
+[octopress-theme-dropbot]: https://github.com/chinghanho/octopress-theme-dropbot
+[dropbot-preview]: http://blog.chh.tw/
+[dropbot-screenshot]: https://raw.github.com/chinghanho/octopress-theme-dropbot/master/octopress-theme-dropbot.png
