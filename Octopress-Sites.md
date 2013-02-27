@@ -524,3 +524,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Ricardo García Fernández](http://ricardogarfe.github.com/) - Personal blog (@ricardogarfe) - Migrating from Blogger (Work in progress).
 - [too many ideas](http://toomanyideas.net/) - Lars Nordeide's blog about UX design, coding and stuff
 - [Haggai Philip Zagury](http://blog.hagzag.com/) - Haggai Philip Zagury's blog
+- [A rude assembly](http://www.seamusbradley.net/blog/) - My blog about philosophy, maths, and various forms of mild geekery.
