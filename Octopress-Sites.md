@@ -527,3 +527,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [A rude assembly](http://www.seamusbradley.net/blog/) - My blog about philosophy, maths, and various forms of mild geekery.
 - [Girders](http://girders.org/) - Constructing the internet. Devblog.
 - [ASUKA](http://jiaqing.me/) - Personal blog (Chinese).
+- [Julian Bonilla](http://julianbonilla.com) - Personal blog
