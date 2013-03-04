@@ -528,3 +528,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Girders](http://girders.org/) - Constructing the internet. Devblog.
 - [ASUKA](http://jiaqing.me/) - Personal blog (Chinese).
 - [Julian Bonilla](http://julianbonilla.com) - Personal blog
+- [Jared Watkins](http://www.jaredwatkins.com) - Personal blog using S3 and Cloudfront
