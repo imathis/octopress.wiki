@@ -529,3 +529,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Julian Bonilla](http://julianbonilla.com) - Personal blog
 - [Jared Watkins](http://www.jaredwatkins.com) - Personal blog using S3 and Cloudfront
 - [DesinLe](http://www.desinle.com) - Official Site of Desinle
+- [Nurul Huda](http://nurulhuda.github.com/) - Personal blog
