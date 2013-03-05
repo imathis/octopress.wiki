@@ -156,7 +156,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [shapeshed](http://shapeshed.com/)
 - [My Musings](http://www.saewitz.com) - (Custom Theme) Daniel Saewitz's Musings
 - [Rodrigo Flores's Corner](http://blog.rlmflores.me/)
-- [Gilles Fabio](http://gillesfabio.com) - Gilles Fabio's personal website
 - [Bigdinosaur Blog](http://blog.bigdinosaur.org/) - Personal blog, with talk about Nginx and Ubuntu and things (including specifics about Octopress on Nginx)
 - [Alejandro Soto](http://www.alejandrosoto.net) - Website with the blog as a news section. Customized the default theme to not look so 'blog-like'.
 - [John Costanzo](http://jcwebconcepts.net/) - Custom Web Developments
