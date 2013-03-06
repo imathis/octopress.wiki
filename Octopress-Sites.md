@@ -531,3 +531,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [DesinLe](http://www.desinle.com) - Official Site of Desinle
 - [Nurul Huda](http://nurulhuda.github.com/) - Personal blog
 - [Probki.BY](http://probki.by/) - Personal blog (Russian)
+- [David Holmlund](http://davidholmlund.se/) - Personal blog (Swedish)
