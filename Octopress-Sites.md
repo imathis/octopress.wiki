@@ -496,7 +496,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Blendertrend](http://www.blendertrend.com) - Personal site about markets and trends. See my post on how I use Amazon AWS/EC2 to generate my site.
 - [Codin](http://odinodin.io) - Odin Standal's ramblings on development.
 - [geekdave dot com](http://geekdave.com) - Musings on JavaScript, Backbone, and large-scale web app development.
-- [icocoa](http://icocoa.github.com/) - Personal Blog
+- [icocoa](http://www.icocoa.me/) - Personal Blog
 - [ABlog](http://blog.shirui.me/) - Personal Blog
 - [Ministry of Intrigue](http://www.andrlik.org/) - Personal Blog
 - [baltdad](http://www.baltdad.com/) - Personal blog, software etc.
