@@ -533,3 +533,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Probki.BY](http://probki.by/) - Personal blog (Russian)
 - [David Holmlund](http://davidholmlund.se/) - Personal blog (Swedish)
 - [Wil Huang](http://www.praxmatig.com) - Personal Blog (Indonesian)
+- [Caok](http://caok1231.com) - Personal blog (Chinese).
