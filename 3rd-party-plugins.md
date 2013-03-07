@@ -56,3 +56,4 @@ UPDATE: This plugin is now updated to handle creation of Tag clouds also.Find th
 - [AWS S3 Image Tag](https://github.com/TheAshwanik/aws_s3_imagetag) - An octopress plugin to upload files to AWS S3 account and Provide a tag to reference the files in your views.
 - [Octopress Chuck Norris](https://github.com/alestanis/octopress-chuck-norris) - Add a random Chuck Norris joke to your Octopress blog asides. [See Demo](http://blog.alestanis.com/)
 - [MailChimp Signup Aside](https://github.com/jwadhams/octopress_mailchimp_aside) - Use your Octopress blogs to drive readers to sign up for a MailChimp mailing list [See Demo](http://www.wingtiplabs.com/blog/)
+- [Octopress Gallery](https://github.com/yortz/octopress_gallery) - manipulate images (resize & thumbnailing) and easily create image lists based on folder structure
