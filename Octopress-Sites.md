@@ -532,3 +532,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Nurul Huda](http://nurulhuda.github.com/) - Personal blog
 - [Probki.BY](http://probki.by/) - Personal blog (Russian)
 - [David Holmlund](http://davidholmlund.se/) - Personal blog (Swedish)
+- [Wil Huang](http://www.praxmatig.com) - Personal Blog (Indonesian)
