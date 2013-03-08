@@ -535,3 +535,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Wil Huang](http://www.praxmatig.com) - Personal Blog (Indonesian)
 - [Caok](http://caok1231.com) - Personal blog (Chinese).
 - [Fairejour Blog](http://www.fairejour.com/blog/) - Blog for curated e-commerce experience.
+- [nickleefly blog](http://nickleefly.github.com/) - Blog about nodejs, linux and Mad science
