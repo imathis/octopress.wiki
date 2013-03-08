@@ -536,3 +536,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Caok](http://caok1231.com) - Personal blog (Chinese).
 - [Fairejour Blog](http://www.fairejour.com/blog/) - Blog for curated e-commerce experience.
 - [nickleefly blog](http://nickleefly.github.com/) - Blog about nodejs, linux and Mad science
+- [Bergolf](http://bergolf.com) - Awesome blog about Mountains and the sea (videos & photos)
