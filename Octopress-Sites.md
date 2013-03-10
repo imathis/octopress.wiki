@@ -538,3 +538,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [nickleefly blog](http://nickleefly.github.com/) - Blog about nodejs, linux and Mad science
 - [Bergolf](http://bergolf.com) - Awesome blog about Mountains and the sea (videos & photos)
 - [Disklens News](http://disklensapp.com/blog/) - News about Disklens, the Spotlight alternative.
+- [Startup Visions](http://blog.petesoder.com) - Rambling experiences of a bi-coastal tech entrepreneur.
