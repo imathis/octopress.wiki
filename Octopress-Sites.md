@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Rollbar Blog](https://rollbar.com/blog/) - Company blog of [Rollbar](https://rollbar.com)
 - [Corrupedia](http://corrupedia.herokuapp.com) - Algo huele a podrido. Por la transparencia en la política
 - [Attaining Vision](http://dacamo76.com) - Developer notebook of Daniel Alberto Cañas
 - [Bob Jiang Blog](http://bobjiang.com) - Personal Blog focused on Agile and Scrum (Chinese version)
