@@ -33,6 +33,8 @@ Please include a link to the repo and preview url.
 | [phase] | [Screenshot][phase1] |  |
 | [justin-kelly] | [Preview][justin-kelly-preview] | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
 |[Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
+| [Whitespace][whitespace]     | [Preview][whitespacep] | Minimal white theme |
+
 (This is a brand new list - please help out by adding others)
 
 [fabric]: https://github.com/panks/fabric
@@ -88,3 +90,5 @@ Please include a link to the repo and preview url.
 [octopress-theme-dropbot]: https://github.com/chinghanho/octopress-theme-dropbot
 [dropbot-preview]: http://blog.chh.tw/
 [dropbot-screenshot]: https://raw.github.com/chinghanho/octopress-theme-dropbot/master/octopress-theme-dropbot.png
+[whitespace]: https://github.com/lucaslew/whitespace
+[whitespacep]: http://lucaslew.com
