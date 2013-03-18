@@ -544,3 +544,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Axiomatic Semantics](http://axiomatic.neophilus.net) - Physics, high performance computing, Linux, electronics, UAVs, hardware & software hacking, optimisation and science in general.
 - [Bayliss Labs](http://www.baylisslabs.com) - Product Blog and Website for Bayliss Labs(iPhone app developer)
 - [Mike Carroll](http://www.michaeldcarroll.info) - Tech, Linux
+- [Version2](http://ver2.ru) - Web developer blog (Russian).
