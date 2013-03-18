@@ -542,3 +542,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Disklens News](http://disklensapp.com/blog/) - News about Disklens, the Spotlight alternative.
 - [Startup Visions](http://blog.petesoder.com) - Rambling experiences of a bi-coastal tech entrepreneur.
 - [Axiomatic Semantics](http://axiomatic.neophilus.net) - Physics, high performance computing, Linux, electronics, UAVs, hardware & software hacking, optimisation and science in general.
+- [Bayliss Labs](http://www.baylisslabs.com) - Product Blog and Website for Bayliss Labs(iPhone app developer)
