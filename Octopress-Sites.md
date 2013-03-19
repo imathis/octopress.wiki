@@ -547,3 +547,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Version2](http://ver2.ru) - Web developer blog (Russian).
 - [My Asian Adventures](http://serene-inlet-2593.herokuapp.com) - A blog about learning Japanese, Chinese and Korean at the same time.
 - [The Ci Guy](http://www.erikzaadi.com) - Personal blog
+- [天山飞猫](http://mayan31370.info) - Personal blog of [天山飞猫](http://mayan31370.info) ,Chinese
