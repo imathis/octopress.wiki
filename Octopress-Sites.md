@@ -546,3 +546,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Mike Carroll](http://www.michaeldcarroll.info) - Tech, Linux
 - [Version2](http://ver2.ru) - Web developer blog (Russian).
 - [My Asian Adventures](http://serene-inlet-2593.herokuapp.com) - A blog about learning Japanese, Chinese and Korean at the same time.
+- [The Ci Guy](http://www.erikzaadi.com) - Personal blog
