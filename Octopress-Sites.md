@@ -545,7 +545,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Bayliss Labs](http://www.baylisslabs.com) - Product Blog and Website for Bayliss Labs(iPhone app developer)
 - [Mike Carroll](http://www.michaeldcarroll.info) - Tech, Linux
 - [Version2](http://ver2.ru) - Web developer blog (Russian).
-- [My Asian Adventures](http://serene-inlet-2593.herokuapp.com) - A blog about learning Japanese, Chinese and Korean at the same time.
+- [My Asian Adventures](http://asianadventures.herokuapp.com/) - A blog about learning Japanese, Chinese and Korean at the same time.
 - [The Ci Guy](http://www.erikzaadi.com) - Personal blog
 - [天山飞猫](http://mayan31370.info) - Personal blog of [天山飞猫](http://mayan31370.info) ,Chinese
 - [Amin Bandali](http://aminbandali.com/blog) - Personal blog of [@at__amin](http://twitter.com/at__amin)
