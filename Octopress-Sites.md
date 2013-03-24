@@ -550,3 +550,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [天山飞猫](http://mayan31370.info) - Personal blog of [天山飞猫](http://mayan31370.info) ,Chinese
 - [Amin Bandali](http://aminbandali.com/blog) - Personal blog of [@at__amin](http://twitter.com/at__amin)
 - [yokowinds.me](http://yokowinds.me) - Personal blog in Chinese.
+- [iAlja's blog](http://blog.ialja.com) - Personal blog about technology, education and women in tech; hosted on GitHub Pages, migrated from Blogger
