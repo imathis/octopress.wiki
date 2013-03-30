@@ -552,3 +552,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [yokowinds.me](http://yokowinds.me) - Personal blog in Chinese.
 - [iAlja's blog](http://blog.ialja.com) - Personal blog about technology, education and women in tech; hosted on GitHub Pages, migrated from Blogger
 - [MattBessey.com](http://mattbessey.com) - Web development blog / personal site
+- [NeilK.net](http://neilk.net) - Personal blog of Neil Kandalgaonkar, developer, idol to millions
