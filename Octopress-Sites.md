@@ -553,3 +553,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [iAlja's blog](http://blog.ialja.com) - Personal blog about technology, education and women in tech; hosted on GitHub Pages, migrated from Blogger
 - [MattBessey.com](http://mattbessey.com) - Web development blog / personal site
 - [NeilK.net](http://neilk.net) - Personal blog of Neil Kandalgaonkar, developer, idol to millions
+- [SethHochberg.com](http://sethhochberg.com) - Audio/programming blog and glorified resume
