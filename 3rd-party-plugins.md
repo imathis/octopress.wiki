@@ -58,3 +58,4 @@ UPDATE: This plugin is now updated to handle creation of Tag clouds also.Find th
 - [MailChimp Signup Aside](https://github.com/jwadhams/octopress_mailchimp_aside) - Use your Octopress blogs to drive readers to sign up for a MailChimp mailing list [See Demo](http://www.wingtiplabs.com/blog/)
 - [Octopress Gallery](https://github.com/yortz/octopress_gallery) - manipulate images (resize & thumbnailing) and easily create image lists based on folder structure
 - [Karmacracy share button](https://github.com/jmoreno/octopress-karmacracy) - adds [Karmacracy](http://karmacracy.com) at the bottom of blog entry.
+- [Octopress Flickr](https://github.com/neilk/octopress-flickr) - Display Flickr images, video, and sets in blog posts. Can integrate with Fancybox.js for lightboxes and slideshows.
