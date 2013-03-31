@@ -60,3 +60,4 @@ UPDATE: This plugin is now updated to handle creation of Tag clouds also.Find th
 - [Karmacracy share button](https://github.com/jmoreno/octopress-karmacracy) - adds [Karmacracy](http://karmacracy.com) at the bottom of blog entry.
 - [Octopress Flickr](https://github.com/neilk/octopress-flickr) - Display Flickr images, video, and sets in blog posts. Can integrate with Fancybox.js for lightboxes and slideshows.
 - [Ribbonp](https://github.com/aar0nTw/Ribbonp) - A Octopress plugin to output p block with pure css ribbon.
+- [Octemoji](https://github.com/aar0nTw/octemoji) - Use emoji on your Octopress
