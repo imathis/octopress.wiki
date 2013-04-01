@@ -29,27 +29,27 @@
 - [Octopress Gallery](https://github.com/yortz/octopress_gallery) - manipulate images (resize & thumbnailing) and easily create image lists based on folder structure
 
 ## Embedding content
-- [Flickr](https://github.com/neilk/octopress-flickr) - Display Flickr images, video, and sets in blog posts. Can integrate with Fancybox.js for lightboxes and slideshows.
-- [Nicovideo](https://github.com/futoase/Octopress-Nicovideo-Plugin) - Plugin to nicovideo.
-- [Responsive YouTube Video with lazy-loading plugin](https://github.com/erossignon/jekyll-youtube-lazyloading) : improved YouTube plugin that delays the creation of the YouTube iframe until the user clicks on the video image for faster page loading.
-- [Responsive video embed](https://github.com/optikfluffel/octopress-responsive-video-embed) - Helps you embed YouTube and Vimeo videos responsively to your Octopress since 2012.
-- [SoundCloud plugin for Jekyll](https://github.com/soupdiver/octopress-soundcloud) - Helps you embed stuff -from soundcloud more easily to your Octopress.
-- [Spotify Play Button](https://github.com/mrcasals/octopress_spotify_play_plugin) - Adds `spotify` liquid tag to add [Spotify Play Buttons](https://developer.spotify.com/technologies/spotify-play-button/) widgets on your posts.
 - [CodePen](https://github.com/riddla/octopress-codepen) - Plugin to embed CodePens. [See Demo](http://volker-rose.de/blog/codepen-plugin-for-octopress/)
 - [Drupal Tag](https://github.com/arshad/Drupal-Tag) - Easily link to Drupal.org pages for Octopress
 - [Feed Aggregator](http://erikerlandson.github.com/blog/2012/10/05/hosting-a-blog-feed-aggregator-with-octopress/) - Octopress plugin to allow turnkey support for hosting a blog feed aggregator.
 - [File Binder](https://github.com/aycabta/octopress-file-binder) - Attach some images or other files to the entry.
+- [Flickr](https://github.com/neilk/octopress-flickr) - Display Flickr images, video, and sets in blog posts. Can integrate with Fancybox.js for lightboxes and slideshows.
 - [Google Form](https://github.com/arshad/Google-Form-Octopress) - For embedding Google Forms in Octopress with custom CSS and validation. See a guide [here](http://www.donothackcore.com/blog/2012/05/06/contact-form-in-octopress/).
 - [Gravatar Tag](https://github.com/thesp0nge/octopress_gravatar_plugin) - Add a gravatar tag to include gravatars in your post markdown code
 - [Jekyll Datachart](https://github.com/punker76/jekyll_datachart) - Jekyll plugin to easily embed data charts with pace and elevation that you recorded in a tcx-file (gpx, kml later?).
+- [jekyll_zeit](https://github.com/matthiasbeyer/jekyll_zeit) - A plugin for including content from german newspaper "Die Zeit"/"Zeit online"
 - [Liquid Tweet Tag for Jekyll and Octopress](https://github.com/scottwb/jekyll-tweet-tag) - A simple Liquid tag that makes it easy to embed tweets
+- [Nicovideo](https://github.com/futoase/Octopress-Nicovideo-Plugin) - Plugin to nicovideo.
 - [OctoLayer](https://github.com/mguentner/octolayer) - Embed beautiful maps into Octopress posts. [See Demo](http://mguentner.github.com/octolayer/)
+- [Responsive video embed](https://github.com/optikfluffel/octopress-responsive-video-embed) - Helps you embed YouTube and Vimeo videos responsively to your Octopress since 2012.
+- [Responsive YouTube Video with lazy-loading plugin](https://github.com/erossignon/jekyll-youtube-lazyloading) : improved YouTube plugin that delays the creation of the YouTube iframe until the user clicks on the video image for faster page loading.
 - [Slideshare Plugin](https://github.com/PeterHamilton/Octopress-Slideshare-Plugin) A simple Liquid tag to include slideshare presentations
+- [SoundCloud plugin for Jekyll](https://github.com/soupdiver/octopress-soundcloud) - Helps you embed stuff -from soundcloud more easily to your Octopress.
 - [Speaker Deck Plugin](https://github.com/saxonmatt/Octopress-SpeakerDeck-Plugin) A simple Liquid tag to include Speaker Deck presentations
+- [Spotify Play Button](https://github.com/mrcasals/octopress_spotify_play_plugin) - Adds `spotify` liquid tag to add [Spotify Play Buttons](https://developer.spotify.com/technologies/spotify-play-button/) widgets on your posts.
 - [Storify Tag](https://github.com/zthomae/octopress-storify) - Embed Storify stories in your posts.
 - [Various Octopress Plugins](https://github.com/bmc/octopress-plugins) - A few Octopress plugins, including one to embed a GitHub commit in a post, and one to create a clickable image popup.
 - [Wikipedia Tag](https://github.com/pferreir/octopress-wikipedia) - Embeds a Wikipedia article summary in a post;
-- [jekyll_zeit](https://github.com/matthiasbeyer/jekyll_zeit) - A plugin for including content from german newspaper "Die Zeit"/"Zeit online"
 
 ## Navigation & organization
 - [Calendar plugin](https://github.com/neerajcse/octopress-calendar-aside) - Shows a calendar with navigable months and the dates on which posts are available link to the posts page. 
