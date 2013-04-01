@@ -20,7 +20,7 @@
 - [Stackoverflow flair aside](https://github.com/viggiosoft/stackoverflow-octopress) - Simple plug-in to add the stack overflow flair in the blog aside
 - [Twitter generated "about me" aside](https://github.com/dharFr/octo-about-me-from-twitter#octo-about-me-from-twitter) - Loads a few data from your twitter profile (avatar, name, location & description) and displays it on the octopress sidebar.
 
-# Asset pipelines
+## Asset pipelines
 - [jekyll-assets](https://github.com/ixti/jekyll-assets/) - Rails-alike assets pipelines for Jekyll/Octopress
 - [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-asset-pipeline) - Powerful asset pipeline that collects, converts and compresses JS and CSS assets
 
