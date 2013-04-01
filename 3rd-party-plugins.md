@@ -1,63 +1,78 @@
 *Disclaimer: These plugins are maintained only by their authors. This list is maintained by the community and inclusion does not equate endorsement.*
 
+## Other lists of plugins
 - [Jekyll Plugins](https://github.com/mojombo/jekyll/wiki/Plugins#wiki-available-plugins) - List of available plugins for Jekyll
-- [octopress-culumnus](https://github.com/bizkit/octopress-cumulus) - 3D rotating tagcloud for Octopress, ported from WP-cumulus.    
-UPDATE: This plugin is now updated to handle creation of Tag clouds also.Find the updates plugin here also [octopress-culumnus](https://github.com/TheAshwanik/octopress-cumulus.git)  
-- [Stackoverflow flair aside](https://github.com/viggiosoft/stackoverflow-octopress) - Simple plug-in to add the stack overflow flair in the blog aside
-- [Readability](https://github.com/kevinSuttle/Readability-Octopress-Plugin) - Readability support for Octopress
-- [paper.li headlines widget](https://github.com/rajeshpg/octopress-paperli) - Plugin to embed a [paper.li](http://paper.li) widget in the sidebar.  
-- [Gravatar](https://github.com/joet3ch/gravatar-octopress) - Plugin to embed your Gravatar in the sidebar.
-- [NuGet](https://github.com/kmees/Octopress-NuGet-Aside) - Aside that shows NuGet packages from an author in the sidebar. Similar to the github aside.
-- [QR-Code](https://github.com/sailor79/Octopress-dynamic-QR-Code-aside) - Aside that shows QR-Code-image of each page/post in the sidebar. 
-- [Highlights](http://mrzhang.me/blog/using-shjs-for-jekyll.html) - To highlight source code in an HTML document using SHJS for Jekyll.
-- [Related Posts](https://github.com/jcftang/octopress-relatedposts) not really a plugin, but more of a recipe.
-- [Spotify Play Button](https://github.com/mrcasals/octopress_spotify_play_plugin) - Adds `spotify` liquid tag to add [Spotify Play Buttons](https://developer.spotify.com/technologies/spotify-play-button/) widgets on your posts.
-- [Indexer for Octopress](http://tonytonyjan.github.com/blog/octopress-indexer/) - A tool for Octopress to automatically generate IDs in heading tags and index list aside. It helps you easily build a tutorial page with many chapters. [See Demo](http://tonytonyjan.github.com/blog/octopress-indexer/).
-- [Octopress Tag Cloud](https://github.com/tokkonopapa/octopress-tagcloud) - A simple tag cloud and category list in the sidebar for Octopress.
-- [Storify Tag](https://github.com/zthomae/octopress-storify) - Embed Storify stories in your posts.
-- [Drupal Tag](https://github.com/arshad/Drupal-Tag) - Easily link to Drupal.org pages for Octopress
-- [Gravatar Tag](https://github.com/thesp0nge/octopress_gravatar_plugin) - Add a gravatar tag to include gravatars in your post markdown code
-- [OctoLayer](https://github.com/mguentner/octolayer) - Embed beautiful maps into Octopress posts. [See Demo](http://mguentner.github.com/octolayer/)
-- [Various Octopress Plugins](https://github.com/bmc/octopress-plugins) - A few Octopress plugins, including one to embed a GitHub commit in a post, and one to create a clickable image popup.
-- [Octopress Coderwall](https://github.com/robertkowalski/octopress-coderwall) - Adds your coderwall.com badges to the octopress sidebar
-- [Google Form](https://github.com/arshad/Google-Form-Octopress) - For embedding Google Forms in Octopress with custom CSS and validation. See a guide [here](http://www.donothackcore.com/blog/2012/05/06/contact-form-in-octopress/).
-- [Wikipedia Tag](https://github.com/pferreir/octopress-wikipedia) - Embeds a Wikipedia article summary in a post;
-- [Octopress Category List](https://github.com/alswl/octopress-category-list) - This is a plugin based on [Octopress Tag Cloud](https://github.com/tokkonopapa/octopress-tagcloud), it fixed for utf-8, and use `category_cloud` instead of `tag_cloud`.
-- [Octopress responsive video embed](https://github.com/optikfluffel/octopress-responsive-video-embed) - Helps you embed Youtube and Vimeo videos responsively to your Octopress since 2012.
-- [Octopress and Jekyll responsive youtube video with lazy-loading plugin](https://github.com/erossignon/jekyll-youtube-lazyloading) : improved youtube plugin that delays the creation of the youtube iframe until the user clicks on the video image for faster page loading.
-- [SoundCloud plugin for Jekyll](https://github.com/soupdiver/octopress-soundcloud) - Helps you embed stuff -from soundcloud more easily to your Octopress.
-- [Calendar plugin](https://github.com/neerajcse/octopress-calendar-aside) - Shows a calendar with navigable months and the dates on which posts are available link to the posts page. 
-- [Liquid Tweet Tag for Jekyll and Octopress](https://github.com/scottwb/jekyll-tweet-tag) - A simple Liquid tag that makes it easy to embed tweets
-- [Twitter generated "about me" aside](https://github.com/dharFr/octo-about-me-from-twitter#octo-about-me-from-twitter) - Loads a few data from your twitter profile (avatar, name, location & description) and displays it on the octopress sidebar.
-- [Last.fm Recently listened tracks aside](https://github.com/roadhead/Octopress-LastFM-Aside) - This is a simple aside for Octopress that uses the Last.fm API to pull the most recently listened tracks from your account and displays it on the octopress sidebar.
-- [Related posts](https://github.com/jcftang/octopress-relatedposts) - A plugin to show related posts in an aside.
-- [Highlight](https://github.com/thesp0nge/octopress_highlight_plugin) - A plugin to highlight a piece of text.
-- [Jekyll Datachart](https://github.com/punker76/jekyll_datachart) - Jekyll plugin to easily embed data charts with pace and elevation that you recorded in a tcx-file (gpx, kml later?).
-- [File Binder](https://github.com/aycabta/octopress-file-binder) - Attach some images or other files to the entry.
+
+## Analytics
+- [octopress-gauges](https://github.com/aussielunix/octopress-gauges) - Plugin for tracking your octopress analytics with [Gaug.es](http://gaug.es)
+
+## Asides
+- [App Store](https://github.com/otaviocc/octopress-appstore) - Octopress plugin that displays app info from Apple's AppStore.
+- [Chuck Norris](https://github.com/alestanis/octopress-chuck-norris) - Add a random Chuck Norris joke to your Octopress blog asides. [See Demo](http://blog.alestanis.com/)
+- [Coderwall](https://github.com/robertkowalski/octopress-coderwall) - Adds your coderwall.com badges to the octopress sidebar
 - [Douban favorite show](https://github.com/dongweiming/octopress-douban_favorite_show) - Display douban favorite show on the awesome blog system Octopress.
 - [Flickr Badge](https://github.com/chronon/Octopress-Flickr-Badge) - Display Flickr photos in the Octopress sidebar, with some configurable options. This plugin does not require a Flickr API key.
-- [Feed Aggregator](http://erikerlandson.github.com/blog/2012/10/05/hosting-a-blog-feed-aggregator-with-octopress/) - Octopress plugin to allow turnkey support for hosting a blog feed aggregator.
-- [List by Author](https://github.com/multunus/jekyll-author-plugin) - Plugin to generate listing of posts by author. Also provides a Liquid filter for adding links for author to the listing page.
-- [Popular Posts](https://github.com/octopress-themes/popular-posts) - Plugin which generates a popular posts asides section. Popularity is calculated based on page rank.
+- [Gravatar](https://github.com/joet3ch/gravatar-octopress) - Plugin to embed your Gravatar in the sidebar.
+- [Last.fm Recently listened tracks aside](https://github.com/roadhead/Octopress-LastFM-Aside) - This is a simple aside for Octopress that uses the Last.fm API to pull the most recently listened tracks from your account and displays it on the octopress sidebar.
+- [MailChimp Signup Aside](https://github.com/jwadhams/octopress_mailchimp_aside) - Use your Octopress blogs to drive readers to sign up for a MailChimp mailing list [See Demo](http://www.wingtiplabs.com/blog/)
+- [NuGet](https://github.com/kmees/Octopress-NuGet-Aside) - Aside that shows NuGet packages from an author in the sidebar. Similar to the github aside.
+- [paper.li headlines widget](https://github.com/rajeshpg/octopress-paperli) - Plugin to embed a [paper.li](http://paper.li) widget in the sidebar.  
+- [Stackoverflow flair aside](https://github.com/viggiosoft/stackoverflow-octopress) - Simple plug-in to add the stack overflow flair in the blog aside
+- [Twitter generated "about me" aside](https://github.com/dharFr/octo-about-me-from-twitter#octo-about-me-from-twitter) - Loads a few data from your twitter profile (avatar, name, location & description) and displays it on the octopress sidebar.
+
+# Asset pipelines
 - [jekyll-assets](https://github.com/ixti/jekyll-assets/) - Rails-alike assets pipelines for Jekyll/Octopress
+- [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-asset-pipeline) - Powerful asset pipeline that collects, converts and compresses JS and CSS assets
+
+## Content management
+- [AWS S3 Image Tag](https://github.com/TheAshwanik/aws_s3_imagetag) - An octopress plugin to upload files to AWS S3 account and Provide a tag to reference the files in your views.
+- [Octopress Gallery](https://github.com/yortz/octopress_gallery) - manipulate images (resize & thumbnailing) and easily create image lists based on folder structure
+
+## Embedding content
+- [Flickr](https://github.com/neilk/octopress-flickr) - Display Flickr images, video, and sets in blog posts. Can integrate with Fancybox.js for lightboxes and slideshows.
+- [Nicovideo](https://github.com/futoase/Octopress-Nicovideo-Plugin) - Plugin to nicovideo.
+- [Responsive YouTube Video with lazy-loading plugin](https://github.com/erossignon/jekyll-youtube-lazyloading) : improved YouTube plugin that delays the creation of the YouTube iframe until the user clicks on the video image for faster page loading.
+- [Responsive video embed](https://github.com/optikfluffel/octopress-responsive-video-embed) - Helps you embed YouTube and Vimeo videos responsively to your Octopress since 2012.
+- [SoundCloud plugin for Jekyll](https://github.com/soupdiver/octopress-soundcloud) - Helps you embed stuff -from soundcloud more easily to your Octopress.
+- [Spotify Play Button](https://github.com/mrcasals/octopress_spotify_play_plugin) - Adds `spotify` liquid tag to add [Spotify Play Buttons](https://developer.spotify.com/technologies/spotify-play-button/) widgets on your posts.
+- [CodePen](https://github.com/riddla/octopress-codepen) - Plugin to embed CodePens. [See Demo](http://volker-rose.de/blog/codepen-plugin-for-octopress/)
+- [Drupal Tag](https://github.com/arshad/Drupal-Tag) - Easily link to Drupal.org pages for Octopress
+- [Feed Aggregator](http://erikerlandson.github.com/blog/2012/10/05/hosting-a-blog-feed-aggregator-with-octopress/) - Octopress plugin to allow turnkey support for hosting a blog feed aggregator.
+- [File Binder](https://github.com/aycabta/octopress-file-binder) - Attach some images or other files to the entry.
+- [Google Form](https://github.com/arshad/Google-Form-Octopress) - For embedding Google Forms in Octopress with custom CSS and validation. See a guide [here](http://www.donothackcore.com/blog/2012/05/06/contact-form-in-octopress/).
+- [Gravatar Tag](https://github.com/thesp0nge/octopress_gravatar_plugin) - Add a gravatar tag to include gravatars in your post markdown code
+- [Jekyll Datachart](https://github.com/punker76/jekyll_datachart) - Jekyll plugin to easily embed data charts with pace and elevation that you recorded in a tcx-file (gpx, kml later?).
+- [Liquid Tweet Tag for Jekyll and Octopress](https://github.com/scottwb/jekyll-tweet-tag) - A simple Liquid tag that makes it easy to embed tweets
+- [OctoLayer](https://github.com/mguentner/octolayer) - Embed beautiful maps into Octopress posts. [See Demo](http://mguentner.github.com/octolayer/)
 - [Slideshare Plugin](https://github.com/PeterHamilton/Octopress-Slideshare-Plugin) A simple Liquid tag to include slideshare presentations
 - [Speaker Deck Plugin](https://github.com/saxonmatt/Octopress-SpeakerDeck-Plugin) A simple Liquid tag to include Speaker Deck presentations
-- [Sina Weibo Follow and Share Buttons](https://github.com/zlu/octopress-sinaweibo) Adds follow button and follower count to side bar; adds share button at the bottom of blog entry.  Chinese audience cannot access Facebook/Twitter/GooglePlus, yet.
-- [CodePen Plugin](https://github.com/riddla/octopress-codepen) – Plugin to embed CodePens. [See Demo](http://volker-rose.de/blog/codepen-plugin-for-octopress/)
-- [Extra Post Filters](https://github.com/davidagee/jekyll-octopress-filters) – Plugins to filter collections of posts.
-- [group-categories](https://github.com/matthiasbeyer/jekyll_group_categories) - Plugin to group categories
-- [category-tree](https://github.com/matthiasbeyer/jekyll_category_tree) - Plugin to organize categories in a tree
-- [Facebook Likebox](https://github.com/geetotes/octopress-facebook-likebox) - Plugin to add a Facebook likebox aside to collect likes for your Facebook page.
-- [Nicovideo Plugin](https://github.com/futoase/Octopress-Nicovideo-Plugin) - Plugin to nicovideo.
-- [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-asset-pipeline) - Powerful asset pipeline that collects, converts and compresses JS and CSS assets
-- [octopress-gauges](https://github.com/aussielunix/octopress-gauges) - Plugin for tracking your octopress analytics with [Gaug.es](http://gaug.es)
+- [Storify Tag](https://github.com/zthomae/octopress-storify) - Embed Storify stories in your posts.
+- [Various Octopress Plugins](https://github.com/bmc/octopress-plugins) - A few Octopress plugins, including one to embed a GitHub commit in a post, and one to create a clickable image popup.
+- [Wikipedia Tag](https://github.com/pferreir/octopress-wikipedia) - Embeds a Wikipedia article summary in a post;
 - [jekyll_zeit](https://github.com/matthiasbeyer/jekyll_zeit) - A plugin for including content from german newspaper "Die Zeit"/"Zeit online"
-- [App Store Plugin](https://github.com/otaviocc/octopress-appstore) - Octopress plugin that displays app info from Apple's AppStore.
-- [AWS S3 Image Tag](https://github.com/TheAshwanik/aws_s3_imagetag) - An octopress plugin to upload files to AWS S3 account and Provide a tag to reference the files in your views.
-- [Octopress Chuck Norris](https://github.com/alestanis/octopress-chuck-norris) - Add a random Chuck Norris joke to your Octopress blog asides. [See Demo](http://blog.alestanis.com/)
-- [MailChimp Signup Aside](https://github.com/jwadhams/octopress_mailchimp_aside) - Use your Octopress blogs to drive readers to sign up for a MailChimp mailing list [See Demo](http://www.wingtiplabs.com/blog/)
-- [Octopress Gallery](https://github.com/yortz/octopress_gallery) - manipulate images (resize & thumbnailing) and easily create image lists based on folder structure
+
+## Navigation & organization
+- [Calendar plugin](https://github.com/neerajcse/octopress-calendar-aside) - Shows a calendar with navigable months and the dates on which posts are available link to the posts page. 
+- [category-tree](https://github.com/matthiasbeyer/jekyll_category_tree) - Plugin to organize categories in a tree
+- [Extra Post Filters](https://github.com/davidagee/jekyll-octopress-filters) - Plugins to filter collections of posts.
+- [group-categories](https://github.com/matthiasbeyer/jekyll_group_categories) - Plugin to group categories
+- [Indexer for Octopress](http://tonytonyjan.github.com/blog/octopress-indexer/) - A tool for Octopress to automatically generate IDs in heading tags and index list aside. It helps you easily build a tutorial page with many chapters. [See Demo](http://tonytonyjan.github.com/blog/octopress-indexer/).
+- [List by Author](https://github.com/multunus/jekyll-author-plugin) - Plugin to generate listing of posts by author. Also provides a Liquid filter for adding links for author to the listing page.
+- [Octopress Category List](https://github.com/alswl/octopress-category-list) - This is a plugin based on [Octopress Tag Cloud](https://github.com/tokkonopapa/octopress-tagcloud), it fixed for utf-8, and use `category_cloud` instead of `tag_cloud`.
+- [Octopress Tag Cloud](https://github.com/tokkonopapa/octopress-tagcloud) - A simple tag cloud and category list in the sidebar for Octopress.
+- [octopress-culumnus](https://github.com/bizkit/octopress-cumulus) - 3D rotating tagcloud for Octopress, ported from WP-cumulus. UPDATE: This plugin is now updated to handle creation of Tag clouds also.Find the updates plugin here also [octopress-culumnus](https://github.com/TheAshwanik/octopress-cumulus.git)  
+- [Popular Posts](https://github.com/octopress-themes/popular-posts) - Plugin which generates a popular posts asides section. Popularity is calculated based on page rank.
+- [QR-Code](https://github.com/sailor79/Octopress-dynamic-QR-Code-aside) - Aside that shows QR-Code-image of each page/post in the sidebar. 
+- [Related posts](https://github.com/jcftang/octopress-relatedposts) - A plugin to show related posts in an aside.
+
+## Sharing
+- [Facebook Likebox](https://github.com/geetotes/octopress-facebook-likebox) - Plugin to add a Facebook likebox aside to collect likes for your Facebook page.
 - [Karmacracy share button](https://github.com/jmoreno/octopress-karmacracy) - adds [Karmacracy](http://karmacracy.com) at the bottom of blog entry.
-- [Octopress Flickr](https://github.com/neilk/octopress-flickr) - Display Flickr images, video, and sets in blog posts. Can integrate with Fancybox.js for lightboxes and slideshows.
-- [Ribbonp](https://github.com/aar0nTw/Ribbonp) - A Octopress plugin to output p block with pure css ribbon.
+- [Sina Weibo Follow and Share Buttons](https://github.com/zlu/octopress-sinaweibo) Adds follow button and follower count to side bar; adds share button at the bottom of blog entry.  Chinese audience cannot access Facebook/Twitter/GooglePlus, yet.
+
+## Styling
+- [Highlights](http://mrzhang.me/blog/using-shjs-for-jekyll.html) - To highlight source code in an HTML document using SHJS for Jekyll.
+- [Highlight](https://github.com/thesp0nge/octopress_highlight_plugin) - A plugin to highlight a piece of text.
 - [Octemoji](https://github.com/aar0nTw/octemoji) - Use emoji on your Octopress
+- [Readability](https://github.com/kevinSuttle/Readability-Octopress-Plugin) - Readability support for Octopress
+- [Ribbonp](https://github.com/aar0nTw/Ribbonp) - A Octopress plugin to output p block with pure css ribbon.
