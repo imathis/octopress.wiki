@@ -553,3 +553,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [MattBessey.com](http://mattbessey.com) - Web development blog / personal site
 - [NeilK.net](http://neilk.net) - Personal blog of Neil Kandalgaonkar, developer, idol to millions
 - [SethHochberg.com](http://sethhochberg.com) - Audio/programming blog and glorified resume
+- [TheLadders Engineering Stories](http://dev.theladders.com) - Stories from TheLadders.com's engineers.
