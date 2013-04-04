@@ -1,5 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
-- [Code Beer Startups](http://codebeerstartups.com) - Mohit Jain's Ruby on rails and backbone js blog and other related tips and tricks.
+- [Code Beer Startups](http://codebeerstartups.com) -  Ruby on Rails and backbone js blog and other related tips and tricks.
 - [Never Stop Building](http://neverstopbuilding.net) - Jason Fox's technical blog and consulting home page.
 - [Rollbar Blog](https://rollbar.com/blog/) - Company blog of [Rollbar](https://rollbar.com)
 - [Corrupedia](http://corrupedia.herokuapp.com) - Algo huele a podrido. Por la transparencia en la política
