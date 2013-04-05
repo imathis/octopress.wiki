@@ -558,3 +558,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [TheLadders Engineering Stories](http://dev.theladders.com) - Stories from TheLadders.com's engineers.
 - [Cloud's Blog](http://yunfeizu.github.com) - Personal blog of Yunfeizu(Chinese)
 - [Williamful](http://williamhuey.github.com/) - Blog on web development.
+- [letchap](http://letchap.github.io) - Blog on Linux (french)
