@@ -34,6 +34,7 @@ Please include a link to the repo and preview url.
 | [justin-kelly] | [Preview][justin-kelly-preview] | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
 |[Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
 | [Whitespace][whitespace]     | [Preview][whitespacep] | Minimal white theme |
+| [whiterspace][whiterspace]     | [Preview][whiterspacep] | Another minimal theme. Based on Whitespace |
 
 (This is a brand new list - please help out by adding others)
 
@@ -92,3 +93,5 @@ Please include a link to the repo and preview url.
 [dropbot-screenshot]: https://raw.github.com/chinghanho/octopress-theme-dropbot/master/octopress-theme-dropbot.png
 [whitespace]: https://github.com/lucaslew/whitespace
 [whitespacep]: http://lucaslew.com
+[whiterspace]: https://github.com/mjhea0/whiterspace
+[whiterspacep]: http://mherman.org/
