@@ -35,7 +35,7 @@ Please include a link to the repo and preview url.
 |[Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
 | [Whitespace][whitespace]     | [Preview][whitespacep] | Minimal white theme |
 | [whiterspace][whiterspace]     | [Preview][whiterspacep] | Another minimal theme. Based on Whitespace |
-
+| [Octopress Flat][octopressflat]     | [Preview][octopressflatp] | Theme inspired by "flat" UI |
 (This is a brand new list - please help out by adding others)
 
 [fabric]: https://github.com/panks/fabric
@@ -95,3 +95,5 @@ Please include a link to the repo and preview url.
 [whitespacep]: http://lucaslew.com
 [whiterspace]: https://github.com/mjhea0/whiterspace
 [whiterspacep]: http://mherman.org/
+[octopressflat]: http://github.com/alexharris/octopress-flat/
+[octopressflatp]: http://blog.alexharr.is
