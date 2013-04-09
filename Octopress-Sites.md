@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Jake Andersen](http://jakea.github.io/) - Jake Andersen's personal gitblog
 - [Code Beer Startups](http://codebeerstartups.com) -  Ruby on Rails and backbone js blog and other related tips and tricks.
 - [Never Stop Building](http://neverstopbuilding.net) - Jason Fox's technical blog and consulting home page.
 - [Rollbar Blog](https://rollbar.com/blog/) - Company blog of [Rollbar](https://rollbar.com)
