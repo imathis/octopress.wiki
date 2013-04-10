@@ -561,3 +561,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Williamful](http://williamhuey.github.io/) - Blog on web development.
 - [letchap](http://letchap.github.io) - Blog on Linux (french)
 - [AlexPotrykus.com](http://alexpotrykus.com) - Rails development blog
+- [AYA - Eric Dejonckheere](http://aya.io/blog) - French blog about nerd tools, web dev, osx, octopress, CLI, text editors, productivity, etc
