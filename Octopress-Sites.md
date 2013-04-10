@@ -560,3 +560,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Cloud's Blog](http://yunfeizu.github.com) - Personal blog of Yunfeizu(Chinese)
 - [Williamful](http://williamhuey.github.io/) - Blog on web development.
 - [letchap](http://letchap.github.io) - Blog on Linux (french)
+- [AlexPotrykus.com](http://alexpotrykus.com) - Rails development blog
