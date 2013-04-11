@@ -12,7 +12,7 @@
 - [Chuck Norris](https://github.com/alestanis/octopress-chuck-norris) - Add a random Chuck Norris joke to your Octopress blog asides. [See Demo](http://blog.alestanis.com/)
 - [Coderwall](https://github.com/robertkowalski/octopress-coderwall) - Adds your coderwall.com badges to the octopress sidebar
 - [Douban favorite show](https://github.com/dongweiming/octopress-douban_favorite_show) - Display douban favorite show on the awesome blog system Octopress.
-- [Flattr This](https://github.com/PartTimeLegend/octopress-flattr-donation-aside) - Adds an option to use [Flattr](http://www.flattr.com) on your site.
+- [Flattr This](https://github.com/PartTimeLegend/octopress-flattr-donation-aside) - Adds an option to use [Flattr](http://www.flattr.com) on your site. [See demo](http://www.parttimelegend.co.uk).
 - [Flickr Badge](https://github.com/chronon/Octopress-Flickr-Badge) - Display Flickr photos in the Octopress sidebar, with some configurable options. This plugin does not require a Flickr API key.
 - [Gravatar](https://github.com/joet3ch/gravatar-octopress) - Plugin to embed your Gravatar in the sidebar.
 - [Last.fm Recently listened tracks aside](https://github.com/roadhead/Octopress-LastFM-Aside) - This is a simple aside for Octopress that uses the Last.fm API to pull the most recently listened tracks from your account and displays it on the octopress sidebar.
