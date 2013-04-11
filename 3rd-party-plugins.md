@@ -8,6 +8,7 @@
 
 ## Asides
 - [App Store](https://github.com/otaviocc/octopress-appstore) - Octopress plugin that displays app info from Apple's AppStore.
+- [Bitcoin Donations](https://github.com/PartTimeLegend/octopress-bitcoin-donation-aside) - Adds a bitcoin donation QR Code and link. [See demo](http://www.parttimelegend.co.uk).
 - [Chuck Norris](https://github.com/alestanis/octopress-chuck-norris) - Add a random Chuck Norris joke to your Octopress blog asides. [See Demo](http://blog.alestanis.com/)
 - [Coderwall](https://github.com/robertkowalski/octopress-coderwall) - Adds your coderwall.com badges to the octopress sidebar
 - [Douban favorite show](https://github.com/dongweiming/octopress-douban_favorite_show) - Display douban favorite show on the awesome blog system Octopress.
