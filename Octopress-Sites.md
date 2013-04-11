@@ -1,5 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
-- [Scientific Nerd](http://www.jonathangross.de) - Personal homepage
+- [Scientific Nerd](http://www.jonathangross.de) - Computational Physics blog
 - [XguoX](http://xguox.me/) - XguoX's personal blog. 中文
 - [Jake Andersen](http://jakea.github.io/) - Jake Andersen's personal gitblog
 - [Code Beer Startups](http://codebeerstartups.com) -  Ruby on Rails and backbone js blog and other related tips and tricks.
