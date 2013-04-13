@@ -256,7 +256,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Sound and Complete](http://soundandcomplete.com) - Piotr Kaźmierczak's homepage and blog (customized theme). 
 - [Almir 'm3nd3s'](http://www.almirmendes.com) - Personal blog of [@m3nd3s](https://github.com/m3nd3s)
 - [Jumplink Blog](http://jumplinkdesign.heroku.com/blog/2012/02/11/L-appel_du_francais/)-Design,language and discoveries blog(French).
-- [homeservermind Blog](http://home-server-mind.com)- Private technical Blog
+- [Computer-Heimwerker Blog](http://computer-heimwerker.de)- Private technical Blog about Open Source and some octopress notices
 - [Stephanie H. Chang](http://blog.stchangg.com/) - _Coding and product design blog. Octopress is awesome._
 - [jsjsjs](http://ainformatico.github.com/jsjsjs) - a javascript WTFs compilation
 - [Kiril Kirov](http://blog.kirov.be/) - Personal blog about programming, photography and lifestyle
