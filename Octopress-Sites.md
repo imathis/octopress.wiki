@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Murphy Randle](http://www.murphyrandle.com) - Murphy Randle's blog
 - [Zombie Process](http://www.emilsoman.com) - Emil Soman's blog
 - [Scientific Nerd](http://www.jonathangross.de) - Computational Physics blog
 - [XguoX](http://xguox.me/) - XguoX's personal blog. 中文
