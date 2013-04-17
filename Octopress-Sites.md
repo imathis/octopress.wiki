@@ -568,3 +568,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [AYA - Eric Dejonckheere](http://aya.io/blog) - French blog about nerd tools, web dev, osx, octopress, CLI, text editors, productivity, etc
 - [ThinkingInCrowd.me](http://www.thinkingincrowd.me) - Ken Chen's blog on Javascript and web development
 - [AppleSeed](http://paul.elms.pro/blog) - personal blog about Mac OS X, iOS, productivity, web development and ... Emacs (Russian)
+- [blog.kontrato.co](http://blog.kontrato.co/) - Kontrato.co Official Blog (Bogotá, Colombia)
