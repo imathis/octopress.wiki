@@ -572,3 +572,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [blog.kontrato.co](http://blog.kontrato.co/) - Kontrato.co Official Blog (Bogotá, Colombia)
 - [Young Story](http://yyqing.me/) - Young Story (Chinese,中文)
 - [benjaminasmith.com](http://www.benjaminasmith.com/) - Personal blog
+- [mattjohnston.co](http://www.mattjohnston.co/) - Personal blog
