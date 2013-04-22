@@ -573,3 +573,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Young Story](http://yyqing.me/) - Young Story (Chinese,中文)
 - [benjaminasmith.com](http://www.benjaminasmith.com/) - Personal blog
 - [mattjohnston.co](http://www.mattjohnston.co/) - Personal blog
+- [alenbasic.com](http://www.alenbasic.com) - Personal blog about myself, Python and software development
