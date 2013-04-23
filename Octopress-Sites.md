@@ -574,3 +574,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [benjaminasmith.com](http://www.benjaminasmith.com/) - Personal blog
 - [mattjohnston.co](http://www.mattjohnston.co/) - Personal blog
 - [alenbasic.com](http://www.alenbasic.com) - Personal blog about myself, Python and software development
+- [Blog](http://vimalkumar.in) of Vimalkumar Velayudhan (vkvn)
