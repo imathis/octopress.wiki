@@ -578,3 +578,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Blog](http://vimalkumar.in) of Vimalkumar Velayudhan (vkvn)
 - [废纸君](http://mouer.github.com) - mouer's blog (Chinese)
 - [Chris Finazzo](http://www.chrisfinazzo.com) - Personal Blog
+- [Sebastian Gräßl](http://bastilian.me) - Personal Blog
