@@ -581,3 +581,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Chris Finazzo](http://www.chrisfinazzo.com) - Personal Blog
 - [Sebastian Gräßl](http://bastilian.me) - Personal Blog
 - [The Throbbing Brain](http://www.imtraum.com) - Joshua Gall's blog about being a pragmatic technologist and programmer
+- [Kacksoftware](http://kacksoftware.de) - The daily madness with software (german)
