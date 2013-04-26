@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Ikram Uddin](http://ikramu.com) - Notions on Software Development and Technology.
 - [Hemanth.HM](http://h3manth.com/new) - Experiments on web, CLI, GNU/Linux and more
 - [Ashok Nair](http://www.ashoknair.com) - Ashok Nair's blog
 - [Murphy Randle](http://www.murphyrandle.com) - Murphy Randle's blog
