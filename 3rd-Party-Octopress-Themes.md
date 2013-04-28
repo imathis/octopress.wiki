@@ -36,6 +36,7 @@ Please include a link to the repo and preview url.
 | [Whitespace][whitespace]     | [Preview][whitespacep] | Minimal white theme |
 | [whiterspace][whiterspace]     | [Preview][whiterspacep] | Another minimal theme. Based on Whitespace |
 | [Octopress Flat][octopressflat]     | [Preview][octopressflatp] | Theme inspired by "flat" UI |
+| [Octoflat][octoflat] | [Preview][octoflat-preview] | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme |
 (This is a brand new list - please help out by adding others)
 
 [fabric]: https://github.com/panks/fabric
@@ -97,3 +98,5 @@ Please include a link to the repo and preview url.
 [whiterspacep]: http://mherman.org/
 [octopressflat]: http://github.com/alexharris/octopress-flat/
 [octopressflatp]: http://blog.alexharr.is
+[octoflat]: http://github.com/alexgaribay/octoflat
+[octoflat-preview]: http://alexgaribay.com
