@@ -585,3 +585,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [temikus.net](http://temikus.net/) - Personal blog, Linux/UNIX sysadmin miscellanea.
 - [Cäcilia Somborn](http://www.cäcilia-somborn.de) - Choral society website (german)
 - [David Wales](http://daviewales.tk/blog) - Personal Blog
+- [Lucas Lew](http://lucaslew.com) - Personal Blog
