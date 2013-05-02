@@ -10,8 +10,8 @@
 - [App Store](https://github.com/otaviocc/octopress-appstore) - Octopress plugin that displays app info from Apple's AppStore.
 - [Bitcoin Donations](https://github.com/PartTimeLegend/octopress-bitcoin-donation-aside) - Adds a bitcoin donation QR Code and link. [See demo](http://www.parttimelegend.co.uk).
 - [Chuck Norris](https://github.com/alestanis/octopress-chuck-norris) - Add a random Chuck Norris joke to your Octopress blog asides. [See Demo](http://blog.alestanis.com/)
-- [Coderbits Badges](https://github.com/scottksmith95/coderbits.badges.octopress) - Show off your coderbits badges in the octopress sidebar
-- [Coderbits Widget](https://github.com/scottksmith95/coderbits.widget.octopress) - Show off your coderbits portfolio stats in the octopress sidebar
+- [Coderbits Badges](https://github.com/scottksmith95/coderbits.badges.octopress) - Show off your coderbits badges in the octopress sidebar. [See demo](http://scottksmith.com)
+- [Coderbits Widget](https://github.com/scottksmith95/coderbits.widget.octopress) - Show off your coderbits portfolio stats in the octopress sidebar. [See demo](http://scottksmith.com)
 - [Coderwall](https://github.com/robertkowalski/octopress-coderwall) - Adds your coderwall.com badges to the octopress sidebar
 - [Douban favorite show](https://github.com/dongweiming/octopress-douban_favorite_show) - Display douban favorite show on the awesome blog system Octopress.
 - [Flattr This](https://github.com/PartTimeLegend/octopress-flattr-donation-aside) - Adds an option to use [Flattr](http://www.flattr.com) on your site. [See demo](http://www.parttimelegend.co.uk).
