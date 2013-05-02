@@ -586,3 +586,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Cäcilia Somborn](http://www.cäcilia-somborn.de) - Choral society website (german)
 - [David Wales](http://daviewales.tk/blog) - Personal Blog
 - [Lucas Lew](http://lucaslew.com) - Personal Blog
+- [System Interrupt Me!](http://systeminterrupt.me) - Personal blog by a Mac User
+- [System Interrupt Net](http://systeminterrupt.net) - Example site created using Octopress on OpenBSD
+- [Gareth Digby](http://users.ox.ac.uk/~coml0454) - Personal blog for teaching
