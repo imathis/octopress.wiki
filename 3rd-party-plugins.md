@@ -44,6 +44,7 @@
 - [Jekyll Datachart](https://github.com/punker76/jekyll_datachart) - Jekyll plugin to easily embed data charts with pace and elevation that you recorded in a tcx-file (gpx, kml later?).
 - [jekyll_zeit](https://github.com/matthiasbeyer/jekyll_zeit) - A plugin for including content from german newspaper "Die Zeit"/"Zeit online"
 - [Liquid Tweet Tag for Jekyll and Octopress](https://github.com/scottwb/jekyll-tweet-tag) - A simple Liquid tag that makes it easy to embed tweets
+- [Moot](https://github.com/pelargir/octopress-moot) - Plugin to use Moot for post and page comments.
 - [Nicovideo](https://github.com/futoase/Octopress-Nicovideo-Plugin) - Plugin to nicovideo.
 - [OctoLayer](https://github.com/mguentner/octolayer) - Embed beautiful maps into Octopress posts. [See Demo](http://mguentner.github.com/octolayer/)
 - [Responsive video embed](https://github.com/optikfluffel/octopress-responsive-video-embed) - Helps you embed YouTube and Vimeo videos responsively to your Octopress since 2012.
