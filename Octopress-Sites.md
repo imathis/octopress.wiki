@@ -591,4 +591,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Gareth Digby](http://users.ox.ac.uk/~coml0454) - Personal blog for teaching
 - [Pearls in Life](http://jhshi.me) - Technical reflections and records of thoughts
 - [Chop wood, carry water — Life™ v2.0 of Morten Liebach](http://m.lieba.ch) - The personal website of Morten Liebach
-- [Liebach's Triatlon Nørderier](http://liebach.me) - A personal triatlon blog in Danish
+- [Liebach's Triatlon Nørderier](http://liebach.me) - A personal triathlon blog in Danish
