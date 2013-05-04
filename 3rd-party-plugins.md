@@ -72,6 +72,7 @@
 - [Popular Posts](https://github.com/octopress-themes/popular-posts) - Plugin which generates a popular posts asides section. Popularity is calculated based on page rank.
 - [QR-Code](https://github.com/sailor79/Octopress-dynamic-QR-Code-aside) - Aside that shows QR-Code-image of each page/post in the sidebar. 
 - [Related posts](https://github.com/jcftang/octopress-relatedposts) - A plugin to show related posts in an aside.
+- [Post Revision](https://github.com/jhshi/post_revision) - A plugin to show each post's revision history from git repo. See [demo](http://jhshi.me)
 
 ## Sharing
 - [Facebook Likebox](https://github.com/geetotes/octopress-facebook-likebox) - Plugin to add a Facebook likebox aside to collect likes for your Facebook page.
