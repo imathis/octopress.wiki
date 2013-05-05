@@ -596,3 +596,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Schoentoon's blog](http://blog.schoentoon.com) - A personal blog mainly about programming
 - [Bill's Blog](http://ibillxia.github.com) - A personal blog on PRML and Speech Processing, etc
 - [Physics Notes](http://notes.hong.me) - My Trivial Physics Notes
+- [Nick Hammond](http://www.nickhammond.com) - Personal blog
