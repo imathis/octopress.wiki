@@ -598,3 +598,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Physics Notes](http://notes.hong.me) - My Trivial Physics Notes
 - [Nick Hammond](http://www.nickhammond.com) - Personal blog
 - [App Store Rankings](http://blog.appstorerankings.net) - Blog about App Store Optimization
+- [Rodolfo Ferreira](http://rodolfoferreira.com.br) - Personal blog on web development and cloud
