@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Adrian Artiles](http://AdrianArtiles.com) - Blog on business and tech. Also an example use of the [foxslide](https://github.com/sevenadrian/foxslide) octopress theme.
 - [Ikram Uddin](http://ikramu.com) - Notions on Software Development and Technology.
 - [Hemanth.HM](http://h3manth.com/new) - Experiments on web, CLI, GNU/Linux and more
 - [Ashok Nair](http://www.ashoknair.com) - Ashok Nair's blog
