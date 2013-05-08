@@ -599,3 +599,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Nick Hammond](http://www.nickhammond.com) - Personal blog
 - [App Store Rankings](http://blog.appstorerankings.net) - Blog about App Store Optimization
 - [Rodolfo Ferreira](http://rodolfoferreira.com.br) - Personal blog on web development and cloud
+- [禅思](http://www.suetming.com) - Coding life
