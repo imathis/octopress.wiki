@@ -601,3 +601,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [App Store Rankings](http://blog.appstorerankings.net) - Blog about App Store Optimization
 - [Rodolfo Ferreira](http://rodolfoferreira.com.br) - Personal blog on web development and cloud
 - [禅思](http://www.suetming.com) - Coding life
+- [Brandon Pugh](http://www.brandonpugh.com) - Personal blog on development and technology
