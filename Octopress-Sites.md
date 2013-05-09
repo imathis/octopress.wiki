@@ -602,4 +602,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Rodolfo Ferreira](http://rodolfoferreira.com.br) - Personal blog on web development and cloud
 - [禅思](http://www.suetming.com) - Coding life
 - [Brandon Pugh](http://www.brandonpugh.com) - Personal blog on development and technology
-- [Yunbo WANG](http://wangyunbo.com) - A passionate coder shares his thoughts on software design & engineering
+- [WANG Yunbo (AKA 王云波)](http://wangyunbo.com) - A passionate coder shares his thoughts on software design & engineering
