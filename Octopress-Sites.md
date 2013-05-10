@@ -603,4 +603,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [禅思](http://www.suetming.com) - Coding life
 - [Brandon Pugh](http://www.brandonpugh.com) - Personal blog on development and technology
 - [WANG Yunbo](http://wangyunbo.com) - A passionate coder shares his thoughts on software design & engineering
-- [trai25](http://trai25.github.io) - Personal Blog
+- [trai25](http://trai25.github.io) - Personal Blog (Chinese/中文)
