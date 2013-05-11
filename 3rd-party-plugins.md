@@ -5,6 +5,7 @@
 
 ## Analytics
 - [octopress-gauges](https://github.com/aussielunix/octopress-gauges) - Plugin for tracking your octopress analytics with [Gaug.es](http://gaug.es)
+- [octopress-piwik](https://github.com/WyriHaximus/OctopressPiwik) - Plugin for tracking your octopress analytics with [Piwik](http://piwik.org/)
 
 ## Asides
 - [App Store](https://github.com/otaviocc/octopress-appstore) - Octopress plugin that displays app info from Apple's AppStore.
