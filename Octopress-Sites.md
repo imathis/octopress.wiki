@@ -607,3 +607,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [trai25](http://trai25.github.io) - Personal Blog (Chinese/中文)
 - [Sheelah Brennan](http://blog.sheelahb.com) - Personal blog focused on web development/design; customized theme
 - [Budi Ariyanto](http://blog.budib.com) - Personal blog
+- [rcmdnk's blog](http://rcmdnk.github.io/) - Personal blog
