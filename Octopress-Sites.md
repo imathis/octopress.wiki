@@ -609,3 +609,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Budi Ariyanto](http://blog.budib.com) - Personal blog
 - [rcmdnk's blog](http://rcmdnk.github.io/) - Personal blog (Japanese)
 - [Vinc](http://vinc.cc/) - Personal website
+- [Code-Chimp](http://code-chimp.org) - Personal blog about Apps, Ruby, Rails and Web Development
