@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Zach Latta](http://www.zachlatta.com) - Musings of a hacker.
 - [Rails on Maui](http://www.railsonmaui.com) - Programming RoR plus setup of Octopress with org-mode! 
 - [Adrian Artiles](http://AdrianArtiles.com) - Blog on business and tech. Also an example use of the [foxslide](https://github.com/sevenadrian/foxslide) octopress theme.
 - [Ikram Uddin](http://ikramu.com) - Notions on Software Development and Technology.
