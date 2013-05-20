@@ -75,6 +75,9 @@
 - [Related posts](https://github.com/jcftang/octopress-relatedposts) - A plugin to show related posts in an aside.
 - [Post Revision](https://github.com/jhshi/post_revision) - A plugin to show each post's revision history from git repo. See [demo page](http://jhshi.me/2012/03/11/os161-execv-system-call/) (at the end of post)
 
+##Search
+- [Octopress Lunrjs Search](https://github.com/yortz/octopress-lunr-js-search) - This plugin replaces google search functionality with [lunr.js](http://lunrjs.com/)
+
 ## Sharing
 - [Facebook Likebox](https://github.com/geetotes/octopress-facebook-likebox) - Plugin to add a Facebook likebox aside to collect likes for your Facebook page.
 - [Karmacracy share button](https://github.com/jmoreno/octopress-karmacracy) - adds [Karmacracy](http://karmacracy.com) at the bottom of blog entry.
