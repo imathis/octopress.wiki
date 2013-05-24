@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Let's9up](http://lets9up.com) - 你有你嗡，我有我 Up，Let’s9up 我們希望聚一班人 9 Share，9 Hea，9 Fing，9 睇野，9 寫。(Traditional Chinese)
 - [Zach Latta](http://www.zachlatta.com) - Musings of a hacker.
 - [Rails on Maui](http://www.railsonmaui.com) - Programming RoR plus setup of Octopress with org-mode! 
 - [Adrian Artiles](http://AdrianArtiles.com) - Blog on business and tech. Also an example use of the [foxslide](https://github.com/sevenadrian/foxslide) octopress theme.
