@@ -1,7 +1,7 @@
 *Disclaimer: These plugins are maintained only by their authors. This list is maintained by the community and inclusion does not equate endorsement.*
 
 ## Other lists of plugins
-- [Jekyll Plugins](https://github.com/mojombo/jekyll/wiki/Plugins#wiki-available-plugins) - List of available plugins for Jekyll
+- [Jekyll Plugins](http://jekyllrb.com/docs/plugins/) - List of available plugins for Jekyll
 
 ## Analytics
 - [octopress-gauges](https://github.com/aussielunix/octopress-gauges) - Plugin for tracking your octopress analytics with [Gaug.es](http://gaug.es)
