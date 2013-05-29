@@ -1,5 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
--[Finite Post](http://finitepost.com) - Blog based on technology, design and code.
+- [Finite Post](http://finitepost.com) - Blog based on technology, design and code.
 - [Barry Sampson](http://barrysampson.com) - Blog about technology supported learning.
 - [Let's9up](http://lets9up.com) - 你有你嗡，我有我 Up，Let’s9up 我們希望聚一班人 9 Share，9 Hea，9 Fing，9 睇野，9 寫。(Traditional Chinese)
 - [Zach Latta](http://www.zachlatta.com) - Musings of a hacker.
