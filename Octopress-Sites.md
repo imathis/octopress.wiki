@@ -614,3 +614,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [rcmdnk's blog](http://rcmdnk.github.io/) - Personal blog (Japanese)
 - [Vinc](http://vinc.cc/) - Personal website
 - [Code-Chimp](http://code-chimp.org) - Personal blog about Apps, Ruby, Rails and Web Development
+- [Zac Gross](http://zacg.github.io/) - Personal blog about software development.
