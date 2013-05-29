@@ -156,7 +156,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Das Nerdlabor](http://nerdlabor.de/) - tech blog in german
 - [nerdrug](http://nerdrug.org/) - nerd stuff for nerdness addicted (in italian)
 - [uru.ch](http://www.uru.ch/) - Personal Blog (German/ Deutsch)
-- [Brandon Invergo](http://brandon.invergo.net) - biology, programming and music (oh my)
 - [WebSymphony](http://websymphony.net) - Ruby, Rails, Javascript and Web Development in general.
 - [Kyle Hayes](http://kylehayes.info) - Kyle Hayes' personal blog on tech, musings, and life
 - [Koolistov](http://www.koolistov.net) - Website with blog for iOS development company
