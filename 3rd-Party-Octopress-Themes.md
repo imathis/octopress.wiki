@@ -38,6 +38,7 @@ Please include a link to the repo and preview url.
 | [Octopress Flat][octopressflat]     | [Preview][octopressflatp] | Theme inspired by "flat" UI |
 | [Octoflat][octoflat] | [Preview][octoflat-preview] | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme |
 | [CleanPress][cleanpress] | [Preview][cleanpressp] | An Elegant, clean, white theme forked from the OctoPress Slash Theme |
+| [YinYang][yinyang] | [Preview][qingwang] | YinYang (陰陽) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
 (This is a brand new list - please help out by adding others)
 
 [fabric]: https://github.com/panks/fabric
@@ -103,3 +104,5 @@ Please include a link to the repo and preview url.
 [octoflat-preview]: http://alexgaribay.com
 [cleanpress]: http://github.com/macjasp/cleanpress
 [cleanpressp]: http://carmo.org.uk
+[yinyang]: https://github.com/qingwang/octopress-theme-yinyang
+[qingwang]: http://webabie.com
