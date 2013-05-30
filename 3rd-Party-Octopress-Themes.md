@@ -105,4 +105,4 @@ Please include a link to the repo and preview url.
 [cleanpress]: http://github.com/macjasp/cleanpress
 [cleanpressp]: http://carmo.org.uk
 [yinyang]: https://github.com/qingwang/octopress-theme-yinyang
-[qingwang]: http://webabie.com
+[qingwang]: http://blog.due.io/
