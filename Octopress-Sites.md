@@ -617,3 +617,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Zac Gross](http://zacg.github.io/) - Personal blog about software development.
 - [Über Dallin](http://dallinbryce.com/) - Personal blog.
 - [Baptiste Fontaine’s Blog](http://blog.bfontaine.net) - Personal blog.
+- [Qing Wang](http://blog.due.io/) - Tech blog in English.
+- [blacktulip](http://webabie.com/) - Personal blog in Chinese.
