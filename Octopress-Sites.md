@@ -619,3 +619,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Baptiste Fontaine’s Blog](http://blog.bfontaine.net) - Personal blog.
 - [Qing Wang](http://blog.due.io/) - Tech blog in English.
 - [blacktulip](http://webabie.com/) - Personal blog in Chinese.
+- [Elastica.io](http://elastica.io/) - Elastica documentation (PHP client for elasticsearch)
+- [Ruflin.com](http://ruflin.com/) - Personal blog of Nicolas Ruflin
