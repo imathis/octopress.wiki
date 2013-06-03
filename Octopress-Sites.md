@@ -621,3 +621,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [blacktulip](http://webabie.com/) - Personal blog in Chinese.
 - [Elastica.io](http://elastica.io/) - Elastica documentation (PHP client for elasticsearch)
 - [Ruflin.com](http://ruflin.com/) - Personal blog of Nicolas Ruflin
+- [ahtan.org](http://ahtan.org/) - Personal blog about cycling and random stuffs. Hosted purely on Amazon S3
