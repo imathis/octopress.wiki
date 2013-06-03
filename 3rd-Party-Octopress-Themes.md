@@ -12,6 +12,7 @@ Please include a link to the repo and preview url.
 | [Fabric][fabric]                  | [Preview][panks]                           | Minimal, Responsive, Ajaxified page navigation and uses tapirgo search
 | [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
+| [Reynard][reynardrepo]            | [Preview][reynardpreview]                  | A fork of the great looking [FoxSlide][foxr] -- this theme introduces a navbar, and a fresh new greyscale look
 | [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
 | [WhiteLake][whitelake] | [Preview][whitelakep] | Octopress theme derived from Wordpress' Twenty Twelve |
@@ -106,3 +107,5 @@ Please include a link to the repo and preview url.
 [cleanpressp]: http://carmo.org.uk
 [yinyang]: https://github.com/qingwang/octopress-theme-yinyang
 [qingwang]: http://blog.due.io/2013/octopress-theme-yinyang/
+[reynardrepo]: https://github.com/hyfather/reynard
+[reynardpreview]: http://blog.hyfather.com
