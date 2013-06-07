@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Alex Yang](http://ayyang.com/) - Alex's Octopress blog (custom theme)
 - [FanWenbin](http://fanwenbin.com) - iOS Developer
 - [Moparscape](https://moparscape.org/) / [MITB](https://www.moparisthebest.com/) - RuneScape cheating/private server forum.
 - [Finite Post](http://finitepost.com) - Blog based on technology, design and code.
@@ -626,4 +627,3 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [ahtan.org](http://ahtan.org/) - Personal blog about cycling and random stuffs. Hosted purely on Amazon S3
 - [M.S. Babaei - NuLL3rr0r's English Blog](http://www.babaei.net/) - Personal blog mostly about software development
 - [M.S. Babaei - NuLL3rr0r's Persian Blog](http://fa.babaei.net/) - Personal blog mostly about software development in Persian
-
