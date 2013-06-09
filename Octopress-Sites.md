@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Rohit Agarwal's Notes](http://notes.mindprince.in/) - Notes on new (and old) technologies.
 - [Alex Yang](http://ayyang.com/) - Alex's Octopress blog (custom theme)
 - [FanWenbin](http://fanwenbin.com) - iOS Developer
 - [Moparscape](https://moparscape.org/) / [MITB](https://www.moparisthebest.com/) - RuneScape cheating/private server forum.
