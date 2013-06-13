@@ -630,3 +630,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [M.S. Babaei - NuLL3rr0r's English Blog](http://www.babaei.net/) - Personal blog mostly about software development
 - [M.S. Babaei - NuLL3rr0r's Persian Blog](http://fa.babaei.net/) - Personal blog mostly about software development in Persian
 - [RubyNepal.org](http://rubynepal.org) - Ruby Nepal community website
+- [Quickloox](http://macintelligence.org) - Apple-and-tech blog by Lucio Bragagnolo
