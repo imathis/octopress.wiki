@@ -44,6 +44,7 @@ Please include a link to the repo and preview url.
 | [villainy] | [Screenshot][villainy-screenshot] | |
 | [minimalist] | [Preview][minimalist-preview] | minimalist theme |
 | [pageturner] | [Preview][pageturner-preview] | minimal theme relying mostly on typography |
+| [LeanPress][leanpress] | [Preview][leanpress-preview] | Minimal, single column, responsive |
 (This is a brand new list - please help out by adding others)
 
 [fabric]: https://github.com/panks/fabric
@@ -121,3 +122,5 @@ Please include a link to the repo and preview url.
 [minimalist-preview]: http://ryandeussing.com/
 [pageturner]: https://github.com/elisehein/Pageturner
 [pageturner-preview]: http://fivetonine.eu
+[leanpress]: https://github.com/tlvince/leanpress
+[leanpress-preview]: https://leanpress.herokuapp.com
