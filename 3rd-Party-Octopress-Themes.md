@@ -42,6 +42,7 @@ Please include a link to the repo and preview url.
 | [YinYang][yinyang] | [Preview][qingwang] | YinYang (陰陽) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
 | [minimized] | [Preview][minimized-preview] | Another minimal white theme |
 | [villainy] | [Screenshot][villainy-screenshot] | |
+| [minimalist] | [Preview][minimalist-preview] | minimalist theme |
 (This is a brand new list - please help out by adding others)
 
 [fabric]: https://github.com/panks/fabric
@@ -115,3 +116,5 @@ Please include a link to the repo and preview url.
 [minimized-preview]: http://laurenceman.com
 [villainy]: https://github.com/mikeclarke/villainy-octopress-theme
 [villainy-screenshot]: http://i.imgur.com/FTOIGnf.png
+[minimalist]: https://github.com/ryandeussing/octopress-minimalist
+[minimalist-preview]: http://ryandeussing.com/
