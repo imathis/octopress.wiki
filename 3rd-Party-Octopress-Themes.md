@@ -43,6 +43,7 @@ Please include a link to the repo and preview url.
 | [minimized] | [Preview][minimized-preview] | Another minimal white theme |
 | [villainy] | [Screenshot][villainy-screenshot] | |
 | [minimalist] | [Preview][minimalist-preview] | minimalist theme |
+| [pageturner] | [Preview][pageturner-preview] | minimal theme relying mostly on typography |
 (This is a brand new list - please help out by adding others)
 
 [fabric]: https://github.com/panks/fabric
@@ -118,3 +119,5 @@ Please include a link to the repo and preview url.
 [villainy-screenshot]: http://i.imgur.com/FTOIGnf.png
 [minimalist]: https://github.com/ryandeussing/octopress-minimalist
 [minimalist-preview]: http://ryandeussing.com/
+[pageturner]: https://github.com/elisehein/Pageturner
+[pageturner-preview]: http://fivetonine.eu
