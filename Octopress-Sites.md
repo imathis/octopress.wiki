@@ -633,3 +633,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [RubyNepal.org](http://rubynepal.org) - Ruby Nepal community website
 - [Quickloox](http://macintelligence.org) - Apple-and-tech blog by Lucio Bragagnolo
 - [Laurence Man](http://laurenceman.com) - Personal blog.
+- [Kit Ho](http://blog.skycube.info) - A geek from Hong Kong about software development and other interesting stuff
