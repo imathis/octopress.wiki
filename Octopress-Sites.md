@@ -635,4 +635,3 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Laurence Man](http://laurenceman.com) - Personal blog.
 - [Kit Ho](http://blog.skycube.info) - A geek from Hong Kong about software development and other interesting stuff
 - [CodeBeerStartups](http://codebeerstartups.com) - A geek from India about Ruby on Rails, Backbonejs and other interesting stuff
-- [WorldPopulationReview](http://www.worldpopulationreview.com) - Website about population and demographics.
