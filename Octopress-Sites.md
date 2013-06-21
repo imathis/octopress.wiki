@@ -638,3 +638,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Crazy Economist's Blog](http://en.ssidelnikov.ru) - A personal blog of an economist who lives on coding.
 - [牛言牛语](http://niuyniuy.com) - Personal blog(GS).
 - [Ricardo F. Teixeira](http://ricardoteixas.github.io) - A personal blog mostly focus on GNU/Linux, network security and other uninteresting stuff.
+- [/* No Comment */](http://hackeradam17.github.com) - The personal blog of Adam Thompson.
