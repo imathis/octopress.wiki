@@ -641,3 +641,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [/* No Comment */](http://hackeradam17.github.com) - The personal blog of Adam Thompson.
 - [Code talks.](http://rincliu.com) - Chronicles of a programmer's obsessions.
 - [Marcus](http://zwq.me) - Personal blog in Chinese.
+- [Game of Words](http://griffonn.pp.ua) - Multilanguage personal blog by Gregory Pasternak
