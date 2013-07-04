@@ -644,3 +644,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Marcus](http://zwq.me) - Personal blog in Chinese.
 - [Game of Words](http://griffonn.pp.ua) - Multilanguage personal blog by Gregory Pasternak
 - [Tin Aung Linn](http://tinaunglinn.com) - my personal blog focus on my mind
+- [Nick Desaulniers](http://nickdesaulniers.github.io) - The enemy's gate is down!
