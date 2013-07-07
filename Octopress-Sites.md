@@ -645,3 +645,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Tin Aung Linn](http://tinaunglinn.com) - my personal blog focus on my mind
 - [Nick Desaulniers](http://nickdesaulniers.github.io) - The enemy's gate is down!
 - [BertoCQ](http://bertocq.es) - Personal website of Alberto Calderón
+- [Wern Ancheta](http://anchetawern.github.io/) - A personal blog focused on Web Development
