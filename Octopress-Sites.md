@@ -646,4 +646,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Nick Desaulniers](http://nickdesaulniers.github.io) - The enemy's gate is down!
 - [BertoCQ](http://bertocq.es) - Personal website of Alberto Calderón
 - [Wern Ancheta](http://anchetawern.github.io/) - A personal blog focused on Web Development
-- [Sayz'ın Usu](sayz.github.io) - Coding, Tech & Personal Blog from TURKEY!
+- [Sayz'ın Usu](http://sayz.github.io) - Coding, Tech & Personal Blog from TURKEY!
