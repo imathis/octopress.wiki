@@ -647,3 +647,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [BertoCQ](http://bertocq.es) - Personal website of Alberto Calderón
 - [Wern Ancheta](http://anchetawern.github.io/) - A personal blog focused on Web Development
 - [Sayz'ın Usu](http://sayz.github.io) - Coding, Tech & Personal Blog from TURKEY!
+- [OneV's Den](http://onevcat.com) - A personal blog by a Unity3D, iOS, Mac developer 上善若水，人淡如菊 (Chinese) 
