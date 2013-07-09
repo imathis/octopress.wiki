@@ -46,6 +46,7 @@ Please include a link to the repo and preview url.
 | [pageturner] | [Preview][pageturner-preview] | minimal theme relying mostly on typography |
 | [LeanPress][leanpress] | [Preview][leanpress-preview] | Minimal, single column, responsive |
 |[Greyjoy][greyjoy] | [Preview][greyjoy-preview] | minimalistic theme, single column |
+| [tīˈpō][typo] | [Preview][typo-preview] | Minimal with a focus on copy and images |
 (This is a brand new list - please help out by adding others)
 
 [fabric]: https://github.com/panks/fabric
@@ -127,3 +128,5 @@ Please include a link to the repo and preview url.
 [leanpress-preview]: https://leanpress.herokuapp.com
 [greyjoy]: https://github.com/rezajatnika/greyjoy
 [greyjoy-preview]: http://reza.re
+[typo]: https://github.com/samwhited/typo
+[typo-preview]: https://blog.samwhited.com
