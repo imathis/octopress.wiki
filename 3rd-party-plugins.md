@@ -25,7 +25,7 @@
 - [Octopress Openweathermap](https://github.com/stombi/octopress-openweathermap) - Aside that shows weather current conditions in the sidebar
 - [paper.li headlines widget](https://github.com/rajeshpg/octopress-paperli) - Plugin to embed a [paper.li](http://paper.li) widget in the sidebar.  
 - [Stackoverflow flair aside](https://github.com/viggiosoft/stackoverflow-octopress) - Simple plug-in to add the stack overflow flair in the blog aside
-- [Stickers aside](https://github.com/polinom/stickers-octopress) - Plugin allows to place your favorit brand icons into aside area.  [See Demo](http://polynec.com/)
+- [Stickers](https://github.com/polinom/stickers-octopress) - Plugin allows to place your favorit brand icons into aside area.  [See Demo](http://polynec.com/)
 - [Twitter generated "about me" aside](https://github.com/dharFr/octo-about-me-from-twitter#octo-about-me-from-twitter) - Loads a few data from your twitter profile (avatar, name, location & description) and displays it on the octopress sidebar.
 - [Goodreads Status](https://github.com/ryanlanciaux/octo-goodreads-status) - Displays recent [Goodreads](http://www.goodreads.com) status updates.
 
