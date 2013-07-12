@@ -649,4 +649,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Sayz'ın Usu](http://sayz.github.io) - Coding, Tech & Personal Blog from TURKEY!
 - [OneV's Den](http://onevcat.com) - A personal blog by a Unity3D, iOS, Mac developer 上善若水，人淡如菊 (Chinese) 
 - [Diana Pham's BLOG](http://dianapham.github.io) - Personal blog about fumbling along learning techy stuff.
-- [Igor Polynets](http://www.polynec.com/) - Django/Python developer. However, blog is not about code. It is about personal experiences, opinions and thoughts of different stuff (Ukrainian/English).  
+- [Igor Polynets](http://www.polynec.com/) - Django/Python developer. However, blog is not about code. It is about personal experiences, opinions and thoughts of different stuff (Ukrainian/English).
+- [Sergey Makarenko](http://makarenko.me/) Blog of Mac-geek. Writes about different apple products and life experiences.(Ukrainian)  
