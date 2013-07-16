@@ -651,4 +651,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Diana Pham's BLOG](http://dianapham.github.io) - Personal blog about fumbling along learning techy stuff.
 - [Igor Polynets](http://www.polynec.com/) - Django/Python developer. However, blog is not about code. It is about personal experiences, opinions and thoughts of different stuff (Ukrainian/English).
 - [Sergey Makarenko](http://makarenko.me/) Blog of Mac-geek. Writes about different apple products and life experiences.(Ukrainian)
-- [Donnie West](htttp://donniewest.com/) A Personal blog about learning to Program  
+- [Donnie West](http://donniewest.com/) A Personal blog about learning to Program  
+- [Dennis Rongo](http://dennisrongo.com) A blog focused on web development and programming.
