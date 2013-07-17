@@ -653,3 +653,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Sergey Makarenko](http://makarenko.me/) Blog of Mac-geek. Writes about different apple products and life experiences.(Ukrainian)
 - [Donnie West](http://donniewest.com/) A Personal blog about learning to Program  
 - [Dennis Rongo](http://dennisrongo.com) A blog focused on web development and programming.
+- [pezy's blog](http://pezy.me) A personal blog about life and programming.(Chinese)
