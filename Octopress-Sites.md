@@ -655,3 +655,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Dennis Rongo](http://dennisrongo.com) A blog focused on web development and programming.
 - [pezy's blog](http://pezy.me) A personal blog about life and programming.(Chinese)
 - [Aydın Sakar](http://aydinsakar.github.io) A blog for hackers by a dinosaur hacker.
+- [残剑]（http://txgcwm.github.io/）A personal blog about life and programming.(Chinese)
