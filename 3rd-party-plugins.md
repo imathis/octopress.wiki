@@ -39,6 +39,7 @@
 
 ## Embedding content
 - [CodePen](https://github.com/riddla/octopress-codepen) - Plugin to embed CodePens. [See Demo](http://volker-rose.de/blog/codepen-plugin-for-octopress/)
+- [JSbin](https://github.com/jsbin-org/octopress-plugin/) - Plugin to embed JSbins. [See Demo](http://h3manth.com/new/blog/2013/jsbin-octopress-plugin-test/)
 - [Drupal Tag](https://github.com/arshad/Drupal-Tag) - Easily link to Drupal.org pages for Octopress
 - [Feed Aggregator](http://erikerlandson.github.com/blog/2012/10/05/hosting-a-blog-feed-aggregator-with-octopress/) - Octopress plugin to allow turnkey support for hosting a blog feed aggregator.
 - [File Binder](https://github.com/aycabta/octopress-file-binder) - Attach some images or other files to the entry.
