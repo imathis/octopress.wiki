@@ -63,6 +63,7 @@
 - [Various Octopress Plugins](https://github.com/bmc/octopress-plugins) - A few Octopress plugins, including one to embed a GitHub commit in a post, and one to create a clickable image popup.
 - [Wikipedia Tag](https://github.com/pferreir/octopress-wikipedia) - Embeds a Wikipedia article summary in a post;
 - [Portfolio](https://github.com/anchetaWern/portfolio-jekyll-plugin) - Liquid tags for generating images for the projects that you want to show in your portfolio [See demo](http://anchetawern.github.io/portfolio)
+- [SociaLink](https://github.com/hemanth/octopress-socialink/) - Easily link social media handles.
 
 ## Navigation & organization
 - [Calendar plugin](https://github.com/neerajcse/octopress-calendar-aside) - Shows a calendar with navigable months and the dates on which posts are available link to the posts page. 
