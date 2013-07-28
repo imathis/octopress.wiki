@@ -661,3 +661,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Aiur](http://blog.yxwang.me) - A personal blog about rails, emacs, and other tools.
 - [Tyrant's Delusion](http://acgtyrant.com) - It's just my hobby... or delusion.
 - [My code](http://dineshs91.github.io) - A blog on python programming.
+- [Michel P. Macedo](http://michelpm.com) - Personal blog
