@@ -663,3 +663,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [My code](http://dineshs91.github.io) - A blog on python programming.
 - [Michel P. Macedo](http://michelpm.com) - Personal blog
 - [Andrey Paramonov](http://ndpar.github.io) - A blog on programming.
+- [Things to think about](http://blog.pluszero.ca) - A personal blog about life and programming.
