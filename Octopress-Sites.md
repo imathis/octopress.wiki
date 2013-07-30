@@ -664,3 +664,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Michel P. Macedo](http://michelpm.com) - Personal blog
 - [Andrey Paramonov](http://ndpar.github.io) - A blog on programming.
 - [Things to think about](http://blog.pluszero.ca) - A personal blog about life and programming.
+- [Rodrigo Araujo] (http://universocomputacao.com/) - Personal blog about computer science in general
