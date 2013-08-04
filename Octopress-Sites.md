@@ -666,3 +666,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Things to think about](http://blog.pluszero.ca) - A personal blog about life and programming.
 - [Rodrigo Araujo] (http://universocomputacao.com/) - Personal blog about computer science in general
 - [Xorcode, LLC](http://www.xorcode.com/) - PHP/Ruby/Perl/Python/Node.js consulting company.
+- [Andrew's Den](http://www.merenbach.com/) - Anthro, tech, and infosec
+- [Liz Cheney](http://www.lizcheney.com/) - No, the *other* Liz Cheney
