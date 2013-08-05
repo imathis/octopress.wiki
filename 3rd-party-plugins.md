@@ -86,6 +86,7 @@
 
 ## Sharing
 - [Facebook Likebox](https://github.com/geetotes/octopress-facebook-likebox) - Plugin to add a Facebook likebox aside to collect likes for your Facebook page.
+- [Facebook like-box](https://github.com/hoatle/octopress-facebook-like-box) - Plugin to add a Facebook like-box aside, introduction: http://blog.teracy.com/2013/08/05/how-to-add-facebook-like-box-to-octopress/
 - [Karmacracy share button](https://github.com/jmoreno/octopress-karmacracy) - adds [Karmacracy](http://karmacracy.com) at the bottom of blog entry.
 - [Sina Weibo Follow and Share Buttons](https://github.com/zlu/octopress-sinaweibo) Adds follow button and follower count to side bar; adds share button at the bottom of blog entry.  Chinese audience cannot access Facebook/Twitter/GooglePlus, yet.
 - [Sync post to other Blog sites](https://github.com/huangbowen521/octopress-syncPost) Sync the lastest blog to any other websites who support MetaWeblog API. (WordPress, CNblogs, CSDN, BlogBus etc.)
