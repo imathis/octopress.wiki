@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Sweetmeat](http://sweetme.at) - Juicy lil' bytes
 - [Peter Boni](http://www.peterboni.net) - Trying to not take myself too seriously.
 - [Arcweb Technologies, LLC](http://arcweb.co) - Premier enterprise software development firm.
 - [Dominik Hadl](http://nick.dynamicdust.com) - Blog of an iOS Game Developer (mostly bullsh*t)
