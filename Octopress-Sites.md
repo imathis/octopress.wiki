@@ -670,3 +670,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Andrew's Den](http://www.merenbach.com/) - Anthro, tech, and infosec
 - [Liz Cheney](http://www.lizcheney.com/) - No, the *other* Liz Cheney
 - [Dru Riley](http://www.drurly.com/) - Javascript, Ruby, Node and Books
+- [Greg Kroah-Hartman](http://kroah.com/log/) - Linux Kernel development
