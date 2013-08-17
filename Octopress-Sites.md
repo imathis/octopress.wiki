@@ -672,3 +672,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Dru Riley](http://www.drurly.com/) - Javascript, Ruby, Node and Books
 - [Greg Kroah-Hartman](http://kroah.com/log/) - Linux Kernel development
 - [Lechindianer](https://www.lechindianer.de) - Unix, programming and more
+- [Kelly Littlepage](http://www.klittlepage.com) - Math, Data Science, CS, and Finance
