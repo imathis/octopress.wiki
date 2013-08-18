@@ -48,6 +48,8 @@ Please include a link to the repo and preview url.
 |[Greyjoy][greyjoy] | [Preview][greyjoy-preview] | minimalistic theme, single column |
 | [tīˈpō][typo] | [Preview][typo-preview] | Minimal with a focus on copy and images |
 | [mnml] | [Preview][overacker-me] | Yet another minimal theme based on whiterspace. |
+| [calm-shallow-sea] | [Preview][calm-shallow-sea-preview] | Simple, responsive theme. |
+
 (This is a brand new list - please help out by adding others)
 
 [fabric]: https://github.com/panks/fabric
@@ -108,7 +110,7 @@ Please include a link to the repo and preview url.
 [whiterspace]: https://github.com/mjhea0/whiterspace
 [whiterspacep]: http://mherman.org/
 [octopressflat]: http://github.com/alexharris/octopress-flat/
-[octopressflatp]: http://blog.alexharr.is
+[octopressflatp]: https://github.com/alexharris/octopress-flat/
 [octoflat]: http://github.com/alexgaribay/octoflat
 [octoflat-preview]: http://alexgaribay.com
 [cleanpress]: http://github.com/macjasp/cleanpress
@@ -133,3 +135,5 @@ Please include a link to the repo and preview url.
 [typo-preview]: https://blog.samwhited.com
 [mnml]: https://github.com/ioveracker/mnml
 [overacker-me]: http://overacker.me
+[calm-shallow-sea]: https://github.com/alexharris/calm-shallow-sea
+[calm-shallow-sea-preview]: http://blog.alexharr.is
