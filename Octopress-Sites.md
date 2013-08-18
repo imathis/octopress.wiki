@@ -641,7 +641,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [牛言牛语](http://niuyniuy.com) - Personal blog(GS).
 - [Ricardo F. Teixeira](http://ricardoteixas.github.io) - A personal blog mostly focus on GNU/Linux, network security and other uninteresting stuff.
 - [/* No Comment */](http://hackeradam17.github.com) - The personal blog of Adam Thompson.
-- [Code talks.](http://rincliu.com) - Chronicles of a programmer's obsessions.
+- [Code talks.](http://rincliu.com) - Chronicle of a programmer's obsessions.
 - [Marcus](http://zwq.me) - Personal blog in Chinese.
 - [Game of Words](http://griffonn.pp.ua) - Multilanguage personal blog by Gregory Pasternak
 - [Tin Aung Linn](http://tinaunglinn.com) - my personal blog focus on my mind
