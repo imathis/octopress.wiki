@@ -673,3 +673,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Greg Kroah-Hartman](http://kroah.com/log/) - Linux Kernel development
 - [Lechindianer](https://www.lechindianer.de) - Unix, programming and more
 - [Kelly Littlepage](http://www.klittlepage.com) - Math, Data Science, CS, and Finance
+- [Ecology in silico](http://mbjoseph.github.io/) - Ecological modelling & data analysis, mostly in R
