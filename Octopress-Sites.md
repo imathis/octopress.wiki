@@ -675,3 +675,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Lechindianer](https://www.lechindianer.de) - Unix, programming and more
 - [Kelly Littlepage](http://www.klittlepage.com) - Math, Data Science, CS, and Finance
 - [Ecology in silico](http://mbjoseph.github.io/) - Ecological modelling & data analysis, mostly in R
+- [yeesterbunny](http://yeesterbunny.github.com) - An iOS Dev's Stream of Consciousness
