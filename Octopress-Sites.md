@@ -676,3 +676,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Kelly Littlepage](http://www.klittlepage.com) - Math, Data Science, CS, and Finance
 - [Ecology in silico](http://mbjoseph.github.io/) - Ecological modelling & data analysis, mostly in R
 - [yeesterbunny](http://yeesterbunny.github.com) - An iOS Dev's Stream of Consciousness
+- [We Live Here Now](http://www.weliveherenow.net) - Personal blog about life experiments: personal finance, travel, health and nutrition, living remotely, early/serial retirement
+- [Sarah Rainsberger](http://www.rainsberger.ca) - Former Toronto math tutor. Friend of the homeschooling and unschooling communities.
+- [University Admissions Canada](http://www.universityadmissions.ca) - How to get into university in Canada for both traditional and non-traditional students
