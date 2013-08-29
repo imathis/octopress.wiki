@@ -98,3 +98,4 @@
 - [Octemoji](https://github.com/aar0nTw/octemoji) - Use emoji on your Octopress
 - [Readability](https://github.com/kevinSuttle/Readability-Octopress-Plugin) - Readability support for Octopress
 - [Ribbonp](https://github.com/aar0nTw/Ribbonp) - A Octopress plugin to output p block with pure css ribbon.
+- [keyboardkey](https://github.com/rcmdnk/keyboardkey) -  Provide "key" tag for the easy writing way of keyboard like symbol.
