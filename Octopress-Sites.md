@@ -679,3 +679,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [We Live Here Now](http://www.weliveherenow.net) - Personal blog about life experiments: personal finance, travel, health and nutrition, living remotely, early/serial retirement
 - [Sarah Rainsberger](http://www.rainsberger.ca) - Former Toronto math tutor. Friend of the homeschooling and unschooling communities.
 - [University Admissions Canada](http://www.universityadmissions.ca) - How to get into university in Canada for both traditional and non-traditional students
+- [Roger Lo](http://rogerlo.me) - Roger Lo's blog in traditional chinese.
