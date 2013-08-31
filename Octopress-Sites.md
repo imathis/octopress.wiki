@@ -147,7 +147,8 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [In Defiance of Titles](http://jazzslider.org) - Personal blog of Adam Jensen, web manager and jazz trombonist
 - [./victor.sh](http://victor.sh) and [Principia Programmatica](http://principia.info) - Development blogs by Victor Jalencas, successfully migrated from Mephisto
 - [Jason Morrison](http://jayunit.net/) - programming, startups, blahg.
-- [Franklin Chen](http://franklinchen.com/) - my blog about anything I want to share
+- [Franklin Chen's Grain of Sand](http://franklinchen.com/) - Franklin Chen's personal blog
+- [The Conscientious Programmer](http://ConscientiousProgrammer.com/) - Franklin Chen's programming blog
 - [Physician Care Direct](http://pcdforphysicians.com/) - Grassroots healthcare reform for physicians
 - [Physician Care Direct for Employers](http://pcdforemployers.com/) - Grassroots healthcare reform for employers
 - [The Chronologist](http://chronologist.com) - Software Business & Entrepreneurship
