@@ -683,3 +683,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [University Admissions Canada](http://www.universityadmissions.ca) - How to get into university in Canada for both traditional and non-traditional students
 - [Roger Lo](http://rogerlo.me) - Roger Lo's blog in traditional chinese.
 - [Ulv tech blog](http://blog.ulv8888.com) - Web development, programming, UNIX
+- [Alex Popov](http://alexvpopov.github.io/) - My personal blog about my experience with Ruby, Rails and many other things
