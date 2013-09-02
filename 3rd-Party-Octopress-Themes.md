@@ -31,7 +31,6 @@ Please include a link to the repo and preview url.
 | [oct2][oct2]                      | [Screenshot][oct2p]                        | |
 | [oct2-orange][oct2-o]                      | [Screenshot][oct2-op]                        | |
 | [octopress-design][geekslondon]                     | [Preview here ][geeks] or [here][barcamp]                       | |
-| [classic dark and light][octopress-themes] | [Preview][octopress-themes] |  |
 | [phase] | [Screenshot][phase1] |  |
 | [justin-kelly] | [Preview][justin-kelly-preview] | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
 |[Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
