@@ -684,3 +684,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Roger Lo](http://rogerlo.me) - Roger Lo's blog in traditional chinese.
 - [Ulv tech blog](http://blog.ulv8888.com) - Web development, programming, UNIX
 - [Alex Popov](http://alexvpopov.github.io/) - My personal blog about my experience with Ruby, Rails and many other things
+- [The Rietta Blog](http://blog.rietta.com) - Web Application Topics
