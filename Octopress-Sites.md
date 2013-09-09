@@ -688,3 +688,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Alex Popov](http://alexvpopov.github.io/) - My personal blog about my experience with Ruby, Rails and many other things
 - [The Rietta Blog](http://blog.rietta.com) - Web Application Topics
 - [GeeKhmer](http://geekhmer.github.io/) - The blog of Computer general, Networking, Programming in Cambodia country.
+- [SoJavascript](http://sojavascript.fr/) - French blog on Javascript and front-end development
