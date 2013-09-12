@@ -689,3 +689,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [The Rietta Blog](http://blog.rietta.com) - Web Application Topics
 - [GeeKhmer](http://geekhmer.github.io/) - The blog of Computer general, Networking, Programming in Cambodia country.
 - [SoJavascript](http://sojavascript.fr/) - French blog on Javascript and front-end development
+- [upbeat.it](http://www.upbeat.it) - UX, mobile, freelancing, entrepreneurship
