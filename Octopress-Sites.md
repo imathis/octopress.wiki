@@ -690,3 +690,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [GeeKhmer](http://geekhmer.github.io/) - The blog of Computer general, Networking, Programming in Cambodia country.
 - [SoJavascript](http://sojavascript.fr/) - French blog on Javascript and front-end development
 - [upbeat.it](http://www.upbeat.it) - UX, mobile, freelancing, entrepreneurship
+- [x2q.net](http://www.x2q.net/) - Blog on open source, ubuntu, ruby, and payments
