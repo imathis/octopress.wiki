@@ -690,3 +690,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [SoJavascript](http://sojavascript.fr/) - French blog on Javascript and front-end development
 - [upbeat.it](http://www.upbeat.it) - UX, mobile, freelancing, entrepreneurship
 - [x2q.net](http://www.x2q.net/) - Blog on open source, ubuntu, ruby, and payments
+- [The Other Radio](http://www.jcruiz.co) - A colombian-geek in the silicon valley, mobile, open source, tech, tips
