@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [The LottSpot](http://lottspot.com) - The barely legible brain dumps of a major geek
 - [interrobeng‽](http://interrobeng.com) - Personal blog of [@ahbeng](https://github.com/ahbeng)
 - [Nazarii Gudzovatyi] (http://nazarii.com) - Python beginner blog.
 - [Garrett Q. Martin](http://www.garrettqmartin.com/) - My journey through school and programming.
@@ -356,7 +357,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Gaurav Koley](http://arkokoley.github.com/) - Personal Blog
 - [d3j](http://d3j.de/) – Personal blog, mostly in German. Will feature more English posts in the future.
 - [Dear Coding Diary](http://d-g-h.co) - Diary of a Coder
-- [Rubies in the cloud](http://dnlz.nl) - Blog about force.com and ruby development
+- [Rubies in my butt](http://dnlz.nl) - Blog about force.com and ruby development
 - [mattmccomb.com](http://www.mattmccomb.com/blog) - A personal blog about software development and specifically mobile development
 - [Hot Chocolate](http://hot-chocolate.herokuapp.com) - A personal blog on development mainly with Java/Coffeescript and Ruby.
 - [James Lutley](http://jameslutley.com) (custom theme) - A front-end development blog (SASS/Compass/RWD) and personal portfolio.
