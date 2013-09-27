@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [ENOSPOON](https://kaworu.ch) - [@kAworu](https://github.com/kAworu)'s blog, mostly about programming.
 - [The LottSpot](http://lottspot.com) - The barely legible brain dumps of a major geek
 - [interrobeng‽](http://interrobeng.com) - Personal blog of [@ahbeng](https://github.com/ahbeng)
 - [Nazarii Gudzovatyi] (http://nazarii.com) - Python beginner blog.
