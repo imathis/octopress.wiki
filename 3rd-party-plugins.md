@@ -65,6 +65,7 @@
 - [Wikipedia Tag](https://github.com/pferreir/octopress-wikipedia) - Embeds a Wikipedia article summary in a post;
 - [Portfolio](https://github.com/anchetaWern/portfolio-jekyll-plugin) - Liquid tags for generating images for the projects that you want to show in your portfolio [See demo](http://anchetawern.github.io/portfolio)
 - [SociaLink](https://github.com/hemanth/octopress-socialink/) - Easily link social media handles.
+- [500px Liquid Tag](https://github.com/3c7/jekyll-500px-tag/) - Link to a specific 500px.com Photo via Liquid Tag
 
 ## Navigation & organization
 - [Calendar plugin](https://github.com/neerajcse/octopress-calendar-aside) - Shows a calendar with navigable months and the dates on which posts are available link to the posts page. 
