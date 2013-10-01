@@ -696,3 +696,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [upbeat.it](http://www.upbeat.it) - UX, mobile, freelancing, entrepreneurship
 - [x2q.net](http://www.x2q.net/) - Blog on open source, ubuntu, ruby, and payments
 - [The Other Radio](http://www.jcruiz.co) - A colombian-geek in the silicon valley, mobile, open source, tech, tips
+- [Abhishek Kandoi](http://abhikandoi.in) - Personal blog of a student developer.
