@@ -9,6 +9,7 @@ Please include a link to the repo and preview url.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
+| [Octostrap3][octostrap3] | [Preview][octostrap3-preview] | [Twitter Bootstrap 3](http://getbootstrap.com/) Octopress theme, Flexible, Responsive
 | [Oscailte][oscailte] | [Preview][oscailtep] | A light, clean, and responsive theme built on [inuit.css][inuitcsscom]
 | [Fabric][fabric]                  | [Preview][panks]                           | Minimal, Responsive, Ajaxified page navigation and uses tapirgo search
 | [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
@@ -51,7 +52,8 @@ Please include a link to the repo and preview url.
 | [calm-shallow-sea] | [Preview][calm-shallow-sea-preview] | Simple, responsive theme. |
 
 (This is a brand new list - please help out by adding others)
-
+[octostrap3]: https://github.com/kAworu/octostrap3
+[octostrap3-preview]: http://kaworu.github.io/octopress/
 [oscailte]: https://github.com/coogie/oscailte/
 [oscailtep]: http://coog.ie/blog/2013/08/18/a-new-octopress-theme/
 [inuitcsscom]: http://inuitcss.com
