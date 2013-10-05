@@ -698,3 +698,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [The Other Radio](http://www.jcruiz.co) - A colombian-geek in the silicon valley, mobile, open source, tech, tips
 - [Abhishek Kandoi](http://abhikandoi.in) - Personal blog of a student developer.
 - [Brian Hays](http://hays.io) - Personal blog about Ruby on Rails and CrossFit
+- [Eskild Hustvedt](http://sosialist.zerodogg.org) - Personal (Norwegian, political) blog
+- [Zero_Dogg](http://blog.zerodogg.org) - Personal blog on free software development, GNU/Linux and other random things
