@@ -50,6 +50,7 @@ Please include a link to the repo and preview url.
 | [tīˈpō][typo] | [Preview][typo-preview] | Minimal with a focus on copy and images |
 | [mnml] | [Preview][overacker-me] | Yet another minimal theme based on whiterspace. |
 | [calm-shallow-sea] | [Preview][calm-shallow-sea-preview] | Simple, responsive theme. |
+| [mnmlpress] | [Preview][mnmlpress-preview] | minimal, flat UI color, single column. | 
 
 (This is a brand new list - please help out by adding others)
 [octostrap3]: https://github.com/kAworu/octostrap3
@@ -142,3 +143,5 @@ Please include a link to the repo and preview url.
 [overacker-me]: http://overacker.me
 [calm-shallow-sea]: https://github.com/alexharris/calm-shallow-sea
 [calm-shallow-sea-preview]: http://blog.alexharr.is
+[mnmlpress]: https://github.com/tcnksm/mnmlpress
+[mnmlpress-preview]: http://deeeet.com/writing/
