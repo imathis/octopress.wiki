@@ -1,3 +1,16 @@
+How to change commit author for deployment git repository?
+-------------------
+Since `_deploy` directory is handled by an individual git repository, when you want a different git author/committer than the system/global one(usually defined in `~/.gitconfig`), you need to go to `_deploy` directory and type these command:
+
+```sh
+$ git config user.name "NEW NAME"
+$ git config user.email "NEW EMAIL"
+```
+
+Feel free to change `"NEW NAME"` and `"NEW EMAIL"` with your desired one. And remember do these before your run `$ rake deploy` at first time, then you can see these setting effective under your git repository.
+
+Further, you can also set another different pair of name/email for your source repository, just repeat steps above under your Octopress's root directory.
+
 Is Octopress's Disqus plugin compatible with the new Disqus 2012 format?
 -------------------
 **6 August 2012:** The existing Octopress Disqus plugin works with [Disqus 2012](http://blog.disqus.com/post/25017922977/the-new-disqus-2012) and no problems have been reported.
