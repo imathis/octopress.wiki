@@ -699,3 +699,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Brian Hays](http://hays.io) - Personal blog about Ruby on Rails and CrossFit
 - [Eskild Hustvedt](http://sosialist.zerodogg.org) - Personal (Norwegian, political) blog
 - [Zero_Dogg](http://blog.zerodogg.org) - Personal blog on free software development, GNU/Linux and other random things
+- [Desultory Quest](http://www.desultoryquest.com/blog/) - Embedded Systems and maybe more. Blog.
