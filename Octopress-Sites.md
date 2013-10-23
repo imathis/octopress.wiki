@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Shidhin C R](http://shidhincr.com) - [@shidhincr](https://twitter.com/shidhincr)'s blog, mostly about new web technologies.
 - [Chymeric Tutorials](http://tutorials.chymera.eu/) - [Chymera](https://github.com/TheChymera)'s open and free collection of miscellaneous tutorials.
 - [Neuroenhancement](http://www.neuroenhance.chymera.eu/) - [Chymera](https://github.com/TheChymera)'s blog about neuroenhancement.
 - [The Lapidary Lemur](http://baweaver.com) - [@baweaver](https://github.com/baweaver)'s blog on Dev, Ops, and some Tech Humor.
