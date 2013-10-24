@@ -701,4 +701,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Eskild Hustvedt](http://sosialist.zerodogg.org) - Personal (Norwegian, political) blog
 - [Zero_Dogg](http://blog.zerodogg.org) - Personal blog on free software development, GNU/Linux and other random things
 - [Desultory Quest](http://www.desultoryquest.com/blog/) - Embedded Systems and maybe more. Blog.
-- [Ekrem.me](http://blog.ekrem.me) - Personal & development blog
+- [Ekrem.me](http://blog.ekrem.me) - Personal & development blog, Turkish & English (planned)...
