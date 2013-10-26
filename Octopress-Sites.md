@@ -30,7 +30,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Zombie Process](http://www.emilsoman.com) - Emil Soman's blog
 - [Scientific Nerd](http://www.jonathangross.de) - Computational Physics blog
 - [XguoX](http://xguox.me/) - XguoX's personal blog. 中文
-- [Jake Andersen](http://jakea.github.io/) - Jake Andersen's personal gitblog
 - [Code Beer Startups](http://codebeerstartups.com) -  Ruby on Rails and backbone js blog and other related tips and tricks.
 - [Never Stop Building](http://neverstopbuilding.net) - Jason Fox's technical blog and consulting home page.
 - [非我 Nonego](http://mayecn.com/) - Maye's coding, living and discovering.  中文
@@ -703,4 +702,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Desultory Quest](http://www.desultoryquest.com/blog/) - Embedded Systems and maybe more. Blog.
 - [Ekrem.me](http://blog.ekrem.me) - Personal & development blog, Turkish & English (planned)...
 - [Zaratan](http://www.skizzk.fr/~zaratan) - French personal blog about technologie.
-- [habdas.org](http://www.github.com/jhabdas/jhabdas.github.io) - A tech blog by Josh Habdas
+- [habdas.org](http://jhabdas.github.io) - A tech blog by Josh Habdas
