@@ -703,3 +703,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Desultory Quest](http://www.desultoryquest.com/blog/) - Embedded Systems and maybe more. Blog.
 - [Ekrem.me](http://blog.ekrem.me) - Personal & development blog, Turkish & English (planned)...
 - [Zaratan](http://www.skizzk.fr/~zaratan) - French personal blog about technologie.
+- [habdas.org](http://www.github.com/jhabdas/jhabdas.github.io) - A tech blog by Josh Habdas
