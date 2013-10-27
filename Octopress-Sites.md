@@ -703,3 +703,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Ekrem.me](http://blog.ekrem.me) - Personal & development blog, Turkish & English (planned)...
 - [Zaratan](http://www.skizzk.fr/~zaratan) - French personal blog about technologie.
 - [habdas.org](http://jhabdas.github.io) - A tech blog by Josh Habdas
+- [Vidya](http://www.vidyasource.com) - Technology training and solutions. Site uses customized Bootstrap!
