@@ -45,6 +45,7 @@
 - [Feed Aggregator](http://erikerlandson.github.com/blog/2012/10/05/hosting-a-blog-feed-aggregator-with-octopress/) - Octopress plugin to allow turnkey support for hosting a blog feed aggregator.
 - [File Binder](https://github.com/aycabta/octopress-file-binder) - Attach some images or other files to the entry.
 - [Flickr](https://github.com/neilk/octopress-flickr) - Display Flickr images, video, and sets in blog posts. Can integrate with Fancybox.js for lightboxes and slideshows.
+- [GithubRepoWidget](https://github.com/sotsy/githubrepo-octopress) - Plugin to display Github Repos in Posts for Octopress. The plugin uses JoelSutherland/GitHub-jQuery-Repo-Widget to generate a box for displaying your favorite Github repo in your posts. [See Demo](http://sots.name/blog/2013/10/28/githubrepo-widget-for-octopress/)
 - [Google Form](https://github.com/arshad/Google-Form-Octopress) - For embedding Google Forms in Octopress with custom CSS and validation. See a guide [here](http://www.donothackcore.com/blog/2012/05/06/contact-form-in-octopress/).
 - [Gravatar Tag](https://github.com/thesp0nge/octopress_gravatar_plugin) - Add a gravatar tag to include gravatars in your post markdown code
 - [iCheckMovies Tag](https://github.com/maartenvg/jekyll-icheckmovies) - Show the last X movies you marked on iCheckMovies.com. Shows movie posters and titles, and more
