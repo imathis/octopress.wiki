@@ -70,6 +70,7 @@
 - [Bootstrap Modal](https://github.com/rayfaddis/octopress-BootstrapModal) - Implements a clickable thumbnail image for pages and posts which displays the full image in a popup Bootstrap modal dialog.
 
 ## Navigation & organization
+- [Asset Path Tag](https://github.com/samrayner/jekyll-asset-path-plugin) - Allows organisation of assets into subdirectories by outputting a path for a given asset file relative to the current post or page.
 - [Calendar plugin](https://github.com/neerajcse/octopress-calendar-aside) - Shows a calendar with navigable months and the dates on which posts are available link to the posts page. 
 - [category-tree](https://github.com/matthiasbeyer/jekyll_category_tree) - Plugin to organize categories in a tree
 - [Extra Post Filters](https://github.com/davidagee/jekyll-octopress-filters) - Plugins to filter collections of posts.
