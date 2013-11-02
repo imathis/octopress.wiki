@@ -706,3 +706,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Socks off and Code](http://blog.connoratherton.com) - A blog about a students journey into professional web development
 - [Vidya](http://www.vidyasource.com) - Technology training and solutions. Site uses customized [Twitter Bootstrap](http://getbootstrap.com/2.3.2/)!
 - [Ender's blog](http://endwan.com) - A tech blog by Ender Wan, About Lisp C++ Linux Emacs. (Chinese)
+- [Brian Chu](http://www.brianchu.com) - Posts, guides, tutorials, and projects from Brian Chu, a full-stack software engineer.
