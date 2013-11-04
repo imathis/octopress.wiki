@@ -52,6 +52,7 @@ Please include a link to the repo and preview url.
 | [calm-shallow-sea] | [Preview][calm-shallow-sea-preview] | Simple, responsive theme. |
 | [mnmlpress] | [Preview][mnmlpress-preview] | minimal, flat UI color, single column. |
 | [Octoplate] | [Screenshots][Octoplate-screenshots] | Based on Twitter Bootstrap 3, Responsive, Easily Customizable 
+| [noLogo] | [Screenshots][noLogo-screenshots] | minimalist, responsive
 
 (This is a brand new list - please help out by adding others)
 [octostrap3]: https://github.com/kAworu/octostrap3
@@ -148,3 +149,5 @@ Please include a link to the repo and preview url.
 [mnmlpress-preview]: http://deeeet.com/writing/
 [Octoplate]: https://github.com/mjhea0/octoplate
 [Octoplate-screenshots]: https://github.com/mjhea0/octoplate#screenshots
+[noLogo]: https://github.com/mjhea0/noLogo
+[noLogo-screenshots]: https://github.com/mjhea0/noLogo#screenshots
