@@ -21,6 +21,7 @@
 - [Gravatar](https://github.com/joet3ch/gravatar-octopress) - Plugin to embed your Gravatar in the sidebar.
 - [Last.fm Recently listened tracks aside](https://github.com/roadhead/Octopress-LastFM-Aside) - This is a simple aside for Octopress that uses the Last.fm API to pull the most recently listened tracks from your account and displays it on the octopress sidebar.
 - [MailChimp Signup Aside](https://github.com/jwadhams/octopress_mailchimp_aside) - Use your Octopress blogs to drive readers to sign up for a MailChimp mailing list [See Demo](http://www.wingtiplabs.com/blog/)
+- [Monthly Archive](https://github.com/rcmdnk/monthly-archive) - Aside that shows Monthly Archive.
 - [NuGet](https://github.com/kmees/Octopress-NuGet-Aside) - Aside that shows NuGet packages from an author in the sidebar. Similar to the github aside.
 - [Octopress Openweathermap](https://github.com/stombi/octopress-openweathermap) - Aside that shows weather current conditions in the sidebar
 - [paper.li headlines widget](https://github.com/rajeshpg/octopress-paperli) - Plugin to embed a [paper.li](http://paper.li) widget in the sidebar.  
@@ -100,9 +101,11 @@
 - [Sync post to Sina Weibo](https://github.com/agiledon/octopress-weibo) Post the latest blog to sina weibo automatically for Octopress.
 
 ## Styling
+- [Footnote Extra](https://github.com/rcmdnk/footnote-extra) - Inline footnotes like Latex's `footnote`.
+- [octopress-gemoji](https://github.com/rcmdnk/octopress-gemoji) - Provide a tag for [Gemoji](https://github.com/github/gemoji).
 - [Highlights](http://mrzhang.me/blog/using-shjs-for-jekyll.html) - To highlight source code in an HTML document using SHJS for Jekyll.
 - [Highlight](https://github.com/thesp0nge/octopress_highlight_plugin) - A plugin to highlight a piece of text.
+- [keyboardkey](https://github.com/rcmdnk/keyboardkey) -  Provide "key" tag for the easy writing way of keyboard like symbol.
 - [Octemoji](https://github.com/aar0nTw/octemoji) - Use emoji on your Octopress
 - [Readability](https://github.com/kevinSuttle/Readability-Octopress-Plugin) - Readability support for Octopress
 - [Ribbonp](https://github.com/aar0nTw/Ribbonp) - A Octopress plugin to output p block with pure css ribbon.
-- [keyboardkey](https://github.com/rcmdnk/keyboardkey) -  Provide "key" tag for the easy writing way of keyboard like symbol.
