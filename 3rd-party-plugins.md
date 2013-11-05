@@ -38,6 +38,7 @@
 - [Octopress Gallery](https://github.com/yortz/octopress_gallery) - manipulate images (resize & thumbnailing) and easily create image lists based on folder structure
 
 ## Embedding content
+- [AppBox](https://github.com/sotsy/appbox-octopress) - An AppBox to embed Apple Appstore or Google Play Apps to your posts in Octopress or Jekyll - [See Demo](http://sots.name/blog/2013/11/05/appbox-octopress-a-plugin-for-octopress-slash-jekyll-to-display-apps-more-smart-in-your-post/)
 - [CodePen](https://github.com/riddla/octopress-codepen) - Plugin to embed CodePens. [See Demo](http://volker-rose.de/blog/codepen-plugin-for-octopress/)
 - [JSbin](https://github.com/jsbin-org/octopress-plugin/) - Plugin to embed JSbins. [See Demo](http://h3manth.com/new/blog/2013/jsbin-octopress-plugin-test/)
 - [Drupal Tag](https://github.com/arshad/Drupal-Tag) - Easily link to Drupal.org pages for Octopress
