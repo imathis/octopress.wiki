@@ -87,7 +87,7 @@
 - [Popular Posts](https://github.com/octopress-themes/popular-posts) - Plugin which generates a popular posts asides section. Popularity is calculated based on page rank.
 - [QR-Code](https://github.com/sailor79/Octopress-dynamic-QR-Code-aside) - Aside that shows QR-Code-image of each page/post in the sidebar. 
 - [Related posts](https://github.com/jcftang/octopress-relatedposts) - A plugin to show related posts in an aside.
-- [Post Revision](https://github.com/jhshi/post_revision) - A plugin to show each post's revision history from git repo. See [demo page](http://jhshi.me/2012/03/11/os161-execv-system-call/) (at the end of post)
+- [Post Revision](https://github.com/jhshi/post_revision) - A plugin to show each post's revision history from git repo. See [demo page](http://jhshi.me/2013/11/03/pop-up-alertdialog-in-system-service/) (at the end of post)
 - [octopress-wp_cumulus_for_tagcloud](https://github.com/dongweiming/octopress-wp_cumulus_for_tagcloud) - A plugin for visualization of 3D Flash tag cloud for octopress
 
 ##Search
