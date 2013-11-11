@@ -6,7 +6,7 @@
 ## Analytics
 - [octopress-gauges](https://github.com/aussielunix/octopress-gauges) - Plugin for tracking your octopress analytics with [Gaug.es](http://gaug.es)
 - [octopress-piwik](https://github.com/WyriHaximus/OctopressPiwik) - Plugin for tracking your octopress analytics with [Piwik](http://piwik.org/)
-- [octopress-page-view](https://github.com/jhshi/octopress-page-view) - Plugin for displaying page view count (using Google Analytics) for each page and post. [Demo](http://jhshi.me). 
+- [octopress-page-view](https://github.com/jhshi/octopress-page-view) - Plugin for displaying page view count (using Google Analytics) for each page and post. [Demo](http://jhshi.me). See [this post](http://jhshi.me/2013/11/10/page-view-plugin-for-octopress/) for more details.
 - [octopress-popular-posts](https://github.com/jhshi/octopress-popular-posts) - Plugin for show popular posts based on Google Analytics page view count. See [demo](http://jhshi.me).
 
 ## Asides
