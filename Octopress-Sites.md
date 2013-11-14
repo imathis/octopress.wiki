@@ -708,3 +708,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Ender's blog](http://endwan.com) - A tech blog by Ender Wan, About Lisp C++ Linux Emacs. (Chinese)
 - [Brian Chu](http://www.brianchu.com) - Posts, guides, tutorials, and projects from Brian Chu, a full-stack software engineer.
 - [Hexrandom](http://hexrandom.com) - A blog talking about security, programming, and random geek-related stuff
+- [dengjiebin](http://dengjiebin.com/) - Personal blog, About life & programming, and internet, Chinese
