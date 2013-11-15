@@ -691,7 +691,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Alex Popov](http://alexvpopov.github.io/) - My personal blog about my experience with Ruby, Rails and many other things
 - [The Rietta Blog](http://blog.rietta.com) - Web Application Topics
 - [GeeKhmer](http://geekhmer.github.io/) - The blog of Computer general, Networking, Programming in Cambodia country.
-- [SoJavascript](http://sojavascript.fr/) - French blog on Javascript and front-end development
+- [SoJavaScript](http://sojavascript.com/) - French blog on Javascript and front-end development
 - [upbeat.it](http://www.upbeat.it) - UX, mobile, freelancing, entrepreneurship
 - [x2q.net](http://www.x2q.net/) - Blog on open source, ubuntu, ruby, and payments
 - [The Other Radio](http://www.jcruiz.co) - A colombian-geek in the silicon valley, mobile, open source, tech, tips
