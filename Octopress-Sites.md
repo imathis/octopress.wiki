@@ -712,3 +712,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [dengjiebin](http://dengjiebin.com/) - Personal blog, About life & programming, and internet, Chinese
 - [risklog](http://risklog.io/blog) - Blog about stock market trading and money management
 - [Fritz-Hut](http://www.fritz-hut.com/) - Personal Blog about programming and interests with custom theme
+- [Sophearak](http://sophearak.github.io/) - A personal blog with web tech.
