@@ -9,8 +9,6 @@ Please include a link to the repo and preview url.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
-| [Octostrap3][octostrap3] | [Preview][octostrap3-preview] | [Twitter Bootstrap 3](http://getbootstrap.com/) Octopress theme, Flexible, Responsive
-| [Oscailte][oscailte] | [Preview][oscailtep] | A light, clean, and responsive theme built on [inuit.css][inuitcsscom]
 | [Fabric][fabric]                  | [Preview][panks]                           | Minimal, Responsive, Ajaxified page navigation and uses tapirgo search
 | [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
@@ -32,6 +30,7 @@ Please include a link to the repo and preview url.
 | [oct2][oct2]                      | [Screenshot][oct2p]                        | |
 | [oct2-orange][oct2-o]                      | [Screenshot][oct2-op]                        | |
 | [octopress-design][geekslondon]                     | [Preview here ][geeks] or [here][barcamp]                       | |
+| [classic dark and light][octopress-themes] | [Preview][octopress-themes] |  |
 | [phase] | [Screenshot][phase1] |  |
 | [justin-kelly] | [Preview][justin-kelly-preview] | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
 |[Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
@@ -46,20 +45,8 @@ Please include a link to the repo and preview url.
 | [minimalist] | [Preview][minimalist-preview] | minimalist theme |
 | [pageturner] | [Preview][pageturner-preview] | minimal theme relying mostly on typography |
 | [LeanPress][leanpress] | [Preview][leanpress-preview] | Minimal, single column, responsive |
-|[Greyjoy][greyjoy] | [Preview][greyjoy-preview] | minimalistic theme, single column |
-| [tīˈpō][typo] | [Preview][typo-preview] | Minimal with a focus on copy and images |
-| [mnml] | [Preview][overacker-me] | Yet another minimal theme based on whiterspace. |
-| [calm-shallow-sea] | [Preview][calm-shallow-sea-preview] | Simple, responsive theme. |
-| [mnmlpress] | [Preview][mnmlpress-preview] | minimal, flat UI color, single column. |
-| [Octoplate] | [Screenshots][Octoplate-screenshots] | Based on Twitter Bootstrap 3, Responsive, Easily Customizable 
-| [noLogo] | [Screenshots][noLogo-screenshots] | minimalist, responsive
-
 (This is a brand new list - please help out by adding others)
-[octostrap3]: https://github.com/kAworu/octostrap3
-[octostrap3-preview]: http://kaworu.github.io/octopress/
-[oscailte]: https://github.com/coogie/oscailte/
-[oscailtep]: http://coog.ie/blog/2013/08/18/a-new-octopress-theme/
-[inuitcsscom]: http://inuitcss.com
+
 [fabric]: https://github.com/panks/fabric
 [panks]: http://panks.me/blog/2013/01/new-octopress-theme-fabric/
 [foxs]: http://www.adrianartiles.com
@@ -118,7 +105,7 @@ Please include a link to the repo and preview url.
 [whiterspace]: https://github.com/mjhea0/whiterspace
 [whiterspacep]: http://mherman.org/
 [octopressflat]: http://github.com/alexharris/octopress-flat/
-[octopressflatp]: https://github.com/alexharris/octopress-flat/
+[octopressflatp]: http://blog.alexharr.is
 [octoflat]: http://github.com/alexgaribay/octoflat
 [octoflat-preview]: http://alexgaribay.com
 [cleanpress]: http://github.com/macjasp/cleanpress
@@ -137,17 +124,3 @@ Please include a link to the repo and preview url.
 [pageturner-preview]: http://fivetonine.eu
 [leanpress]: https://github.com/tlvince/leanpress
 [leanpress-preview]: https://leanpress.herokuapp.com
-[greyjoy]: https://github.com/rezajatnika/greyjoy
-[greyjoy-preview]: http://reza.re
-[typo]: https://github.com/samwhited/typo
-[typo-preview]: https://blog.samwhited.com
-[mnml]: https://github.com/ioveracker/mnml
-[overacker-me]: http://overacker.me
-[calm-shallow-sea]: https://github.com/alexharris/calm-shallow-sea
-[calm-shallow-sea-preview]: http://blog.alexharr.is
-[mnmlpress]: https://github.com/tcnksm/mnmlpress
-[mnmlpress-preview]: http://deeeet.com/writing/
-[Octoplate]: https://github.com/mjhea0/octoplate
-[Octoplate-screenshots]: https://github.com/mjhea0/octoplate#screenshots
-[noLogo]: https://github.com/mjhea0/noLogo
-[noLogo-screenshots]: https://github.com/mjhea0/noLogo#screenshots
