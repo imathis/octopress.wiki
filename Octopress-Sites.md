@@ -352,7 +352,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Darren Woodiwiss](http://woodiwiss.me) - Personal portfolio/blog site for student developer.
 - [Ghost Opera, Lori Holden](http://ghostopera.org) - Software development, games, technology, and general mischief.
 - [Life on the 86](http://lifeonthe86.heroku.com) - [Custom theme] Personal blog about Ruby, Rails, Coffee, etc.
-- [SearchBox.io Blog](http://blog.searchbox.io) - Company blog - ElasticSearch as service.
 - [adam parnes dot com](http://adamparnes.com) - A personal blog about technology, culture and what's on my mind.
 - [Hong Xu](http://www.hong.me) - Personal website and blog
 - [Arshad](http://arshad.github.com) - Programming Ramblings.
