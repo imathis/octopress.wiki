@@ -715,3 +715,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Sophearak](http://sophearak.github.io/) - A personal blog with web tech.
 - [Ivan Yurchenko](http://ivanyu.me/) - Personal blog, about programming, algorithms etc.
 - [Next Spaceship](https://liangsun.org) - Personal blog, about programming, algorithms, new tech etc.
+- [Ruby, Ruby, Rudi](http://www.ruby-ruby-rudi.net) - Personal blog, about programming ruby and ruby on rails.
