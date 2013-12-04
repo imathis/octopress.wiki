@@ -36,6 +36,7 @@ Please include a link to the repo and a preview url for your theme.
 | [oct2][oct2]                      | [Screenshot][oct2p]                        | |
 | [oct2-orange][oct2-o]             | [Screenshot][oct2-op]                      | |
 | [Octoflat][octoflat]              | [Preview][octoflat-preview]                | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme |
+| [octoflow]                        | [Preview][octoflow-preview]                | minimalist/responsive with some basic animation (hit 'change' in footer to see default color pattern) |
 | [Octoplate]                       | [Screenshots][Octoplate-screenshots]       | Based on Twitter Bootstrap 3, Responsive, Easily Customizable 
 | [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
 | [octopress-design][geekslondon]   | [Preview here ][geeks] or [here][barcamp]  | |
@@ -152,3 +153,5 @@ Please help out by adding others.
 [Octoplate-screenshots]: https://github.com/mjhea0/octoplate#screenshots
 [noLogo]: https://github.com/mjhea0/noLogo
 [noLogo-screenshots]: https://github.com/mjhea0/noLogo#screenshots
+[octoflow]: https://github.com/deakolt/octoflow
+[octoflow-preview]: http://www.stillflowing.com
