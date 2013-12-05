@@ -717,3 +717,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Next Spaceship](https://liangsun.org) - Personal blog, about programming, algorithms, new tech etc.
 - [Ruby, Ruby, Rudi](http://www.ruby-ruby-rudi.net) - Personal blog, about programming ruby and ruby on rails.
 - [stillflowing](http://stillflowing.com) - Personal blog of Alex Vaccaro.  musings on programming, tech, politics, philosophy, life, etc.
+- [Mathieu Robardey](http://foohey.me) - Personal blog / portfolio of Mathieu <foohey> Robardey. 
