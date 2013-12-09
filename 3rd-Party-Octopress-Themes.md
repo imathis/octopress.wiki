@@ -124,7 +124,7 @@ Please help out by adding others.
 [octoflat]: http://github.com/alexgaribay/octoflat
 [octoflat-preview]: http://alexgaribay.com
 [cleanpress]: http://github.com/macjasp/cleanpress
-[cleanpressp]: http://carmo.org.uk
+[cleanpressp]: http://macjasp.github.io/
 [yinyang]: https://github.com/qingwang/octopress-theme-yinyang
 [qingwang]: http://blog.due.io/2013/octopress-theme-yinyang/
 [reynardrepo]: https://github.com/hyfather/reynard
