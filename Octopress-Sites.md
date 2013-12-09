@@ -413,7 +413,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Valentin Bud](http://ing.enia.re/) - Personal technology blog.
 - [Scott Cheng](http://scottcheng.com/) - Personal Website
 - [Aris S Ripandi](http://ardhe.web.id/) - Personal blog. Customized theme. About Linux, tech, computing, and programming
-- [Blog.SamWhited.com](http://blog.samwhited.com) — Physics, ecology, and computers (oh my!).
+- [Blog.SamWhited.com](http://blog.samwhited.com) — An absurd collection of poems, rants, and other peculiar things.
 - [enric.me](http://enric.me) - A personal blog.
 - [davidcelis.com](http://davidcelis.com/) - Programming blog for Ruby and Rails.
 - [Au coin d'une table](http://blog.isammoc.net) - Personnal blog about programming [fr].
