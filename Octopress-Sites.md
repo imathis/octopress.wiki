@@ -1,5 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
-- [Bico Fino Blog](http://www.bicofino.io)'s [Danilo Chilene](http://bicofino.io) Linux, Python and other stuff
+- [Bico Fino Blog](http://www.bicofino.io)'s [@danilochilene](https://twitter.com/danilochilene) Linux, Python and other stuff
 - [Edmonds Commerce](http://www.edmondscommerce.co.uk)'s [Dev Blog](http://edmondscommerce.github.io) is where we blog the geeky stuff on web development
 - [Shidhin C R](http://shidhincr.com) - [@shidhincr](https://twitter.com/shidhincr)'s blog, mostly about new web technologies.
 - [Chymeric Tutorials](http://tutorials.chymera.eu/) - [Chymera](https://github.com/TheChymera)'s open and free collection of miscellaneous tutorials.
