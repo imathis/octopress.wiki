@@ -720,3 +720,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [stillflowing](http://stillflowing.com) - Personal blog of Alex Vaccaro.  musings on programming, tech, politics, philosophy, life, etc.
 - [Mathieu Robardey](http://foohey.me) - Personal blog / portfolio of Mathieu <foohey> Robardey. 
 - [Mark Koester](http://www.markwk.com) - Personal blog about travel, tech, philosophy and life abroad.
+- [Wouter de Vos](http://rein.io) - Personal tech and business blog.
+- [Springest Devblog](http://devblog.springest.com) - Tech blog by Springest developers.
