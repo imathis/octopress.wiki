@@ -26,6 +26,7 @@ Please include a link to the repo and a preview url for your theme.
 | [k-ui-octopress-theme][kuot]      | [Preview][kuotp]                           | Japanese |
 | [LeanPress][leanpress]            | [Preview][leanpress-preview]               | Minimal, single column, responsive |
 | [libingcun-octopress-theme][lot]  | [Preview][lotp]                            | Chinese |
+| [mathy]                           | [Screenshots][mathy-screenshots]           | Minimalist theme with MathJax support |
 | [mnml]                            | [Preview][overacker-me]                    | Yet another minimal theme based on whiterspace. |
 | [mnmlpress]                       | [Preview][mnmlpress-preview]               | minimal, flat UI color, single column. |
 | [minimalist]                      | [Preview][minimalist-preview]              | minimalist theme |
