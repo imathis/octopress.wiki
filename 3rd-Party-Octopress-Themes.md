@@ -84,6 +84,8 @@ Please help out by adding others.
 [darkstripes]: https://github.com/amelandri/darkstripes
 [amb]: http://melandri.net/2012/02/14/octopress-theme-customization/
 [ambp]: http://melandri.net/
+[mathy]: https://github.com/stchangg/mathy
+[mathy-screenshots]: https://github.com/stchangg/mathy
 [mzm]: http://mrzhang.me/blog/blog-equals-github-plus-octopress.html
 [mzmp]: http://MrZhang.me/
 [oot]: https://github.com/gluttony/object-octopress-theme
