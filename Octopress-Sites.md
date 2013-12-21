@@ -723,3 +723,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Wouter de Vos](http://rein.io) - Personal tech and business blog.
 - [Springest Devblog](http://devblog.springest.com) - Tech blog by Springest developers.
 - [Laurent Legrand](http://laurentlegrand.github.io/) - Personal blog.
+- [J. Bruni](http://blog.jbruni.com.br) - Personal blog from @jbruni talking about Web Development, Human Values, Financial Freedom, Sathya Sai Baba, Ayahuasca, Music and a movie project.
