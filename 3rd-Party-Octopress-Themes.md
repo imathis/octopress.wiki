@@ -23,6 +23,7 @@ Please include a link to the repo and a preview url for your theme.
 | [Greyjoy][greyjoy]                | [Preview][greyjoy-preview]                 | minimalistic theme, single column |
 | [ji-octopress-theme][jot]         | [Preview][jotp]                            | |
 | [justin-kelly]                    | [Preview][justin-kelly-preview]            | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
+| [Königspress][koenigspress]       | [Preview][koenigspressp]                   | Elegant and visually well-suited for longer texts; minimal, centered, single-column, typography-oriented.  |
 | [k-ui-octopress-theme][kuot]      | [Preview][kuotp]                           | Japanese |
 | [LeanPress][leanpress]            | [Preview][leanpress-preview]               | Minimal, single column, responsive |
 | [libingcun-octopress-theme][lot]  | [Preview][lotp]                            | Chinese |
@@ -158,3 +159,5 @@ Please help out by adding others.
 [noLogo-screenshots]: https://github.com/mjhea0/noLogo#screenshots
 [octoflow]: https://github.com/deakolt/octoflow
 [octoflow-preview]: http://www.stillflowing.com
+[koenigspress]: https://github.com/TheChymera/Koenigspress
+[koenigspressp]: http://mw.chymera.eu/
