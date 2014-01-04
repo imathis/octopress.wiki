@@ -16,7 +16,6 @@ Please include a link to the repo and a preview url for your theme.
 | [compbits][compbits]              | [Preview][compbitsp]                       | Chinese |
 | [DarkStripes][darkstripes] (was [Alessandro Melandri's blog][amb]) | [Preview][ambp] | Updated, now it's a full theme|
 | [Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
-| [ethan][ethan]                    | [Preview][ethanp]                          | |
 | [Fabric][fabric]                  | [Preview][panks]                           | Minimal, Responsive, Ajaxified page navigation and uses tapirgo search
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
 | [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
@@ -75,8 +74,6 @@ Please help out by adding others.
 [btp]: http://bootstrap-theme.kutilovi.cz/
 [slash]: https://github.com/tommy351/Octopress-Theme-Slash
 [slashp]: http://zespia.tw/Octopress-Theme-Slash/
-[ethan]: https://github.com/eturk/ethan/tree/master/.themes/ethan
-[ethanp]: http://ethan.heroku.com
 [BlogTheme]: https://github.com/rastersize/BlogTheme
 [BlogThemep]: http://aron.cedercrantz.com/
 [jot]: https://github.com/ivanjovanovic/ji-octopress-theme
