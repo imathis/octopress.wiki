@@ -59,6 +59,7 @@
 - [Moot](https://github.com/pelargir/octopress-moot) - Plugin to use Moot for post and page comments.
 - [Nicovideo](https://github.com/futoase/Octopress-Nicovideo-Plugin) - Plugin to nicovideo.
 - [OctoLayer](https://github.com/mguentner/octolayer) - Embed beautiful maps into Octopress posts. [See Demo](http://mguentner.github.com/octolayer/)
+- [Octopress-MapBox](https://github.com/tieubao/octopress-mapbox) - A mapbox plugin for your octopress. [Demo](http://tieubao.22journeys.com/writing/2013/12/03/a-mapbox-plugin-for-octopress/)
 - [Pocket-Embed](https://github.com/sotsy/pocket-embed-octopress) - Embed private links from Pocket in your blogposts - [See Demo](http://sots.name/blog/2013/10/08/octopress-plugin-to-embed-pocket-links-with-shortcode/)
 - [Responsive video embed](https://github.com/optikfluffel/octopress-responsive-video-embed) - Helps you embed YouTube and Vimeo videos responsively to your Octopress since 2012.
 - [Responsive YouTube Video with lazy-loading plugin](https://github.com/erossignon/jekyll-youtube-lazyloading) : improved YouTube plugin that delays the creation of the YouTube iframe until the user clicks on the video image for faster page loading.
