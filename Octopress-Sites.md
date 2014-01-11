@@ -2,6 +2,8 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [George Mathieson](http://georgeam.com/blog/) - Personal blog.
 - [Magnetic Field Notes](http://jeremynealbrown.github.io/) - [@jeremynealbrown]
 (https://twitter.com/jeremynealbrown) Development blog about complexity science, audio synthesis and other musings
+- [TeXnical Details](http://vermiculus.github.io) - [@vermiculus](http://twitter.com/verimculus)
+  Development blog
 - [Bico Fino Blog](http://www.bicofino.io) - [@danilochilene](https://twitter.com/danilochilene) Blog about Linux, Python and other stuff
 - [Edmonds Commerce](http://www.edmondscommerce.co.uk)'s [Dev Blog](http://edmondscommerce.github.io) is where we blog the geeky stuff on web development
 - [Shidhin C R](http://shidhincr.com) - [@shidhincr](https://twitter.com/shidhincr)'s blog, mostly about new web technologies.
