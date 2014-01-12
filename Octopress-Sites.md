@@ -732,3 +732,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Graham G.](http://www.grahamg.org/blog/) - Personal blog.
 - [Wojciech Langiewicz](http://wlangiewicz.com) - Personal blog - programming: Java, Scala, Android, Hadoop
 - [Adrin Jalali](http://adrin.info) - Personal blog
+- [Avi Das](http://aviadas.com) - Personal blog about coding, hackathons and else
