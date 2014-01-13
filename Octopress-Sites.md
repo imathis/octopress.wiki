@@ -734,4 +734,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Adrin Jalali](http://adrin.info) - Personal blog
 - [Avi Das](http://aviadas.com) - Personal blog about coding, hackathons and else
 - [Alnoor Pirani](http://alnoorpirani.com) - Personal blog about coding and technology
-- [Polina Soshnin](http://psoshnin.github.io) - Personal blog
+- [Polina Soshnin](http://psoshnin.github.io) - Personal blog using [CleanPress](https://github.com/macjasp/cleanpress) theme. 
