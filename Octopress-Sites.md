@@ -733,3 +733,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Wojciech Langiewicz](http://wlangiewicz.com) - Personal blog - programming: Java, Scala, Android, Hadoop
 - [Adrin Jalali](http://adrin.info) - Personal blog
 - [Avi Das](http://aviadas.com) - Personal blog about coding, hackathons and else
+- [Alnoor Pirani](http://alnoorpirani.com) - Personal blog about coding and technology
