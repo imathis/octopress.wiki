@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Abhishek Luv](http://www.abhishekluv.in/) - [@abhishekluvtwee](https://twitter.com/AbhishekLuvTwee) Personal blog.
 - [George Mathieson](http://georgeam.com/blog/) - Personal blog.
 - [Magnetic Field Notes](http://jeremynealbrown.github.io/) - [@jeremynealbrown]
 (https://twitter.com/jeremynealbrown) Development blog about complexity science, audio synthesis and other musings
