@@ -738,3 +738,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Alnoor Pirani](http://alnoorpirani.com) - Personal blog about coding and technology
 - [Polina Soshnin](http://psoshnin.github.io) - Personal blog using [CleanPress](https://github.com/macjasp/cleanpress) theme. 
 - [Nick Land](http://nickland.me) - Personal blog about development and technology
+- [Mohankumar Swaminathan](http://blog.smartmohi.com) - Personal blog from [@smartmohi](https://github.com/smartmohi)
