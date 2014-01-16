@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [SkookumScript](http://SkookumScript.com/) - Simple yet powerful programming language for creating remarkable video games. (*custom theme*)
 - [Abhishek Luv](http://www.abhishekluv.in/) - [@abhishekluvtwee](https://twitter.com/AbhishekLuvTwee) Personal blog.
 - [George Mathieson](http://georgeam.com/blog/) - Personal blog.
 - [Magnetic Field Notes](http://jeremynealbrown.github.io/) - [@jeremynealbrown]
