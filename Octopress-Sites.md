@@ -740,3 +740,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Nick Land](http://nickland.me) - Personal blog about development and technology
 - [Mohankumar Swaminathan](http://blog.smartmohi.com) - Personal blog from [@smartmohi](https://github.com/smartmohi)
 - [el blog del profe](http://hsigrist.github.io/blog/) - Personal Academic blog about Mathematics & Statistics
+- [IO Project](http://www.ioproject.com.br) - Blog about Programming, Linux and Eletronics.
