@@ -743,3 +743,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [IO Project](http://www.ioproject.com.br) - Blog about Programming, Linux and Eletronics.
 - [karlshouler.com](http://karlshouler.com) - Personal blog about software, photography, and recording music.
 - [Caius Brindescu](http://caius.brindescu.com) - Personal website and blog.
+- [Victor Johnson] (http://victrjhnsn.com:) - Personal blog.
