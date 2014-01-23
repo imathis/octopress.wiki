@@ -742,4 +742,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [el blog del profe](http://hsigrist.github.io/blog/) - Personal Academic blog about Mathematics & Statistics
 - [IO Project](http://www.ioproject.com.br) - Blog about Programming, Linux and Eletronics.
 - [karlshouler.com](http://karlshouler.com) - Personal blog about software, photography, and recording music.
-- [Caius Brindescu](caius.brindescu.com) - Personal website and blog.
+- [Caius Brindescu](http://caius.brindescu.com) - Personal website and blog.
