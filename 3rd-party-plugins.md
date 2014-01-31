@@ -104,7 +104,7 @@
 - [Sync post to Sina Weibo](https://github.com/agiledon/octopress-weibo) Post the latest blog to sina weibo automatically for Octopress.
 
 ## Styling
-- [Footnote Extra](https://github.com/rcmdnk/footnote-extra) - Inline footnotes like Latex's `footnote`.
+- [Footnote Inline](https://github.com/rcmdnk/footnote-inline) - Inline footnotes like Latex's `footnote`.
 - [octopress-gemoji](https://github.com/rcmdnk/octopress-gemoji) - Provide a tag for [Gemoji](https://github.com/github/gemoji).
 - [Highlights](http://mrzhang.me/blog/using-shjs-for-jekyll.html) - To highlight source code in an HTML document using SHJS for Jekyll.
 - [Highlight](https://github.com/thesp0nge/octopress_highlight_plugin) - A plugin to highlight a piece of text.
