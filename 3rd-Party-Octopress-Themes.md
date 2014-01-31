@@ -38,6 +38,7 @@ Please include a link to the repo and a preview url for your theme.
 | [oct2-orange][oct2-o]             | [Screenshot][oct2-op]                      | |
 | [Octoflat][octoflat]              | [Preview][octoflat-preview]                | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme |
 | [octoflow]                        | [Preview][octoflow-preview]                | minimalist/responsive with some basic animation (hit 'change' in footer to see default color pattern) |
+| [octogray]                        | [Preview][octogray-preview]                | Gray calm theme. Attached setup script helps you to setup with some 3rd party plugins. |
 | [Octoplate]                       | [Screenshots][Octoplate-screenshots]       | Based on Twitter Bootstrap 3, Responsive, Easily Customizable 
 | [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
 | [octopress-design][geekslondon]   | [Preview here ][geeks] or [here][barcamp]  | |
@@ -161,3 +162,5 @@ Please help out by adding others.
 [octoflow-preview]: http://www.stillflowing.com
 [koenigspress]: https://github.com/TheChymera/Koenigspress
 [koenigspressp]: http://mw.chymera.eu/
+[octogray]: https://github.com/rcmdnk/octogray
+[octogray-preview]: http://rcmdnk.github.io/
