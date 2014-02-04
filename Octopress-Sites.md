@@ -745,3 +745,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Victor Johnson](http://victrjhnsn.com) - Personal blog.
 - [Michał Karzyński](http://michal.karzynski.pl) - Personal blog - Python, JavaScript, *nix.
 - [Walter Kennedy](http://wthefourth.com) - Personal/professional blog, primary focus on C#/Ruby on Rails.
+- [Ronny Lam](http://ronnylam.nl) - Personal blog of [@RonnyLam](http://twitter.com/ronnylam) about://tech
