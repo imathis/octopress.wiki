@@ -34,7 +34,7 @@ Please include a link to the repo and a preview url for your theme.
 | [MrZhang.me][mzm]                 | [Preview][mzmp]                            | Chinese |
 | [noLogo]                          | [Screenshots][noLogo-screenshots]          | minimalist, responsive
 | [object-octopress-theme][oot]     | [Preview][ootp]                            | Chinese |
-| [oct2][oct2]                      | [Screenshot][oct2p]                        | |
+| [oct2][oct2]                      | [Preview][oct2p]                        | |
 | [oct2-orange][oct2-o]             | [Screenshot][oct2-op]                      | |
 | [Octoflat][octoflat]              | [Preview][octoflat-preview]                | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme |
 | [octoflow]                        | [Preview][octoflow-preview]                | minimalist/responsive with some basic animation (hit 'change' in footer to see default color pattern) |
@@ -100,7 +100,7 @@ Please help out by adding others.
 [cocoaist]: https://github.com/ahmet/cocoaist-octopress-theme
 [cocoaistp]: http://cocoaist.org/
 [oct2]: https://github.com/bijumon/oct2
-[oct2p]: https://raw.github.com/bijumon/oct2/master/oct2.png
+[oct2p]: http://www.wryte.net/oct2/
 [oct2-o]: https://github.com/roberto/oct2-orange
 [oct2-op]: https://raw.github.com/roberto/oct2-orange/master/screenshot.png
 [geeks]: http://geeksoflondon.com/
