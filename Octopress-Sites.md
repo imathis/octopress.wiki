@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+
 - [SkookumScript](http://SkookumScript.com/) - Simple yet powerful programming language for creating remarkable video games. (*custom theme*)
 - [Abhishek Luv](http://www.abhishekluv.in/) - [@abhishekluvtwee](https://twitter.com/AbhishekLuvTwee) Personal blog.
 - [George Mathieson](http://georgeam.com/blog/) - Personal blog.
@@ -402,6 +403,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [chico @ blog](http://oblita.com/blog) - Octopress with kramdown personal blog
 - [Dissociated Press](http://dissociatedpress.net) - Personal Blog about open source, Linux, tech journalism, cloud computing, and random pop culture.
 - [made with tea](http://www.madewithtea.com) - Tea and Programming, Personal Blog
+- [NK's Blog](http://www.nathankot.com) - Nathan's personal blog.
 - [eSteve's Blog](http://blog.earaya.com) - Code, Tech, Personal Blog
 - [Henning Glatter-Gotz](http://www.glatter-gotz.com) - Personal Bog about software development
 - [Techilm - Mustapha](http://techilm.com) - Site/Blog of a Freelance iOS Developer, talking about programming and technology
