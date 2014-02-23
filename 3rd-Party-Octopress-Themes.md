@@ -50,6 +50,7 @@ Please include a link to the repo and a preview url for your theme.
 | [readify]                         | [Preview][readify-demo]                    | A clean and responsive theme focused on readability
 | [respectMattt]                    | [Preview][respectMattt-preview]            | Inspired by the mattt |
 | [Reynard][reynardrepo]            | [Preview][reynardpreview]                  | A fork of the great looking [FoxSlide][foxr] -- this theme introduces a navbar, and a fresh new greyscale look
+| [Simplified][simplified]          | [Preview][simplified-preview]              | Clean, minimal and modern look theme with landing page|
 | [slash][slash]                    | [Preview][slashp]                          | |
 | [solarized][sol]                  | Screenshots: [dark][solp1], [light][solp2] | |
 | [tīˈpō][typo]                     | [Preview][typo-preview]                    | Minimal with a focus on copy and images |
@@ -167,3 +168,5 @@ Please help out by adding others.
 [octogray-preview]: http://rcmdnk.github.io/
 [respectMattt]: https://github.com/midnightSuyama/respectMattt
 [respectMattt-preview]: http://midnightsuyama.org
+[simplified]: https://github.com/yangweilim/yangweilim.github.io
+[simplified-preview]: http://yangweilim.com
