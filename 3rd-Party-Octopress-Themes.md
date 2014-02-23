@@ -168,5 +168,5 @@ Please help out by adding others.
 [octogray-preview]: http://rcmdnk.github.io/
 [respectMattt]: https://github.com/midnightSuyama/respectMattt
 [respectMattt-preview]: http://midnightsuyama.org
-[simplified]: https://github.com/yangweilim/yangweilim.github.io
+[simplified]: https://github.com/yangweilim/simplified
 [simplified-preview]: http://yangweilim.com
