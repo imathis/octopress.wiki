@@ -751,3 +751,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Joachim Wilke](http://joachim-wilke.de) - Personal blog about the Video Disc Recorder (VDR) and other Linux-based projects
 - [RuiOnWriting.NET](http://ruionwriting.net/) - Personal blog of Rui Marques, primary focus on .NET development.
 - [Bruno](http://blebon.com/) - Personal blog and the Mauritius Blog List.
+
+- [Too young too simple](http://joinjoy.me/blog) - Personal blog.
