@@ -70,7 +70,7 @@
 - [Storify Tag](https://github.com/zthomae/octopress-storify) - Embed Storify stories in your posts.
 - [Various Octopress Plugins](https://github.com/bmc/octopress-plugins) - A few Octopress plugins, including one to embed a GitHub commit in a post, and one to create a clickable image popup.
 - [Wikipedia Tag](https://github.com/pferreir/octopress-wikipedia) - Embeds a Wikipedia article summary in a post;
-- [Portfolio](https://github.com/anchetaWern/portfolio-jekyll-plugin) - Liquid tags for generating images for the projects that you want to show in your portfolio [See demo](http://anchetawern.github.io/portfolio)
+- [Portfolio](https://github.com/anchetaWern/portfolio-jekyll-plugin) - Liquid tags for generating images for the projects that you want to show in your portfolio [See demo](http://anchetawern.github.io/projects)
 - [SociaLink](https://github.com/hemanth/octopress-socialink/) - Easily link social media handles.
 - [500px Liquid Tag](https://github.com/3c7/jekyll-500px-tag/) - Link to a specific 500px.com Photo via Liquid Tag
 - [Bootstrap Modal](https://github.com/rayfaddis/octopress-BootstrapModal) - Implements a clickable thumbnail image for pages and posts which displays the full image in a popup Bootstrap modal dialog.
