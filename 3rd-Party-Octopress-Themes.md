@@ -15,7 +15,7 @@ Please include a link to the repo and a preview url for your theme.
 | [CleanPress][cleanpress]          | [Preview][cleanpressp]                     | An Elegant, clean, white theme forked from the OctoPress Slash Theme |
 | [compbits][compbits]              | [Preview][compbitsp]                       | Chinese |
 | [DarkStripes][darkstripes] (was [Alessandro Melandri's blog][amb]) | [Preview][ambp] | Updated, now it's a full theme|
-| [dotMin][dotmin] | [Preview][dotkrnl-test] | Minimal, responsive, animation sidebar
+| [DotMin][dotmin] | [Preview][dotkrnl-demo] | Minimal, responsive, animation sidebar
 | [Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
 | [Fabric][fabric]                  | [Preview][panks]                           | Minimal, Responsive, Ajaxified page navigation and uses tapirgo search
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
@@ -124,7 +124,7 @@ Please help out by adding others.
 [dropbot-preview]: http://blog.chh.tw/
 [dropbot-screenshot]: https://raw.github.com/chinghanho/octopress-theme-dropbot/master/octopress-theme-dropbot.png
 [dotmin]: http://github.com/dotkrnl/dotmin
-[dotkrnl-test]: http://testblog.dotkrnl.com/
+[dotkrnl-demo]: http://demo.dotkrnl.com/
 [whitespace]: https://github.com/lucaslew/whitespace
 [whitespacep]: http://lucaslew.com
 [whiterspace]: https://github.com/mjhea0/whiterspace
