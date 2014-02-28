@@ -9,6 +9,7 @@ Please include a link to the repo and a preview url for your theme.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
+| [default][default]                | [Preview][defaultp]                        | Very simple, pure and responsive theme |
 | [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | Minimal and responsive |
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
 | [calm-shallow-sea]                | [Preview][calm-shallow-sea-preview]        | Simple, responsive theme. |
@@ -62,7 +63,8 @@ Please include a link to the repo and a preview url for your theme.
 | [YinYang][yinyang]                | [Preview][qingwang]                        | YinYang (陰陽) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
 
 Please help out by adding others.
-
+[default]: https://github.com/podabed/default
+[defaultp]: http://podabed.org
 [octostrap3]: https://github.com/kAworu/octostrap3
 [octostrap3-preview]: http://kaworu.github.io/octopress/
 [oscailte]: https://github.com/coogie/oscailte/
