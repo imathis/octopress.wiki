@@ -9,6 +9,7 @@ Please include a link to the repo and a preview url for your theme.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
+| [MediumFox][MediumFoxSource]      | [Preview][MediumFoxPreview]                | Focused, clean, and unique theme inspired by work like Medium and FoxSlide. Powered by the latest Bootstrap version and well-documented to make customization a breeze.
 | [default][default]                | [Preview][defaultp]                        | Very simple, pure and responsive theme |
 | [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | Minimal and responsive |
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
@@ -175,3 +176,5 @@ Please help out by adding others.
 [respectMattt-preview]: http://midnightsuyama.org
 [simplified]: https://github.com/yangweilim/simplified
 [simplified-preview]: http://yangweilim.com
+[MediumFoxSource]: https://github.com/sevenadrian/MediumFox
+[MediumFoxPreview]: http://adrianartiles.com/
