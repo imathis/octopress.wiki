@@ -9,7 +9,6 @@ Please include a link to the repo and a preview url for your theme.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
-| [MediumFox][MediumFoxSource]      | [Preview][MediumFoxPreview]                | Focused, clean, and unique theme inspired by work like Medium and FoxSlide. Powered by the latest Bootstrap version and well-documented to make customization a breeze.
 | [default][default]                | [Preview][defaultp]                        | Very simple, pure and responsive theme |
 | [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | Minimal and responsive |
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
@@ -30,10 +29,11 @@ Please include a link to the repo and a preview url for your theme.
 | [LeanPress][leanpress]            | [Preview][leanpress-preview]               | Minimal, single column, responsive |
 | [libingcun-octopress-theme][lot]  | [Preview][lotp]                            | Chinese |
 | [mathy]                           | [Screenshots][mathy-screenshots]           | Minimalist theme with MathJax support |
-| [mnml]                            | [Preview][overacker-me]                    | Yet another minimal theme based on whiterspace. |
-| [mnmlpress]                       | [Preview][mnmlpress-preview]               | minimal, flat UI color, single column. |
+| [MediumFox][MediumFoxSource]      | [Preview][MediumFoxPreview]                | Focused, clean, and unique theme inspired by work like Medium and FoxSlide. Powered by the latest Bootstrap version and well-documented to make customization a breeze.
 | [minimalist]                      | [Preview][minimalist-preview]              | minimalist theme |
 | [minimized]                       | [Preview][minimized-preview]               | Another minimal white theme |
+| [mnml]                            | [Preview][overacker-me]                    | Yet another minimal theme based on whiterspace. |
+| [mnmlpress]                       | [Preview][mnmlpress-preview]               | minimal, flat UI color, single column. |
 | [MrZhang.me][mzm]                 | [Preview][mzmp]                            | Chinese |
 | [noLogo]                          | [Screenshots][noLogo-screenshots]          | minimalist, responsive
 | [object-octopress-theme][oot]     | [Preview][ootp]                            | Chinese |
@@ -55,6 +55,7 @@ Please include a link to the repo and a preview url for your theme.
 | [Reynard][reynardrepo]            | [Preview][reynardpreview]                  | A fork of the great looking [FoxSlide][foxr] -- this theme introduces a navbar, and a fresh new greyscale look
 | [Simplified][simplified]          | [Preview][simplified-preview]              | Clean, minimal and modern look theme with landing page|
 | [slash][slash]                    | [Preview][slashp]                          | |
+| [SoFreshAndSoGreen][SoFreshAndSoGreenSource]                    | [Preview][SoFreshAndSoGreenPreview]                          | Minimal, but oh so fresh and green.
 | [solarized][sol]                  | Screenshots: [dark][solp1], [light][solp2] | |
 | [tīˈpō][typo]                     | [Preview][typo-preview]                    | Minimal with a focus on copy and images |
 | [villainy]                        | [Screenshot][villainy-screenshot]          | |
@@ -178,3 +179,5 @@ Please help out by adding others.
 [simplified-preview]: http://yangweilim.com
 [MediumFoxSource]: https://github.com/sevenadrian/MediumFox
 [MediumFoxPreview]: http://adrianartiles.com/
+[SoFreshAndSoGreenSource]: https://github.com/johnkeith/sofreshandsogreen
+[SoFreshAndSoGreenPreview]: http://www.johnkeith.us/
