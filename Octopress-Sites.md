@@ -754,3 +754,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Bruno](http://blebon.com/) - Personal blog and the Mauritius Blog List.
 - [Too young too simple](http://joinjoy.me/blog) - Personal blog.
 - [Matt Nguyen](http://mattnguyen.me) - Personal blog about life and traveling.
+- [Jeremy Sutton](http://jeremyssutton.com) - Personal website and blog
