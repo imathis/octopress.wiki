@@ -1,6 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
-- [Rajat Khanduja](http://rajatkhanduja.com] - Personal profile and blog
+- [Rajat Khanduja](http://rajatkhanduja.com) - Personal profile and blog
 - [podabed.org](http://podabed.org) — Personal blog about me and my shitty cat;
 - [SkookumScript](http://SkookumScript.com/) - Simple yet powerful programming language for creating remarkable video games. (*custom theme*)
 - [Abhishek Luv](http://www.abhishekluv.in/) - [@abhishekluvtwee](https://twitter.com/AbhishekLuvTwee) Personal blog.
