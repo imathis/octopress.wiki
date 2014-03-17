@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- [Darryl Dias](http://darryl.revryl.com) - [@darryldias](https://github.com/DarrylDias) - Just another Linux user.
 - [BootConf 2014 Conference](http://bootconf.in/2014) - A conference on Free and Open Source Software in New Delhi, India
 - [DNA of the TUX](http://tuxdna.in/) - Personal website / blog.
 - [Rajat Khanduja](http://rajatkhanduja.com) - Personal profile and blog
