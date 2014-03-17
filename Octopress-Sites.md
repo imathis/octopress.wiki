@@ -5,6 +5,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [DNA of the TUX](http://tuxdna.in/) - Personal website / blog.
 - [Rajat Khanduja](http://rajatkhanduja.com) - Personal profile and blog
 - [podabed.org](http://podabed.org) — Personal blog about me and my shitty cat;
+- [Transcripts of the Anachronism](http://denver.revryl.com) - [@DenverDias](http://twitter.com/DenverDias) - Personal blog, personal thoughts - [GitHub](https://github.com/DenverDias)
 - [SkookumScript](http://SkookumScript.com/) - Simple yet powerful programming language for creating remarkable video games. (*custom theme*)
 - [Abhishek Luv](http://www.abhishekluv.in/) - [@abhishekluvtwee](https://twitter.com/AbhishekLuvTwee) Personal blog.
 - [George Mathieson](http://georgeam.com/blog/) - Personal blog.
