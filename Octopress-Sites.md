@@ -762,3 +762,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jeremy Sutton](http://jeremyssutton.com) - Personal website and blog
 - [Pradeep Sadanapalli](http://sadanapalli.com) - Personal blog about *NIX, Open Source, Technologies, Entrepreneurship and other random thoughts that I don't want to forget 
 - [David Souther](http://davidsouther.com) - Personal site about technology, science, & the world.
+- [nvd3.org](http://nvd3.org) - Examples and blog for [nvd3](https://github.com/novus/nvd3), a JS charting library.
