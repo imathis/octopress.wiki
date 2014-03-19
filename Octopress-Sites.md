@@ -761,3 +761,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Matt Nguyen](http://mattnguyen.me) - Personal blog about life and traveling.
 - [Jeremy Sutton](http://jeremyssutton.com) - Personal website and blog
 - [Pradeep Sadanapalli](http://sadanapalli.com) - Personal blog about *NIX, Open Source, Technologies, Entrepreneurship and other random thoughts that I don't want to forget 
+- [David Souther](http://davidsouther.com) - Personal site about technology, science, & the world.
