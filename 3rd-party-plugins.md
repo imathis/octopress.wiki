@@ -21,6 +21,7 @@
 - [Flickr Badge](https://github.com/chronon/Octopress-Flickr-Badge) - Display Flickr photos in the Octopress sidebar, with some configurable options. This plugin does not require a Flickr API key.
 - [Gamercard](https://github.com/mimshwright/octopress-gamercard-aside) - Add your XBox gamercard to your sidebar.
 - [Gravatar](https://github.com/joet3ch/gravatar-octopress) - Plugin to embed your Gravatar in the sidebar.
+- [Hovercard](https://github.com/afontaine/hovercard-octopress) - Plugin to embed your [Gravatar Hovercard](http://en.support.wordpress.com/gravatar-hovercards/) in the sidebar.
 - [Last.fm Recently listened tracks aside](https://github.com/roadhead/Octopress-LastFM-Aside) - This is a simple aside for Octopress that uses the Last.fm API to pull the most recently listened tracks from your account and displays it on the octopress sidebar.
 - [MailChimp Signup Aside](https://github.com/jwadhams/octopress_mailchimp_aside) - Use your Octopress blogs to drive readers to sign up for a MailChimp mailing list [See Demo](http://www.wingtiplabs.com/blog/)
 - [Monthly Archive](https://github.com/rcmdnk/monthly-archive) - Aside that shows Monthly Archive.
