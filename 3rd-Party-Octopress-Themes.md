@@ -32,6 +32,7 @@ Please include a link to the repo and a preview url for your theme.
 | [MediumFox][MediumFoxSource]      | [Preview][MediumFoxPreview]                | Focused, clean, and unique theme inspired by work like Medium and FoxSlide. Powered by the latest Bootstrap version and well-documented to make customization a breeze.
 | [minimalist]                      | [Preview][minimalist-preview]              | minimalist theme |
 | [minimized]                       | [Preview][minimized-preview]               | Another minimal white theme |
+| [Mjolvim]                         | [Preview][mjolvim-preview]                 | Simple, Minimal, Beautiful theme |
 | [mnml]                            | [Preview][overacker-me]                    | Yet another minimal theme based on whiterspace. |
 | [mnmlpress]                       | [Preview][mnmlpress-preview]               | minimal, flat UI color, single column. |
 | [MrZhang.me][mzm]                 | [Preview][mzmp]                            | Chinese |
@@ -145,6 +146,8 @@ Please help out by adding others.
 [reynardpreview]: http://blog.hyfather.com
 [minimized]: https://github.com/laurenceman/minimized
 [minimized-preview]: http://laurenceman.com
+[Mjolvim]: https://github.com/haya14busa/mjolvim-octotheme
+[mjolvim-preview]: http://haya14busa.com
 [villainy]: https://github.com/mikeclarke/villainy-octopress-theme
 [villainy-screenshot]: http://i.imgur.com/FTOIGnf.png
 [minimalist]: https://github.com/ryandeussing/octopress-minimalist
