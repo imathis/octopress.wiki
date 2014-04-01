@@ -40,6 +40,7 @@ Please include a link to the repo and a preview url for your theme.
 | [object-octopress-theme][oot]     | [Preview][ootp]                            | Chinese |
 | [oct2][oct2]                      | [Preview][oct2p]                        | |
 | [oct2-orange][oct2-o]             | [Screenshot][oct2-op]                      | |
+| [OctoFound][octofound]            | [Preview][octofoundp]                      | responsive & highly customizable Foundation 5 theme |
 | [Octoflat][octoflat]              | [Preview][octoflat-preview]                | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme |
 | [octoflow]                        | [Preview][octoflow-preview]                | minimalist/responsive with some basic animation (hit 'change' in footer to see default color pattern) |
 | [octogray]                        | [Preview][octogray-preview]                | Gray calm theme. Attached setup script helps you to setup with some 3rd party plugins. |
@@ -134,6 +135,8 @@ Please help out by adding others.
 [whitespacep]: http://lucaslew.com
 [whiterspace]: https://github.com/mjhea0/whiterspace
 [whiterspacep]: http://mherman.org/
+[octofound]: https://github.com/annejohnson/octofound
+[octofoundp]: http://octofound.annekjohnson.com/
 [octopressflat]: http://github.com/alexharris/octopress-flat/
 [octopressflatp]: https://github.com/alexharris/octopress-flat/
 [octoflat]: http://github.com/alexgaribay/octoflat
