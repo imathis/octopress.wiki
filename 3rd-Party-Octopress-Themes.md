@@ -11,6 +11,7 @@ Please include a link to the repo and a preview url for your theme.
 | ------ | -------- | ------ |
 | [default][default]                | [Preview][defaultp]                        | Very simple, pure and responsive theme |
 | [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | Minimal and responsive |
+| [Bold-and-Blue][Bold-and-Blue-source]                    | [Preview][Bold-and-Blue-preview]                          | Bold. Blue. Minimal.
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
 | [calm-shallow-sea]                | [Preview][calm-shallow-sea-preview]        | Simple, responsive theme. |
 | [CleanPress][cleanpress]          | [Preview][cleanpressp]                     | An Elegant, clean, white theme forked from the OctoPress Slash Theme |
@@ -186,4 +187,6 @@ Please help out by adding others.
 [MediumFoxSource]: https://github.com/sevenadrian/MediumFox
 [MediumFoxPreview]: http://adrianartiles.com/
 [SoFreshAndSoGreenSource]: https://github.com/johnkeith/sofreshandsogreen
-[SoFreshAndSoGreenPreview]: http://www.johnkeith.us/
+[SoFreshAndSoGreenPreview]: http://sofreshandsogreen.herokuapp.com/
+[Bold-and-Blue-source]: https://github.com/johnkeith/boldandblue
+[Bold-and-Blue-preview]: http://johnkeith.us
