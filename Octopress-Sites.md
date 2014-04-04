@@ -765,3 +765,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [nvd3.org](http://nvd3.org) - Examples and blog for [nvd3](https://github.com/novus/nvd3), a JS charting library.
 - [Dean Andreakis](http://deanware.io) - random musings about Apple, Technology, and life in general.
 - [Logic, Types and Spaces](http://siddhartha-gadgil.github.io) - Logic and Type theory building up towards Homotopy Type theory.
+- [Chris O'Brien](http://obriencj.preoccupied.net) - development on personal projects in Python and lisp
