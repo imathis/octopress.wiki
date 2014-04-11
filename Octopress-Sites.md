@@ -484,7 +484,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Compass-blueprint.org](http://compass-blueprint.org) - A CSS Framework extension for Compass.
 - [Swy.me](http://swy.me) - A blog about designing websites, local brews & gadgets.
 - [Larry Price](http://larryprice.github.com/) - Technical programming blog.
-- [Mufid](http://mufid.github.com/) - Personal programming and hacking stuff
+- [Mufid](http://mufid.github.io/blog/) - Personal programming and hacking stuff (Bahasa Indonesia / English)
 - [Goofansu](http://goofansu.com/) - Personal blog about Erlang
 - [Masayuki Hatta a.k.a. mhatta](http://www.mhatta.org/) - Personal blog from Japan
 - [CosmologyTaskForce](http://cosmologytaskforce.github.com/CosmologyTaskForce) - A site for Cosmology surveys and probes
