@@ -766,3 +766,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Dean Andreakis](http://deanware.io) - random musings about Apple, Technology, and life in general.
 - [Logic, Types and Spaces](http://siddhartha-gadgil.github.io) - Logic and Type theory building up towards Homotopy Type theory.
 - [Chris O'Brien](http://obriencj.preoccupied.net) - development on personal projects in Python and lisp
+- [Amjad Ali](http://amjd.github.io) - Personal blog, generally related to technology.
