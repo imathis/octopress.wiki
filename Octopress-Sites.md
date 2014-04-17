@@ -280,7 +280,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Газета «Шум»](http://first.gazeta-shum.ru) - Archive of a local russian webzine (customized a bit to add categories to the sidebar)
 - [P. F. Hawkins' Dot-Com](http://pfhawkins.com) - Personal blog, emphasis on writing and stories
 - [The Hiltmon](http://www.hiltmon.com) - Software Design, Development, links to great articles and some odd rants.
-- [Fung Kong](http://www.oraclema.com) - Fung's DBA World,一个默默无闻的Oracle DBA，记录技术学习过程。
 - [Fnord](http://fnord.phfactor.net) - Personal blog, a mixture of tech and commentary.
 - [Glide Note](http://blog.glidenote.com/) - Akira Maeda's Tech Blog in Japanese.CentOS,Scientific Linux. (theme customized)
 - [dch](http://muse.net.nz/) - Dave Cottlehuber's Musings, CouchDB, personal, open data
@@ -767,3 +766,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Logic, Types and Spaces](http://siddhartha-gadgil.github.io) - Logic and Type theory building up towards Homotopy Type theory.
 - [Chris O'Brien](http://obriencj.preoccupied.net) - development on personal projects in Python and lisp
 - [Amjad Ali](http://amjd.github.io) - Personal blog, generally related to technology.
+- [Fung Kong](http://www.oraclema.com) - Fung's DBA World,Oracle DBA学习笔记。
