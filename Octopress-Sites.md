@@ -1,5 +1,4 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
--[Fung Kong](http://www.oraclema.com) -Personal blog,简体中文
 - [Darryl Dias](http://darryl.revryl.com) - [@darryldias](https://github.com/DarrylDias) - Just another Linux user.
 - [BootConf 2014 Conference](http://bootconf.in/2014) - A conference on Free and Open Source Software in New Delhi, India
 - [DNA of the TUX](http://tuxdna.in/) - Personal website / blog.
@@ -281,6 +280,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Газета «Шум»](http://first.gazeta-shum.ru) - Archive of a local russian webzine (customized a bit to add categories to the sidebar)
 - [P. F. Hawkins' Dot-Com](http://pfhawkins.com) - Personal blog, emphasis on writing and stories
 - [The Hiltmon](http://www.hiltmon.com) - Software Design, Development, links to great articles and some odd rants.
+- [Fung Kong](http://www.oraclema.com) - Fung's DBA World,一个默默无闻的Oracle DBA，记录技术学习过程。
 - [Fnord](http://fnord.phfactor.net) - Personal blog, a mixture of tech and commentary.
 - [Glide Note](http://blog.glidenote.com/) - Akira Maeda's Tech Blog in Japanese.CentOS,Scientific Linux. (theme customized)
 - [dch](http://muse.net.nz/) - Dave Cottlehuber's Musings, CouchDB, personal, open data
