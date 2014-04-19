@@ -769,3 +769,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Fung Kong](http://www.oraclema.com) - Fung's DBA World,Oracle DBA学习笔记。
 - [Giovanin Cortes](http://giovannicortes.com) - Personal blog, generally related to iOS and OS X.
 - [Luke's Hikes](http://hiking.bearl.me) - Hiking and Outdoors Adventures.
+- [Adler's Cave](http://adlermedrado.com.br) - Programming, Politics and other Random Stuff
