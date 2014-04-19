@@ -768,3 +768,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Amjad Ali](http://amjd.github.io) - Personal blog, generally related to technology.
 - [Fung Kong](http://www.oraclema.com) - Fung's DBA World,Oracle DBA学习笔记。
 - [Giovanin Cortes](http://giovannicortes.com) - Personal blog, generally related to iOS and OS X.
+- [Luke's Hikes](http://hiking.bearl.me) - Hiking and Outdoors Adventures.
