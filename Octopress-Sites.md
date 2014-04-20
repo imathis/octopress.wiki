@@ -770,3 +770,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Giovanin Cortes](http://giovannicortes.com) - Personal blog, generally related to iOS and OS X.
 - [Luke's Hikes](http://hiking.bearl.me) - Hiking and Outdoors Adventures.
 - [Adler's Cave](http://adlermedrado.com.br) - Programming, Politics and other Random Stuff
+- [Bits on Bits on Bits](http://bitsonbitsonbits.com) - Personal website and blog
