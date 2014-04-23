@@ -14,6 +14,7 @@ Please include a link to the repo and a preview url for your theme.
 | [Bold-and-Blue][Bold-and-Blue-source]                    | [Preview][Bold-and-Blue-preview]                          | Bold. Blue. Minimal.
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
 | [calm-shallow-sea]                | [Preview][calm-shallow-sea-preview]        | Simple, responsive theme. |
+| [casper]                          | [Screenshot][casper-preview]               | An octopress port of Ghost's Casper theme.
 | [CleanPress][cleanpress]          | [Preview][cleanpressp]                     | An Elegant, clean, white theme forked from the OctoPress Slash Theme |
 | [compbits][compbits]              | [Preview][compbitsp]                       | Chinese |
 | [DarkStripes][darkstripes] (was [Alessandro Melandri's blog][amb]) | [Preview][ambp] | Updated, now it's a full theme|
@@ -190,3 +191,5 @@ Please help out by adding others.
 [SoFreshAndSoGreenPreview]: http://sofreshandsogreen.herokuapp.com/
 [Bold-and-Blue-source]: https://github.com/johnkeith/boldandblue
 [Bold-and-Blue-preview]: http://johnkeith.us
+[casper]: http://github.com/jmromer/casper
+[casper-preview]: http://s3.amazonaws.com/gh_pages/casper/screen1.jpg
