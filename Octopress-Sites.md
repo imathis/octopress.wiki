@@ -772,3 +772,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Adler's Cave](http://adlermedrado.com.br) - Programming, Politics and other Random Stuff
 - [Bits on Bits on Bits](http://bitsonbitsonbits.com) - Personal website and blog
 - [生命之氢](http://shengmingzhiqing.com) - 中文 Hailong Hao's 2nd Personal blog.
+- [Raj Rathore](http://www.rajrathore.com) - A Personal Blog
