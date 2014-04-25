@@ -20,6 +20,7 @@
 - [Flattr This](https://github.com/PartTimeLegend/octopress-flattr-donation-aside) - Adds an option to use [Flattr](http://www.flattr.com) on your site. [See demo](http://www.parttimelegend.co.uk).
 - [Flickr Badge](https://github.com/chronon/Octopress-Flickr-Badge) - Display Flickr photos in the Octopress sidebar, with some configurable options. This plugin does not require a Flickr API key.
 - [Gamercard](https://github.com/mimshwright/octopress-gamercard-aside) - Add your XBox gamercard to your sidebar.
+- [Goodreads Status](https://github.com/ryanlanciaux/octo-goodreads-status) - Displays recent [Goodreads](http://www.goodreads.com) status updates.
 - [Gravatar](https://github.com/joet3ch/gravatar-octopress) - Plugin to embed your Gravatar in the sidebar.
 - [Hovercard](https://github.com/afontaine/hovercard-octopress) - Plugin to embed your [Gravatar Hovercard](http://en.support.wordpress.com/gravatar-hovercards/) in the sidebar.
 - [Last.fm Recently listened tracks aside](https://github.com/roadhead/Octopress-LastFM-Aside) - This is a simple aside for Octopress that uses the Last.fm API to pull the most recently listened tracks from your account and displays it on the octopress sidebar.
@@ -30,8 +31,9 @@
 - [paper.li headlines widget](https://github.com/rajeshpg/octopress-paperli) - Plugin to embed a [paper.li](http://paper.li) widget in the sidebar.  
 - [Stackoverflow flair aside](https://github.com/viggiosoft/stackoverflow-octopress) - Simple plug-in to add the stack overflow flair in the blog aside
 - [Stickers](https://github.com/polinom/stickers-octopress) - Plugin allows to place your favorit brand icons into aside area.  [See Demo](http://polynec.com/)
+- [Treehouse Badges](https://github.com/johnkeith/TreehouseBadgesOctopress) - Widget for displaying your Treehouse badges in the sidebar
 - [Twitter generated "about me" aside](https://github.com/dharFr/octo-about-me-from-twitter#octo-about-me-from-twitter) - Loads a few data from your twitter profile (avatar, name, location & description) and displays it on the octopress sidebar.
-- [Goodreads Status](https://github.com/ryanlanciaux/octo-goodreads-status) - Displays recent [Goodreads](http://www.goodreads.com) status updates.
+
 
 ## Asset pipelines
 - [jekyll-assets](https://github.com/ixti/jekyll-assets/) - Rails-alike assets pipelines for Jekyll/Octopress
