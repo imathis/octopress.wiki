@@ -59,14 +59,15 @@ Please include a link to the repo and a preview url for your theme.
 | [Reynard][reynardrepo]            | [Preview][reynardpreview]                  | A fork of the great looking [FoxSlide][foxr] -- this theme introduces a navbar, and a fresh new greyscale look
 | [Simplified][simplified]          | [Preview][simplified-preview]              | Clean, minimal and modern look theme with landing page|
 | [slash][slash]                    | [Preview][slashp]                          | |
+| [SmallFox]                        | [Preview][SmallFox-preview]                | A fork of the beautiful MediumFox. |
 | [SoFreshAndSoGreen][SoFreshAndSoGreenSource]                    | [Preview][SoFreshAndSoGreenPreview]                          | Minimal, but oh so fresh and green.
 | [solarized][sol]                  | Screenshots: [dark][solp1], [light][solp2] | |
-| [tīˈpō][typo]                     | [Preview][typo-preview]                    | Minimal with a focus on copy and images |
+| [ti'po][typo]                     | [Preview][typo-preview]                    | Minimal with a focus on copy and images |
 | [villainy]                        | [Screenshot][villainy-screenshot]          | |
 | [WhiteLake][whitelake]            | [Preview][whitelakep]                      | Octopress theme derived from Wordpress' Twenty Twelve |
 | [whiterspace][whiterspace]        | [Preview][whiterspacep]                    | Another minimal theme. Based on Whitespace |
 | [Whitespace][whitespace]          | [Preview][whitespacep]                     | Minimal white theme |
-| [YinYang][yinyang]                | [Preview][qingwang]                        | YinYang (陰陽) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
+| [YinYang][yinyang]                | [Preview][qingwang]                        | YinYang (??) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
 
 Please help out by adding others.
 [default]: https://github.com/podabed/default
@@ -193,3 +194,5 @@ Please help out by adding others.
 [Bold-and-Blue-preview]: http://johnkeith.us
 [casper]: http://github.com/jmromer/casper
 [casper-preview]: http://s3.amazonaws.com/gh_pages/casper/screen1.jpg
+[SmallFox]: https://github.com/lmm/SmallFox
+[SmallFox-preview]: http://laurenceman.com
