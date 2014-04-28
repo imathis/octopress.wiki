@@ -33,7 +33,7 @@ Please include a link to the repo and a preview url for your theme.
 | [mathy]                           | [Screenshots][mathy-screenshots]           | Minimalist theme with MathJax support |
 | [MediumFox][MediumFoxSource]      | [Preview][MediumFoxPreview]                | Focused, clean, and unique theme inspired by work like Medium and FoxSlide. Powered by the latest Bootstrap version and well-documented to make customization a breeze.
 | [minimalist]                      | [Preview][minimalist-preview]              | minimalist theme |
-| [minimized]                       | [Preview][minimized-preview]               | Another minimal white theme |
+| [minimized]                       | [Screenshots][minimized-preview]           | Another minimal white theme |
 | [Mjolvim]                         | [Preview][mjolvim-preview]                 | Simple, Minimal, Beautiful theme |
 | [mnml]                            | [Preview][overacker-me]                    | Yet another minimal theme based on whiterspace. |
 | [mnmlpress]                       | [Preview][mnmlpress-preview]               | minimal, flat UI color, single column. |
@@ -151,7 +151,7 @@ Please help out by adding others.
 [reynardrepo]: https://github.com/hyfather/reynard
 [reynardpreview]: http://blog.hyfather.com
 [minimized]: https://github.com/laurenceman/minimized
-[minimized-preview]: http://laurenceman.com
+[minimized-preview]: https://github.com/lmm/minimized#screenshots
 [Mjolvim]: https://github.com/haya14busa/mjolvim-octotheme
 [mjolvim-preview]: http://haya14busa.com
 [villainy]: https://github.com/mikeclarke/villainy-octopress-theme
