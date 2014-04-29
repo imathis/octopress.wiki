@@ -775,3 +775,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Fotsies Technology Blog](http://fgimian.github.io/) - A technology and coding blog primarily focused on Python development.
 - [Robert Brame](http://rwbrame.com) - academic and research site
 - [Daniel Kronovet](https://kronosapiens.github.io/) - development and technical blog
+- [Philip Nguyen](https://blog.ninjacorner.com) - Personal blog on development and other rants.
