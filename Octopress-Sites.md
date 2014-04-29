@@ -773,6 +773,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [生命之氢](http://shengmingzhiqing.com) - 中文 Hailong Hao's 2nd Personal blog.
 - [Raj Rathore](http://www.rajrathore.com) - A Personal Blog
 - [Fotsies Technology Blog](http://fgimian.github.io/) - A technology and coding blog primarily focused on Python development.
-- [Robert Brame](http://rwbrame.com) - academic and research site
+- [Robert Brame](http://rwbrame.github.io) - academic and research site
 - [Daniel Kronovet](https://kronosapiens.github.io/) - development and technical blog
 - [Philip Nguyen](https://blog.ninjacorner.com) - Personal blog on development and other rants.
