@@ -78,6 +78,7 @@
 - [SociaLink](https://github.com/hemanth/octopress-socialink/) - Easily link social media handles.
 - [500px Liquid Tag](https://github.com/3c7/jekyll-500px-tag/) - Link to a specific 500px.com Photo via Liquid Tag
 - [Bootstrap Modal](https://github.com/rayfaddis/octopress-BootstrapModal) - Implements a clickable thumbnail image for pages and posts which displays the full image in a popup Bootstrap modal dialog.
+- [Octopress Add Original Link](https://github.com/minghub/octopress-add-original-link.git) - This is a plugin to add the original link after the post.
 
 ## Navigation & organization
 - [Asset Path Tag](https://github.com/samrayner/jekyll-asset-path-plugin) - Allows organisation of assets into subdirectories by outputting a path for a given asset file relative to the current post or page.
