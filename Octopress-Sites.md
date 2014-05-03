@@ -777,3 +777,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Robert Brame](http://rwbrame.github.io) - academic and research site
 - [Daniel Kronovet](https://kronosapiens.github.io/) - development and technical blog
 - [Philip Nguyen](https://blog.ninjacorner.com) - Personal blog on development and other rants.
+- [随心小筑](https://jser.it) - A Personal Blog Writen In Chinese.
