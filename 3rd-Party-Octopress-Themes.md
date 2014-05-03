@@ -68,6 +68,7 @@ Please include a link to the repo and a preview url for your theme.
 | [whiterspace][whiterspace]        | [Preview][whiterspacep]                    | Another minimal theme. Based on Whitespace |
 | [Whitespace][whitespace]          | [Preview][whitespacep]                     | Minimal white theme |
 | [YinYang][yinyang]                | [Preview][qingwang]                        | YinYang (??) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
+| [simple][simple]          | [Preview][simpleP]                     | Simple, fresh, Minimal |
 
 Please help out by adding others.
 [default]: https://github.com/podabed/default
@@ -196,3 +197,5 @@ Please help out by adding others.
 [casper-preview]: http://s3.amazonaws.com/gh_pages/casper/screen1.jpg
 [SmallFox]: https://github.com/lmm/SmallFox
 [SmallFox-preview]: http://laurenceman.com
+[simple]: https://github.com/chuguixin/simple
+[simpleP]: http://jser.it
