@@ -44,7 +44,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Hemanth.HM](http://h3manth.com/new) - Experiments on web, CLI, GNU/Linux and more
 - [Ashok Nair](http://www.ashoknair.com) - Ashok Nair's blog
 - [Murphy Randle](http://www.murphyrandle.com) - Murphy Randle's blog
-- [Zombie Process](http://www.emilsoman.com) - Emil Soman's blog
 - [Scientific Nerd](http://www.jonathangross.de) - Computational Physics blog
 - [XguoX](http://xguox.me/) - XguoX's personal blog. 中文
 - [Code Beer Startups](http://codebeerstartups.com) -  Ruby on Rails and backbone js blog and other related tips and tricks.
