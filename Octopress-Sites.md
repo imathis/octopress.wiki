@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [KodingLabs] (http://kodinglabs.com) - Personal website / blog.
 - [Peter Hoang](http://lantern77.github.io) - Personal blog-Student
 - [Darryl Dias](http://darryl.revryl.com) - [@darryldias](https://github.com/DarrylDias) - Just another Linux user.
 - [BootConf 2014 Conference](http://bootconf.in/2014) - A conference on Free and Open Source Software in New Delhi, India
