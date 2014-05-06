@@ -185,7 +185,7 @@ Please help out by adding others.
 [octogray-preview]: http://rcmdnk.github.io/
 [respectMattt]: https://github.com/midnightSuyama/respectMattt
 [respectMattt-preview]: http://midnightsuyama.org
-[simplified]: https://github.com/yangweilim/simplified
+[simplified]: https://github.com/yang-wei/simplified
 [simplified-preview]: http://yangweilim.com
 [MediumFoxSource]: https://github.com/sevenadrian/MediumFox
 [MediumFoxPreview]: http://adrianartiles.com/
