@@ -9,7 +9,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Transcripts of the Anachronism](http://denver.revryl.com) - [@DenverDias](http://twitter.com/DenverDias) - Personal blog, personal thoughts - [GitHub](https://github.com/DenverDias)
 - [SkookumScript](http://SkookumScript.com/) - Simple yet powerful programming language for creating remarkable video games. (*custom theme*)
 - [Abhishek Luv](http://www.abhishekluv.in/) - [@abhishekluvtwee](https://twitter.com/AbhishekLuvTwee) Personal blog.
-- [George Mathieson](http://georgeam.com/blog/) - Personal blog.
 - [Magnetic Field Notes](http://jeremynealbrown.github.io/) - [@jeremynealbrown]
 (https://twitter.com/jeremynealbrown) Development blog about complexity science, audio synthesis and other musings
 - [TeXnical Details](http://vermiculus.github.io) - [@vermiculus](http://twitter.com/verimculus)
