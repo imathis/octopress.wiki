@@ -778,3 +778,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Philip Nguyen](https://blog.ninjacorner.com) - Personal blog on development and other rants.
 - [随心小筑](https://jser.it) - A Personal Blog Writen In Chinese.
 - [Jake Zimmerman](http://blog.zimmerman.io) - A personal blog of nifty tricks and messy hacks
+- [DreamRunner](http://dreamrunner.org/) - development and technical blog.
