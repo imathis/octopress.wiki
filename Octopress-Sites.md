@@ -780,3 +780,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jake Zimmerman](http://blog.zimmerman.io) - A personal blog of nifty tricks and messy hacks
 - [DreamRunner](http://dreamrunner.org/) - development and technical blog.
 - [Zigang Xiao](http://blog.ivansiu.com) - Personal. Mostly tech, math, PhD life and my hobbies (guitar+dancing).
+- [Bill Patrianakos] (http://billpatrianakos.me) - A blog that brings beginner level devs to expert level.
