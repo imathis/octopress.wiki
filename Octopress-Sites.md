@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Heardmont](http://www.heardmont.com) - Blog on coding and energy
 - [KodingLabs] (http://kodinglabs.com) - Personal website / blog.
 - [Peter Hoang](http://lantern77.github.io) - Personal blog-Student
 - [Darryl Dias](http://darryl.revryl.com) - [@darryldias](https://github.com/DarrylDias) - Just another Linux user.
