@@ -69,6 +69,7 @@ Please include a link to the repo and a preview url for your theme.
 | [Whitespace][whitespace]          | [Preview][whitespacep]                     | Minimal white theme |
 | [YinYang][yinyang]                | [Preview][qingwang]                        | YinYang (??) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
 | [simple][simple]          | [Preview][simpleP]                     | Simple, fresh, Minimal |
+| [Jin][Jin]          | [Preview][JinP]                     | Responsive, clean and elegant|
 
 Please help out by adding others.
 [default]: https://github.com/podabed/default
@@ -199,3 +200,5 @@ Please help out by adding others.
 [SmallFox-preview]: http://laurenceman.com
 [simple]: https://github.com/chuguixin/simple
 [simpleP]: http://jser.it
+[Jin]: https://github.com/lijinma/jin
+[JinP]: http://www.lijinma.com
