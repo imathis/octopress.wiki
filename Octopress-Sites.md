@@ -783,3 +783,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Zigang Xiao](http://blog.ivansiu.com) - Personal. Mostly tech, math, PhD life and my hobbies (guitar+dancing).
 - [Bill Patrianakos] (http://billpatrianakos.me) - A blog that brings beginner level devs to expert level.
 - [Yous](http://yous.be) - [@yous](https://github.com/yous) Blog for hackers.
+- [naxoc.net](http://naxoc.net) - [@naxoc](https://github.com/naxoc) Webdev, Drupal, Programming.
