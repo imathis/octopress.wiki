@@ -24,6 +24,7 @@ Please include a link to the repo and a preview url for your theme.
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
 | [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
 | [Greyjoy][greyjoy]                | [Preview][greyjoy-preview]                 | minimalistic theme, single column |
+| [HPSTR][HPSTR]                    | [Preview 1][hpstr-preview1], [Preview 2][hpstr-preview2] | Modern, snappy, no fuss theme with gorgeous hero images, based on the Jekyll theme by [mmistakes][mmistakes] |
 | [ji-octopress-theme][jot]         | [Preview][jotp]                            | |
 | [justin-kelly]                    | [Preview][justin-kelly-preview]            | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
 | [Königspress][koenigspress]       | [Preview][koenigspressp]                   | Elegant and visually well-suited for longer texts; minimal, centered, single-column, typography-oriented.  |
@@ -202,3 +203,7 @@ Please help out by adding others.
 [simpleP]: http://jser.it
 [Jin]: https://github.com/lijinma/jin
 [JinP]: http://www.lijinma.com
+[HPSTR]: https://github.com/Z1MM32M4N/hpstr-theme/
+[hpstr-preview1]: http://blog.zimmerman.io/
+[hpstr-preview2]: http://mmistakes.github.io/hpstr-jekyll-theme/
+[mmistakes]: https://github.com/mmistakes
