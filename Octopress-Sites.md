@@ -784,3 +784,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Bill Patrianakos] (http://billpatrianakos.me) - A blog that brings beginner level devs to expert level.
 - [Yous](http://yous.be) - [@yous](https://github.com/yous) Blog for hackers.
 - [naxoc.net](http://naxoc.net) - Webdev, Drupal, Programming.
+- [René van Mil](http://vanmil.org) - [@rvanmil](https://github.com/rvanmil) - Personal blog.
