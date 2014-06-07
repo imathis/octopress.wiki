@@ -785,3 +785,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Yous](http://yous.be) - [@yous](https://github.com/yous) Blog for hackers.
 - [naxoc.net](http://naxoc.net) - Webdev, Drupal, Programming.
 - [René van Mil](http://vanmil.org) - [@rvanmil](https://github.com/rvanmil) - Personal blog.
+- [Rajanand Ilangovan](http://rajanand.herokuapp.com) - Personal blog on data warehousing and business intelligence.
