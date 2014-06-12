@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Adrian Chen](http://adrianchen.co.uk/) - Personal blog / rants.
 - [Heardmont](http://www.heardmont.com) - Blog on coding and energy
 - [KodingLabs] (http://kodinglabs.com) - Personal website / blog.
 - [Peter Hoang](http://lantern77.github.io) - Personal blog-Student
