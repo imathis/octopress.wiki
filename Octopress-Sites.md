@@ -770,6 +770,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Fung Kong](http://www.oraclema.com) - Fung's DBA World,Oracle DBA学习笔记。
 - [Giovanin Cortes](http://giovannicortes.com) - Personal blog, generally related to iOS and OS X.
 - [Luke's Hikes](http://hiking.bearl.me) - Hiking and Outdoors Adventures.
+- [James Drury](http://jdrur.com) - Personal blog
 - [Adler's Cave](http://adlermedrado.com.br) - Programming, Politics and other Random Stuff
 - [Bits on Bits on Bits](http://bitsonbitsonbits.com) - Personal website and blog
 - [生命之氢](http://shengmingzhiqing.com) - 中文 Hailong Hao's 2nd Personal blog.
