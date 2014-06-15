@@ -789,4 +789,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Rajanand Ilangovan](http://rajanand.herokuapp.com) - Personal blog on data warehousing and business intelligence.
 - [Blog 1](http://vincenttam.github.io) - A personal blog, mostly about math and using free software.
 - [Jatin Dhankhar](http://jatindhankhar.in) - Personal  Blog (Weblog of JD )
-[Simone Web Design](http://simonewebdesign.it) - Tips & Tricks about Ruby, Rails, JavaScript and open source software.
+- [Simone Web Design](http://simonewebdesign.it) - Tips & Tricks about Ruby, Rails and JavaScript
