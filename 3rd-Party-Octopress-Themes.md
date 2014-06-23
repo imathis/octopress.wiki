@@ -47,6 +47,7 @@ Please include a link to the repo and a preview url for your theme.
 | [Octoflat][octoflat]              | [Preview][octoflat-preview]                | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme |
 | [octoflow]                        | [Preview][octoflow-preview]                | minimalist/responsive with some basic animation (hit 'change' in footer to see default color pattern) |
 | [octogray]                        | [Preview][octogray-preview]                | Gray calm theme. Attached setup script helps you to setup with some 3rd party plugins. |
+| [octollax]                        | [Screenshot][octollax-screenshot]          | Octopress Theme with a dab of parallax
 | [Octoplate]                       | [Screenshots][Octoplate-screenshots]       | Based on Twitter Bootstrap 3, Responsive, Easily Customizable 
 | [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
 | [octopress-design][geekslondon]   | [Preview here ][geeks] or [here][barcamp]  | |
@@ -207,3 +208,5 @@ Please help out by adding others.
 [hpstr-preview1]: http://blog.zimmerman.io/
 [hpstr-preview2]: http://mmistakes.github.io/hpstr-jekyll-theme/
 [mmistakes]: https://github.com/mmistakes
+[octollax]: https://github.com/maverick2000/octollax
+[octollax-screenshot]: https://raw.githubusercontent.com/maverick2000/octollax/master/octollax_theme_screenshots/parallax_demo.gif
