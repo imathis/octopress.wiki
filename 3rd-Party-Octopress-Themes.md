@@ -59,7 +59,7 @@ Please include a link to the repo and a preview url for your theme.
 | [readify]                         | [Preview][readify-demo]                    | A clean and responsive theme focused on readability
 | [respectMattt]                    | [Preview][respectMattt-preview]            | Inspired by the mattt |
 | [Reynard][reynardrepo]            | [Preview][reynardpreview]                  | A fork of the great looking [FoxSlide][foxr] -- this theme introduces a navbar, and a fresh new greyscale look
-| [Simplified][simplified]          | [Preview][simplified-preview]              | Clean, minimal and modern look theme with landing page|
+| [Simplified][simplified]          | [Preview][simplified-preview]              ||
 | [slash][slash]                    | [Preview][slashp]                          | |
 | [SmallFox]                        | [Preview][SmallFox-preview]                | A fork of the beautiful MediumFox. |
 | [SoFreshAndSoGreen][SoFreshAndSoGreenSource]                    | [Preview][SoFreshAndSoGreenPreview]                          | Minimal, but oh so fresh and green.
