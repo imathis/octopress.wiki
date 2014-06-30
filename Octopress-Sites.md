@@ -1,5 +1,4 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
-- [Forrest Chang](http://forrestchang.github.io) - Personal blog / I am not a geek.
 - [MarkRailton](http://markrailton.com) - Personal blog and soon to be portfolio of web developer [@railto](https://twitter.com/railto)
 - [DataJujitsu](http://www.datajujitsu.co.uk) - Data, Stats & Code blog by [@datajujitsu](http://twitter.com/datajujitsu)
 - [Adrian Chen](http://adrianchen.co.uk/) - Personal blog / rants.
@@ -793,3 +792,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Blog 1](http://vincenttam.github.io) - A personal blog, mostly about math and using free software.
 - [Jatin Dhankhar](http://jatindhankhar.in) - Personal  Blog (Weblog of JD )
 - [Simone Web Design](http://simonewebdesign.it) - Tips & Tricks about Ruby, Rails and JavaScript
+- [Forrest Chang](http://forrestchang.github.io) - Personal blog / I am not a geek.
