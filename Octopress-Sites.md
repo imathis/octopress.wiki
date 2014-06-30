@@ -793,3 +793,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jatin Dhankhar](http://jatindhankhar.in) - Personal  Blog (Weblog of JD )
 - [Simone Web Design](http://simonewebdesign.it) - Tips & Tricks about Ruby, Rails and JavaScript
 - [Forrest Chang](http://forrestchang.github.io) - Personal blog / I am not a geek.
+- [AC Grama] (http://acgrama.github.io/blog) - Computer science and hobby electronics, plus general geekery.
