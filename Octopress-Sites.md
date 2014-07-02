@@ -746,7 +746,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Avi Das](http://aviadas.com) - Personal blog about coding, hackathons and else
 - [Alnoor Pirani](http://alnoorpirani.com) - Personal blog about coding and technology
 - [Polina Soshnin](http://psoshnin.github.io) - Personal blog using [CleanPress](https://github.com/macjasp/cleanpress) theme. 
-- [Nick Land](http://nickland.me) - Personal blog about development and technology
+- [Nick Land](http://ndland.github.io) - Personal blog about development and technology
 - [Mohankumar Swaminathan](http://blog.smartmohi.com) - Personal blog from [@smartmohi](https://github.com/smartmohi)
 - [el blog del profe](http://hsigrist.github.io/blog/) - Personal Academic blog about Mathematics & Statistics
 - [IO Project](http://www.ioproject.com.br) - Blog about Programming, Linux and Eletronics.
