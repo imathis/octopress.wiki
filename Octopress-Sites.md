@@ -794,3 +794,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Simone Web Design](http://simonewebdesign.it) - Tips & Tricks about Ruby, Rails and JavaScript
 - [Forrest Chang](http://forrestchang.github.io) - Personal blog / I am not a geek.
 - [AC Grama] (http://acgrama.github.io/blog) - Computer science and hobby electronics, plus general geekery.
+- [不会开机的男孩](http://studentdeng.github.io) - Personal blog on iOS and life experience.
