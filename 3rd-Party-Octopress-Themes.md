@@ -43,6 +43,7 @@ Please include a link to the repo and a preview url for your theme.
 | [object-octopress-theme][oot]     | [Preview][ootp]                            | Chinese |
 | [oct2][oct2]                      | [Preview][oct2p]                        | |
 | [oct2-orange][oct2-o]             | [Screenshot][oct2-op]                      | |
+| [octoair][octoair]                | [Preview][octoairp]                        | A fork of the great looking [Octostrap3][octostrap3] -- Simple |
 | [OctoFound][octofound]            | [Preview][octofoundp]                      | responsive & highly customizable Foundation 5 theme |
 | [Octoflat][octoflat]              | [Preview][octoflat-preview]                | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme |
 | [octoflow]                        | [Preview][octoflow-preview]                | minimalist/responsive with some basic animation (hit 'change' in footer to see default color pattern) |
@@ -210,3 +211,5 @@ Please help out by adding others.
 [mmistakes]: https://github.com/mmistakes
 [octollax]: https://github.com/maverick2000/octollax
 [octollax-screenshot]: https://raw.githubusercontent.com/maverick2000/octollax/master/octollax_theme_screenshots/parallax_demo.gif
+[octoair]: https://github.com/syui/syui.github.io/tree/theme
+[octoairp]: http://syui.github.io/
