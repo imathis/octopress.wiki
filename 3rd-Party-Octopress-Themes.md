@@ -9,7 +9,6 @@ Please include a link to the repo and a preview url for your theme.
 
 |  Theme |  Preview |  Notes |
 | ------ | -------- | ------ |
-| [default][default]                | [Preview][defaultp]                        | Very simple, pure and responsive theme |
 | [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | Minimal and responsive |
 | [Bold-and-Blue][Bold-and-Blue-source]                    | [Preview][Bold-and-Blue-preview]                          | Bold. Blue. Minimal.
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
@@ -18,17 +17,19 @@ Please include a link to the repo and a preview url for your theme.
 | [CleanPress][cleanpress]          | [Preview][cleanpressp]                     | An Elegant, clean, white theme forked from the OctoPress Slash Theme |
 | [compbits][compbits]              | [Preview][compbitsp]                       | Chinese |
 | [DarkStripes][darkstripes] (was [Alessandro Melandri's blog][amb]) | [Preview][ambp] | Updated, now it's a full theme|
+| [default][default]                | [Preview][defaultp]                        | Very simple, pure and responsive theme |
 | [DotMin][dotmin] | [Preview][dotkrnl-demo] | Minimal, responsive, animation sidebar
 | [Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
 | [Fabric][fabric]                  | [Preview][panks]                           | Minimal, Responsive, Ajaxified page navigation and uses tapirgo search
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
-| [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
 | [Greyjoy][greyjoy]                | [Preview][greyjoy-preview]                 | minimalistic theme, single column |
+| [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
 | [HPSTR][HPSTR]                    | [Preview 1][hpstr-preview1], [Preview 2][hpstr-preview2] | Modern, snappy, no fuss theme with gorgeous hero images, based on the Jekyll theme by [mmistakes][mmistakes] |
 | [ji-octopress-theme][jot]         | [Preview][jotp]                            | |
+| [Jin][Jin]          | [Preview][JinP]                     | Responsive, clean and elegant|
 | [justin-kelly]                    | [Preview][justin-kelly-preview]            | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
-| [Königspress][koenigspress]       | [Preview][koenigspressp]                   | Elegant and visually well-suited for longer texts; minimal, centered, single-column, typography-oriented.  |
 | [k-ui-octopress-theme][kuot]      | [Preview][kuotp]                           | Japanese |
+| [Königspress][koenigspress]       | [Preview][koenigspressp]                   | Elegant and visually well-suited for longer texts; minimal, centered, single-column, typography-oriented.  |
 | [LeanPress][leanpress]            | [Preview][leanpress-preview]               | Minimal, single column, responsive |
 | [libingcun-octopress-theme][lot]  | [Preview][lotp]                            | Chinese |
 | [mathy]                           | [Screenshots][mathy-screenshots]           | Minimalist theme with MathJax support |
@@ -44,9 +45,9 @@ Please include a link to the repo and a preview url for your theme.
 | [oct2][oct2]                      | [Preview][oct2p]                        | |
 | [oct2-orange][oct2-o]             | [Screenshot][oct2-op]                      | |
 | [octoair][octoair]                | [Preview][octoairp]                        | A fork of the great looking [Octostrap3][octostrap3] -- Simple |
-| [OctoFound][octofound]            | [Preview][octofoundp]                      | responsive & highly customizable Foundation 5 theme |
 | [Octoflat][octoflat]              | [Preview][octoflat-preview]                | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme |
 | [octoflow]                        | [Preview][octoflow-preview]                | minimalist/responsive with some basic animation (hit 'change' in footer to see default color pattern) |
+| [OctoFound][octofound]            | [Preview][octofoundp]                      | responsive & highly customizable Foundation 5 theme |
 | [octogray]                        | [Preview][octogray-preview]                | Gray calm theme. Attached setup script helps you to setup with some 3rd party plugins. |
 | [octollax]                        | [Screenshot][octollax-screenshot]          | Octopress Theme with a dab of parallax
 | [Octoplate]                       | [Screenshots][Octoplate-screenshots]       | Based on Twitter Bootstrap 3, Responsive, Easily Customizable 
@@ -60,6 +61,7 @@ Please include a link to the repo and a preview url for your theme.
 | [readify]                         | [Preview][readify-demo]                    | A clean and responsive theme focused on readability
 | [respectMattt]                    | [Preview][respectMattt-preview]            | Inspired by the mattt |
 | [Reynard][reynardrepo]            | [Preview][reynardpreview]                  | A fork of the great looking [FoxSlide][foxr] -- this theme introduces a navbar, and a fresh new greyscale look
+| [simple][simple]          | [Preview][simpleP]                     | Simple, fresh, Minimal |
 | [Simplified][simplified]          | [Preview][simplified-preview]              ||
 | [slash][slash]                    | [Preview][slashp]                          | |
 | [SmallFox]                        | [Preview][SmallFox-preview]                | A fork of the beautiful MediumFox. |
@@ -71,8 +73,6 @@ Please include a link to the repo and a preview url for your theme.
 | [whiterspace][whiterspace]        | [Preview][whiterspacep]                    | Another minimal theme. Based on Whitespace |
 | [Whitespace][whitespace]          | [Preview][whitespacep]                     | Minimal white theme |
 | [YinYang][yinyang]                | [Preview][qingwang]                        | YinYang (??) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
-| [simple][simple]          | [Preview][simpleP]                     | Simple, fresh, Minimal |
-| [Jin][Jin]          | [Preview][JinP]                     | Responsive, clean and elegant|
 
 Please help out by adding others.
 [default]: https://github.com/podabed/default
