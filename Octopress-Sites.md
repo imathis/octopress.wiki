@@ -796,3 +796,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [AC Grama] (http://acgrama.github.io/blog) - Computer science and hobby electronics, plus general geekery.
 - [不会开机的男孩](http://studentdeng.github.io) - Personal blog on iOS and life experience.
 - [Ciscodude.net](https://secure.ciscodude.net) - Personal blog / Much geeking happens here.
+- [pornoHARDWARE.com](http://pornohardware.com) - Spanish blog about sysadmins, tech and all the "geek things" of the life
