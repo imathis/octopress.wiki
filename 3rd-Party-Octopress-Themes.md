@@ -1,7 +1,7 @@
 Many of these can be installed with the following commands:
 
     $ cd octopress
-    $ git clone GIT_URL .themes/THEME_NAME
+    $ git submodule add GIT_URL .themes/THEME_NAME
     $ rake install['THEME_NAME']
     $ rake generate
 
