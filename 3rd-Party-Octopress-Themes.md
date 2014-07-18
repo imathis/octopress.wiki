@@ -14,6 +14,7 @@ Please include a link to the repo and a preview url for your theme.
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
 | [calm-shallow-sea]                | [Preview][calm-shallow-sea-preview]        | Simple, responsive theme. |
 | [casper]                          | [Screenshot][casper-preview]               | An octopress port of Ghost's Casper theme.
+| [classic-martinb]                 | [Screenshot][classic-martinb-screenshot]    | A less cluttered version of the classic theme.
 | [CleanPress][cleanpress]          | [Preview][cleanpressp]                     | An Elegant, clean, white theme forked from the OctoPress Slash Theme |
 | [compbits][compbits]              | [Preview][compbitsp]                       | Chinese |
 | [DarkStripes][darkstripes] (was [Alessandro Melandri's blog][amb]) | [Preview][ambp] | Updated, now it's a full theme|
@@ -149,6 +150,8 @@ Please help out by adding others.
 [octopressflatp]: https://github.com/alexharris/octopress-flat/
 [octoflat]: http://github.com/alexgaribay/octoflat
 [octoflat-preview]: http://alexgaribay.com
+[classic-martinb]: https://github.com/fapper/classic-martinb
+[classic-martinb-screenshot]: https://raw.githubusercontent.com/fapper/classic-martinb/master/classic-martinb.png
 [cleanpress]: http://github.com/macjasp/cleanpress
 [cleanpressp]: http://macjasp.github.io/
 [yinyang]: https://github.com/qingwang/octopress-theme-yinyang
