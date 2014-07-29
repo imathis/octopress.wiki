@@ -799,3 +799,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [pornoHARDWARE.com](http://pornohardware.com) - Spanish blog about sysadmins, tech and all the "geek things" of the life
 - [linduxed.com](http://linduxed.com) - Personal blog on coding and other stuff.
 - [Jack in the Black Box](http://blackboxjack.com/) - Self Blog. Sometimes biohacking, sometimes hardware projects, sometimes code. Always nonsense. [@_birdMachine](https://twitter.com/_birdMachine)
+- [Heroes of Sandpoint](http://campaign.joeysmith.com/) - A Pathfinder Chronicle
