@@ -55,6 +55,7 @@
 - [Flickr](https://github.com/neilk/octopress-flickr) - Display Flickr images, video, and sets in blog posts. Can integrate with Fancybox.js for lightboxes and slideshows.
 - [GithubRepoWidget](https://github.com/sotsy/githubrepo-octopress) - Plugin to display Github Repos in Posts for Octopress. The plugin uses JoelSutherland/GitHub-jQuery-Repo-Widget to generate a box for displaying your favorite Github repo in your posts. [See Demo](http://sots.name/blog/2013/10/28/githubrepo-widget-for-octopress/)
 - [Google Form](https://github.com/arshad/Google-Form-Octopress) - For embedding Google Forms in Octopress with custom CSS and validation. See a guide [here](http://arshad.github.io/blog/2012/05/06/contact-form-in-octopress/).
+- [Jekyll Contact](https://github.com/anchetaWern/jekyll-contact) - embed a contact form to any page in your blog. [See Demo](http://wern-ancheta.com/aboutme)
 - [Gravatar Tag](https://github.com/thesp0nge/octopress_gravatar_plugin) - Add a gravatar tag to include gravatars in your post markdown code
 - [iCheckMovies Tag](https://github.com/maartenvg/jekyll-icheckmovies) - Show the last X movies you marked on iCheckMovies.com. Shows movie posters and titles, and more
 - [Jekyll Datachart](https://github.com/punker76/jekyll_datachart) - Jekyll plugin to easily embed data charts with pace and elevation that you recorded in a tcx-file (gpx, kml later?).
