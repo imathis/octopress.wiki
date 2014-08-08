@@ -802,3 +802,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jack in the Black Box](http://blackboxjack.com/) - Self Blog. Sometimes biohacking, sometimes hardware projects, sometimes code. Always nonsense. [@_birdMachine](https://twitter.com/_birdMachine)
 - [Heroes of Sandpoint](http://campaign.joeysmith.com/) - A Pathfinder Chronicle
 - [Overacker.me](http://overacker.me) - Personal blog of [@ioveracker](https://twitter.com/ioveracker), mostly focused on iOS coding.
+- [ismail.badawi.io](http://ismail.badawi.io) - Personal website of [@isbadawi](https://github.com/isbadawi).
