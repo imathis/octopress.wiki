@@ -120,7 +120,7 @@ Please help out by adding others.
 [cocoaist]: https://github.com/ahmet/cocoaist-octopress-theme
 [cocoaistp]: http://cocoaist.org/
 [oct2]: https://github.com/bijumon/oct2
-[oct2p]: http://www.wryte.net/oct2/
+[oct2p]: http://bijumon.github.io/oct2/
 [oct2-o]: https://github.com/roberto/oct2-orange
 [oct2-op]: https://raw.github.com/roberto/oct2-orange/master/screenshot.png
 [geeks]: http://geeksoflondon.com/
