@@ -806,4 +806,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - <http://www.toddwaits.org> - Personal Website - [theme](https://github.com/DarkYodeler/about-me-octopress)
 - [Rahul Nath](http://www.rahulpnath.com) - Personal blog
 - [gmlang.com](http://gmlang.com) - Personal blog on data science and worldly wisdom
-- [sevenlist](http://sevenlist.github.io/) - Personal blog on Groovy and Java development
+- [Groovy Adventures](http://sevenlist.github.io/) - A developer's journey using Groovy and Java
