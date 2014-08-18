@@ -807,3 +807,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Rahul Nath](http://www.rahulpnath.com) - Personal blog
 - [gmlang.com](http://gmlang.com) - Personal blog on data science and worldly wisdom
 - [Groovy Adventures](http://sevenlist.github.io/) - A developer's journey using Groovy and Java
+- [Harun Reşit Zafer](http://hrzafer.github.io/) - A blog mostly about my work on GitHub
