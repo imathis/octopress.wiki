@@ -110,6 +110,7 @@
 - [Sync post to other Blog sites](https://github.com/huangbowen521/octopress-syncPost) Sync the lastest blog to any other websites who support MetaWeblog API. (WordPress, CNblogs, CSDN, BlogBus etc.)
 - [Sync post to Sina Weibo](https://github.com/agiledon/octopress-weibo) Post the latest blog to sina weibo automatically for Octopress.
 - [Share latest post to LinkedIn](https://github.com/huangbowen521/octopress-linkedin) Share the latest blog to LinkedIn timeline automatically.
+
 ## Styling
 - [Footnote Inline](https://github.com/rcmdnk/footnote-inline) - Inline footnotes like Latex's `footnote`.
 - [octopress-gemoji](https://github.com/rcmdnk/octopress-gemoji) - Provide a tag for [Gemoji](https://github.com/github/gemoji).
