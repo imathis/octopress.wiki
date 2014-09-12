@@ -43,6 +43,7 @@
 - [AWS S3 Image Tag](https://github.com/TheAshwanik/aws_s3_imagetag) - An octopress plugin to upload files to AWS S3 account and Provide a tag to reference the files in your views.
 - [Octopress Gallery](https://github.com/yortz/octopress_gallery) - manipulate images (resize & thumbnailing) and easily create image lists based on folder structure
 - [jekyll-toc-generator](https://github.com/syui/jekyll-toc-generator) - Liquid filter to generate Table of Content into Jeklyll pages. [Demo](http://syui.github.io/blog/2014/07/07/github-content-plugin/)
+- [Images with captions](http://blog.zerosharp.com/image-captions-for-octopress/) - Adds `imgcap` to display images with a caption below it.
 
 ## Embedding content
 - [AppBox](https://github.com/sotsy/appbox-octopress) - An AppBox to embed Apple Appstore or Google Play Apps to your posts in Octopress or Jekyll - [See Demo](http://sots.name/blog/2013/11/05/appbox-octopress-a-plugin-for-octopress-slash-jekyll-to-display-apps-more-smart-in-your-post/)
