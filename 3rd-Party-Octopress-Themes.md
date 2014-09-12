@@ -67,6 +67,7 @@ Please include a link to the repo and a preview url for your theme.
 | [simple][simple]          | [Preview][simpleP]                     | Simple, fresh, Minimal |
 | [Simplified][simplified]          | [Preview][simplified-preview]              ||
 | [slash][slash]                    | [Preview][slashp]                          | |
+| [slimpress][slimpress]            | [Preview][slimpress-preview]               | A minimal theme for text, heavy on whitespace.  Responsive design.
 | [SmallFox]                        | [Preview][SmallFox-preview]                | A fork of the beautiful MediumFox. |
 | [SoFreshAndSoGreen][SoFreshAndSoGreenSource]                    | [Preview][SoFreshAndSoGreenPreview]                          | Minimal, but oh so fresh and green.
 | [solarized][sol]                  | Screenshots: [dark][solp1], [light][solp2] | |
@@ -218,3 +219,5 @@ Please help out by adding others.
 [octollax-screenshot]: https://raw.githubusercontent.com/maverick2000/octollax/master/octollax_theme_screenshots/parallax_demo.gif
 [octoair]: https://github.com/syui/syui.github.io/tree/theme
 [octoairp]: http://syui.github.io/
+[slimpress]: https://github.com/jeremyrea/slimpress
+[slimpress-preview]: http://staticbrace.com
