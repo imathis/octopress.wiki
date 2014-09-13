@@ -810,3 +810,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Groovy Adventures](http://sevenlist.github.io/) - A developer's journey using Groovy and Java
 - [Harun Reşit Zafer](http://hrzafer.github.io/) - A blog mostly about my work on GitHub
 - [Dave Liggat](http://liggat.org) - Personal blog
+- [Rizky Lab](http://rizkylab.herokuapp.com/) - RizkyLab
