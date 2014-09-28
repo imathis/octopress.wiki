@@ -77,6 +77,7 @@ Please include a link to the repo and a preview url for your theme.
 | [whiterspace][whiterspace]        | [Preview][whiterspacep]                    | Another minimal theme. Based on Whitespace |
 | [Whitespace][whitespace]          | [Preview][whitespacep]                     | Minimal white theme |
 | [YinYang][yinyang]                | [Preview][qingwang]                        | YinYang (??) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
+| [EMD Theme][emd-theme]                | [Preview][vid-blog]                        | EMD Theme is a 'inspired by Medium' theme for Octopress |
 
 Please help out by adding others.
 [default]: https://github.com/podabed/default
@@ -221,3 +222,5 @@ Please help out by adding others.
 [octoairp]: http://syui.github.io/
 [slimpress]: https://github.com/jeremyrea/slimpress
 [slimpress-preview]: http://staticbrace.com
+[emd-theme]: https://github.com/vidblog/emd-theme
+[vid-blog]: http://vid.blog.br
