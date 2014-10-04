@@ -814,3 +814,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [独立游戏的诞生](http://ariequ.github.io/) -记录游戏制作的点点滴滴
 - [Chris Tabor](http://www.dxdstudio.com)
 - [Princeyesuraj Edward](http://princeyesuraj.com) - Personal blog / Programming and others
+- [Carlo Rodríguez](https://carlorodriguez.github.io/) - Personal site
