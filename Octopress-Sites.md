@@ -2,6 +2,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [ROODAY](http://rooday.com/blog/) - Personal Blog about programming and other things.
 - [AshishSingh.net](http://www.ashishsingh.net) - Blog based on programming using SQL, PL/SQL and Unix
 - [Liliana Kastilio](http://lili2311.github.io/) - Code Blog, Learning Web Development (HTML, CSS, JavaScript, Canvas)
+- [Dausha Publishing](http://dausha.net) - Author's publishing website/blog. There's also [Everyspace Society](http://espacesociety.org)
 - [MarkRailton](http://markrailton.com) - Personal blog and soon to be portfolio of web developer [@railto](https://twitter.com/railto)
 - [DataJujitsu](http://www.datajujitsu.co.uk) - Data, Stats & Code blog by [@datajujitsu](http://twitter.com/datajujitsu)
 - [Adrian Chen](http://adrianchen.co.uk/) - Personal blog / rants.
