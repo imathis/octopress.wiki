@@ -818,3 +818,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Chris Tabor](http://www.dxdstudio.com)
 - [Princeyesuraj Edward](http://princeyesuraj.com) - Personal blog / Programming and others
 - [Carlo Rodríguez](https://carlorodriguez.github.io/) - Personal site
+- [Alex Bevilacqua](http://www.alexbevi.com/) - Personal site
