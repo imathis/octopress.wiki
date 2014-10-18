@@ -18,6 +18,7 @@ Please include a link to the repo and a preview url for your theme.
 | [casper]                          | [Screenshot][casper-preview]               | An octopress port of Ghost's Casper theme.
 | [classic-martinb]                 | [Screenshot][classic-martinb-screenshot]    | A less cluttered version of the classic theme.
 | [CleanPress][cleanpress]          | [Preview][cleanpressp]                     | An Elegant, clean, white theme forked from the OctoPress Slash Theme |
+| [CleanerPress][cleanerpress]      | [Preview][cleanerpressp]                   | A fork of CleanPress that looks a bit more like the Slash Theme. All scripts removed. |
 | [compbits][compbits]              | [Preview][compbitsp]                       | Chinese |
 | [DarkStripes][darkstripes] (was [Alessandro Melandri's blog][amb]) | [Preview][ambp] | Updated, now it's a full theme|
 | [default][default]                | [Preview][defaultp]                        | Very simple, pure and responsive theme |
@@ -158,6 +159,8 @@ Please help out by adding others.
 [classic-martinb-screenshot]: https://raw.githubusercontent.com/fapper/classic-martinb/master/classic-martinb.png
 [cleanpress]: http://github.com/macjasp/cleanpress
 [cleanpressp]: http://macjasp.github.io/
+[cleanerpress]: https://github.com/pera/cleanerpress
+[cleanerpressp]: http://blog.peramid.es/
 [yinyang]: https://github.com/qingwang/octopress-theme-yinyang
 [qingwang]: http://blog.due.io/2013/octopress-theme-yinyang/
 [reynardrepo]: https://github.com/hyfather/reynard
