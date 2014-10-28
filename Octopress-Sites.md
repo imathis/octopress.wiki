@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+-[Steven Thomas](http://www.github.stevengt.io) - Blog and personal website for a UNC Comp-Sci student.
 - [DanKeller.org](http://blog.dankeller.org) - Blog about Mac Admin stuff by [@dankeller](https://twitter.com/dankeller)
 - [ROODAY](http://rooday.com/blog/) - Personal Blog about programming and other things.
 - [AshishSingh.net](http://www.ashishsingh.net) - Blog based on programming using SQL, PL/SQL and Unix
