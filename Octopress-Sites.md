@@ -10,6 +10,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [DataJujitsu](http://www.datajujitsu.co.uk) - Data, Stats & Code blog by [@datajujitsu](http://twitter.com/datajujitsu)
 - [Adrian Chen](http://adrianchen.co.uk/) - Personal blog / rants.
 - [Heardmont](http://www.heardmont.com) - Blog on coding and energy
+- <http://www.xefan.com> - Personal blog of @wusuopu
 - [KodingLabs] (http://kodinglabs.com) - Personal website / blog.
 - [Peter Hoang](http://lantern77.github.io) - Personal blog-Student
 - [Darryl Dias](http://darryl.revryl.com) - [@darryldias](https://github.com/DarrylDias) - Just another Linux user.
