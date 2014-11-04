@@ -822,3 +822,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Carlo Rodríguez](https://carlorodriguez.github.io/) - Personal site
 - [Alex Bevilacqua](http://www.alexbevi.com/) - Personal site
 - [Swift Wala](http://swiftwala.com/) - A blog about Swift Programming Language
+- [Paolo G. Giarrusso](http://blaisorblade.github.io/) - Personal site
