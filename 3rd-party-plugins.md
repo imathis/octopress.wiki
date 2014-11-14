@@ -29,6 +29,7 @@
 - [NuGet](https://github.com/kmees/Octopress-NuGet-Aside) - Aside that shows NuGet packages from an author in the sidebar. Similar to the github aside.
 - [Octopress Openweathermap](https://github.com/stombi/octopress-openweathermap) - Aside that shows weather current conditions in the sidebar
 - [paper.li headlines widget](https://github.com/rajeshpg/octopress-paperli) - Plugin to embed a [paper.li](http://paper.li) widget in the sidebar.  
+- [Shaarli](https://github.com/ahmet2mir/octopress-shaarli) - Aside that shows your share from your Shaarli instance.
 - [Stackoverflow flair aside](https://github.com/viggiosoft/stackoverflow-octopress) - Simple plug-in to add the stack overflow flair in the blog aside
 - [Stickers](https://github.com/polinom/stickers-octopress) - Plugin allows to place your favorit brand icons into aside area.  [See Demo](http://polynec.com/)
 - [Treehouse Badges](https://github.com/johnkeith/TreehouseBadgesOctopress) - Widget for displaying your Treehouse badges in the sidebar
