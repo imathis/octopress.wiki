@@ -147,7 +147,7 @@ Please help out by adding others.
 [dotmin]: http://github.com/dotkrnl/dotmin
 [dotkrnl-demo]: http://demo.dotkrnl.com/
 [whitespace]: https://github.com/lucaslew/whitespace
-[whitespacep]: http://lucaslew.com
+[whitespacep]: http://themespace.github.io/whitespace/
 [whiterspace]: https://github.com/mjhea0/whiterspace
 [whiterspacep]: http://mherman.org/
 [octofound]: https://github.com/annejohnson/octofound
