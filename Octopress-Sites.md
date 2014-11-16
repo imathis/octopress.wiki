@@ -825,3 +825,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Swift Wala](http://swiftwala.com/) - A blog about Swift Programming Language
 - [Paolo G. Giarrusso](http://blaisorblade.github.io/) - Personal site
 - [Jothiram Selvam](http://www.jothirams.com/) - Personal and Dev Thoughts
+- [Darrell Tunnell](http://darrelltunnell.net/) - Technology/Development/Personal Blog
