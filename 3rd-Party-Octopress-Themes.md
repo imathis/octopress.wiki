@@ -66,7 +66,7 @@ Please include a link to the repo and a preview url for your theme.
 | [respectMattt]                    | [Preview][respectMattt-preview]            | Inspired by the mattt |
 | [Reynard][reynardrepo]            | [Preview][reynardpreview]                  | A fork of the great looking [FoxSlide][foxr] -- this theme introduces a navbar, and a fresh new greyscale look
 | [simple][simple]          | [Preview][simpleP]                     | Simple, fresh, Minimal |
-| [Simplified][simplified]          | [Preview][simplified-preview]              ||
+| [Simplified][simplified]          | [Preview][simplified-preview]              | Beautiful syntax highlight |
 | [slash][slash]                    | [Preview][slashp]                          | |
 | [slimpress][slimpress]            | [Preview][slimpress-preview]               | A minimal theme for text, heavy on whitespace.  Responsive design.
 | [SmallFox]                        | [Preview][SmallFox-preview]                | A fork of the beautiful MediumFox. |
