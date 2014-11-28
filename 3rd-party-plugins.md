@@ -81,6 +81,7 @@
 - [iframe](https://github.com/anchetaWern/octo-iframe) - a plugin for embedding iframes
 - [SociaLink](https://github.com/hemanth/octopress-socialink/) - Easily link social media handles.
 - [500px Liquid Tag](https://github.com/3c7/jekyll-500px-tag/) - Link to a specific 500px.com Photo via Liquid Tag
+- [500px Embed](https://github.com/lkorth/jekyll-500px-embed/) - Embed 500px photo using a Liquid tag
 - [Bootstrap Modal](https://github.com/rayfaddis/octopress-BootstrapModal) - Implements a clickable thumbnail image for pages and posts which displays the full image in a popup Bootstrap modal dialog.
 - [Octopress Add Original Link](https://github.com/minghub/octopress-add-original-link.git) - This is a plugin to add the original link after the post.
 
