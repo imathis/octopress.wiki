@@ -828,3 +828,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Jothiram Selvam](http://www.jothirams.com/) - Personal and Dev Thoughts
 - [Darrell Tunnell](http://darrelltunnell.net/) - Technology/Development/Personal Blog
 - [Diplomax](http://blog.primetimelearning.ca/) - Diplomax is a comprehensive curriculum review course for high school students to maximize their results on diploma exams.
+- [CodeByCodes](http://codebycodes.com/) - Personal blog site for @cnorm35
