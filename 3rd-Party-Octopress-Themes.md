@@ -209,7 +209,7 @@ Please help out by adding others.
 [Bold-and-Blue-source]: https://github.com/johnkeith/boldandblue
 [Bold-and-Blue-preview]: http://johnkeith.us
 [casper]: http://github.com/jmromer/casper
-[casper-preview]: http://s3.amazonaws.com/gh_pages/casper/screen1.jpg
+[casper-preview]: https://camo.githubusercontent.com/2ccd7536fd2c2616bc9ad1788aee02f722716df2/687474703a2f2f73332e616d617a6f6e6177732e636f6d2f67685f70616765732f6361737065722f73637265656e312e6a7067
 [SmallFox]: https://github.com/lmm/SmallFox
 [SmallFox-preview]: http://laurenceman.com
 [simple]: https://github.com/chuguixin/simple
