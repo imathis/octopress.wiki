@@ -115,7 +115,7 @@ Please help out by adding others.
 [oot]: https://github.com/gluttony/object-octopress-theme
 [ootp]: http://k.ernel.org
 [lot]: https://github.com/libingcun/libingcun-octopress-theme
-[lotp]: http://blog.libingcun.com
+[lotp]: http://limboy.me/
 [compbits]: https://github.com/iwinux/compbits
 [compbitsp]: http://blog.iwinux.info/
 [sol]: https://github.com/erikzaadi/solarized-octopress-theme
