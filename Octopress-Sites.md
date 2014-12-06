@@ -829,3 +829,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Darrell Tunnell](http://darrelltunnell.net/) - Technology/Development/Personal Blog
 - [Diplomax](http://blog.primetimelearning.ca/) - Diplomax is a comprehensive curriculum review course for high school students to maximize their results on diploma exams.
 - [CodeByCodes](http://codebycodes.com/) - Personal blog site for @cnorm35
+- [Daniel Brunner](http://www.dbrunner.de/) - Personal blog (German) 
+- [krrrcks](http://blog.krrrcks.net/) - Personal blog of [@krrrcks](https://www.twitter.com/krrrcks)
