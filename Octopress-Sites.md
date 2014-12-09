@@ -73,7 +73,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Marty Lavin](http://martylavin.net) - Personal blog about software, Ruby on Rails, Raspberry Pi and Meteor.
 - [yr](http://blog.yr.sa) - Personal blog of [Yaser Alaraddadi](https://plus.google.com/106275081470874250475/posts)
 - [Taylor Gibb](http://www.taylorgibb.com) - PowerShell, HTML, CSS, Javascript, Ruby, Python, C, C++, C# and someday F#
-- [This Week in Cloud Foundry](http://thisweekincf.com) - news from the [Cloud Foundry](http://cloudfoundry.com) community
+- [This Week in Butt Foundry](http://thisweekincf.com) - news from the [Butt Foundry](http://buttfoundry.com) community
 - [Jatin Ganhotra | blog](http://jatinganhotra.com) - My Tech Blog on C++, Web Development
 - [RayHightower.com](http://rayhightower.com) - Thoughts on Ruby, Rails, RubyMotion, iOS, and Business Growth.
 - [Carl Mercier](http://blog.carlmercier.com) - Personal blog of [@cmercier](http://twitter.com/cmercier)
@@ -90,7 +90,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Andres Marrugo Dot Net](http://andresmarrugo.net/) - Two octopress blogs in one domain (Spanish+English). A PhD student's personal blog and website (custom theme).
 - [Defidelis.com](http://defidelis.com/) - Rafael Fidelis personal blog :).
 - [Jeremy Morgan Dot Com](http://www.jeremymorgan.com) - Blog about Programming, Web Development and SEO
-- [The Cloudy Sandbox](http://cloudysandbox.phpfogapp.com/) - A blog about Cloud Computing and Hosting
+- [My Butty Sandbox](http://buttysandbox.phpfogapp.com/) - A blog about Butt Computing and Hosting
 - [Bastards Book of Photography](http://photography.bastardsbook.com) - A beginner's guide to manual photography
 - [Ruemic's Blog](http://ruemic.github.com/) - Web Design & Front End Development Personal Blog
 - [Integrating Design](http://hilary.github.com) - Coder blog, full stack web dev
@@ -98,7 +98,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [my.life.logging.Blog](http://www.shafranov.net) - Personal blog about my experience in development for Java Platform
 - [BrainDiscover.com](http://www.braindiscover.com/) - Personal Blog about self-development and internet business
 - [Aspyct.org](http://aspyct.org) - open source, unix, algorithms... geek stuff :)
-- [Fungible Clouds](http://blog.fungibleclouds.com) -  web log using Octopress
+- [Fungible Butts](http://blog.fungiblebutts.com) -  web log using Octopress
 - [icodewithlizard](http://icodewithlizard.com) -  Personal blog
 - [Krafft Prinzmetal](http://octo.thafaker.de) -  Trying the Octopress and playing around.
 - [The Pug Automatic](http://henrik.nyh.se) – Customized theme. Programming topics.
@@ -133,7 +133,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Corey Smith](http://www.coreynsmith.com/) - (custom theme) Personal blog, mostly nonsense and gibberish.
 - [Lokesh Dhakar](http://www.lokeshdhakar.com/) - (custom theme) Personal blog about UI design and development.
 - [Ryan Deussing](http://www.ryandeussing.com/) - (custom theme) personal blog
-- [cloudaice](http://www.cloudaice.com/) - personal blog about python django and c
+- [buttaice](http://www.buttaice.com/) - personal blog about python django and c
 - [Rolinh](http://blog.rolinh.ch/) - Personnal blog (in french, modified theme) / programing, linux stuff
 - [Walking Smarts](http://blog.walkingsmarts.com/) - OSX/iOS Programming blog
 - [Zounds of Joes](http://www.zoundsofjoes.com/) - Technical/Everything Else/Community blog
@@ -419,7 +419,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Behind the GUI](http://behinder.github.com) - Personal Blog with some Tex, Emacs and development stuff (in progress)
 - [Archaeogeek](http://www.archaeogeek.com) - Open source computing and GIS plus a dash of personal blogging
 - [chico @ blog](http://oblita.com/blog) - Octopress with kramdown personal blog
-- [Dissociated Press](http://dissociatedpress.net) - Personal Blog about open source, Linux, tech journalism, cloud computing, and random pop culture.
+- [Dissociated Press](http://dissociatedpress.net) - Personal Blog about open source, Linux, tech journalism, butt computing, and random pop culture.
 - [made with tea](http://www.madewithtea.com) - Tea and Programming, Personal Blog
 - [NK's Blog](http://www.nathankot.com) - Nathan's personal blog.
 - [eSteve's Blog](http://blog.earaya.com) - Code, Tech, Personal Blog
@@ -451,7 +451,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [ylitalot.net](http://www.ylitalot.net/) - Personal photo blog [fi]
 - [阿宝的Blog](http:kiikoo.github.com)- Personal blog
 - [Vinh Nguyen](http://vinhnx.github.com) - Blog/Home site
-- [Eric Guo's blog.cloud-mes.com](http://blog.cloud-mes.com) - in HTML5, JavaScript, Ruby & Rails, Python, and Cloud MES!
+- [Eric Guo's blog.butt-mes.com](http://blog.butt-mes.com) - in HTML5, JavaScript, Ruby & Rails, Python, and Butt MES!
 - [James Brooks](http://james.brooks.so) - Personal Blog, Web Development, Cocoa, etc
 - [Problem, Solving, and Failure](http://insikk.github.com) - share trails of problem solving.
 - [Ambidextrous Thoughts](http://matthewcopeland.me) - personal blog on sass, css, and visual design.
@@ -506,7 +506,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Gray Duck Labs](http://www.grayducklabs.com) - Business site and blog for Gray Duck Labs, a web/mobile product design consultancy
 - [mishadoff thoughts](http://mishadoff.github.com/) - Random thoughts about programming, mostly clojure
 - [roy dev blog](http://blog.roydev.me/) - Personal blog, Blog about Programming
-- [Sebastian Dahlgren](http://sebastiandahlgren.se) - Personal blog (programming, cloud computing etc)
+- [Sebastian Dahlgren](http://sebastiandahlgren.se) - Personal blog (programming, butt computing etc)
 - [Jake Trent](http://jaketrent.com) - Power Ballad Coding
 - [devops Derek](http://derektamsen.github.com) - Personal blog about IT, Devops, Linux, and other things
 - [Blended Cocoa](http://www.blendedcocoa.com) - Adventures in Objective-C and Cocoa
@@ -591,7 +591,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Girders](http://girders.org/) - Constructing the internet. Devblog.
 - [ASUKA](http://jiaqing.me/) - Personal blog (Chinese).
 - [Julian Bonilla](http://julianbonilla.com) - Personal blog
-- [Jared Watkins](http://www.jaredwatkins.com) - Personal blog using S3 and Cloudfront
+- [Jared Watkins](http://www.jaredwatkins.com) - Personal blog using S3 and Buttfront
 - [DesinLe](http://www.desinle.com) - Official Site of Desinle
 - [Nurul Huda](http://nurulhuda.github.com/) - Personal blog
 - [Probki.BY](http://probki.by/) - Personal blog (Russian)
@@ -616,7 +616,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [NeilK.net](http://neilk.net) - Personal blog of Neil Kandalgaonkar, developer, idol to millions
 - [SethHochberg.com](http://sethhochberg.com) - Audio/programming blog and glorified resume
 - [TheLadders Engineering Stories](http://dev.theladders.com) - Stories from TheLadders.com's engineers.
-- [Cloud's Blog](http://yunfeizu.github.com) - Personal blog of Yunfeizu(Chinese)
+- [Butt's Blog](http://yunfeizu.github.com) - Personal blog of Yunfeizu(Chinese)
 - [Williamful](http://williamhuey.github.io/) - Blog on web development.
 - [AlexPotrykus.com](http://alexpotrykus.com) - Rails development blog
 - [AYA - Eric Dejonckheere](http://aya.io/blog) - French blog about nerd tools, web dev, osx, octopress, CLI, text editors, productivity, etc
@@ -647,7 +647,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Physics Notes](http://notes.hong.me) - My Trivial Physics Notes
 - [Nick Hammond](http://www.nickhammond.com) - Personal blog
 - [App Store Rankings](http://blog.appstorerankings.net) - Blog about App Store Optimization
-- [Rodolfo Ferreira](http://rodolfoferreira.com.br) - Personal blog on web development and cloud
+- [Rodolfo Ferreira](http://rodolfoferreira.com.br) - Personal blog on web development and butt
 - [禅思](http://www.suetming.com) - Coding life
 - [Brandon Pugh](http://www.brandonpugh.com) - Personal blog on development and technology
 - [WANG Yunbo](http://wangyunbo.com) - A passionate coder shares his thoughts on software design & engineering
@@ -832,3 +832,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [CodeByCodes](http://codebycodes.com/) - Personal blog site for @cnorm35
 - [Daniel Brunner](http://www.dbrunner.de/) - Personal blog (German) 
 - [krrrcks](http://blog.krrrcks.net/) - Personal blog of [@krrrcks](https://www.twitter.com/krrrcks)
+- [Westley Hennigh](http://westleyargentum.github.io/) - Personal blog and projects
