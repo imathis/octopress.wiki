@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- [Bro Kaizen](http://bro-kaizen.github.io) - Blog about the growth mindset and continuous improvement
 - [Loren Rogers](http://www.lorentrogers.com/) - Personal site
 - [Steven Thomas](http://stevengt.github.io) - Blog and personal website for a UNC Comp-Sci student.
 - [DanKeller.org](http://blog.dankeller.org) - Blog about Mac Admin stuff by [@dankeller](https://twitter.com/dankeller)
