@@ -833,3 +833,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Daniel Brunner](http://www.dbrunner.de/) - Personal blog (German) 
 - [krrrcks](http://blog.krrrcks.net/) - Personal blog of [@krrrcks](https://www.twitter.com/krrrcks)
 - [Westley Hennigh](http://westleyargentum.github.io/) - Personal blog and projects
+- [Periphrastic Prolixity](http://periphrastic-prolixity.herokuapp.com/) - Personal blog of [Alex Mathew](http://twitter.com/alxmth03)
