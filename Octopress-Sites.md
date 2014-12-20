@@ -678,7 +678,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [/* No Comment */](http://hackeradam17.github.com) - The personal blog of Adam Thompson.
 - [Rinc Liu](http://rincliu.com) - Android developer, programming enthusiast.
 - [Marcus](http://zwq.me) - Personal blog in Chinese.
-- [Game of Words](http://griffonn.pp.ua) - Multilanguage personal blog by Gregory Pasternak
 - [Tin Aung Linn](http://tinaunglinn.com) - my personal blog focus on my mind
 - [Nick Desaulniers](http://nickdesaulniers.github.io) - The enemy's gate is down!
 - [BertoCQ](http://bertocq.es) - Personal website of Alberto Calderón
