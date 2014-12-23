@@ -15,7 +15,7 @@ Please include a link to the repo and a preview url for your theme.
 | [Bold-and-Blue][Bold-and-Blue-source]                    | [Preview][Bold-and-Blue-preview]                          | Bold. Blue. Minimal.
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
 | [calm-shallow-sea]                | [Preview][calm-shallow-sea-preview]        | Simple, responsive theme. |
-| [casper, for octopress]                          | [Screenshot][casper-preview]               | An octopress port of Ghost's Casper theme.
+| [casper, for octopress][casper]                          | [Screenshot][casper-preview]               | An octopress port of Ghost's Casper theme.
 | [classic-martinb]                 | [Screenshot][classic-martinb-screenshot]    | A less cluttered version of the classic theme.
 | [CleanPress][cleanpress]          | [Preview][cleanpressp]                     | An Elegant, clean, white theme forked from the OctoPress Slash Theme |
 | [CleanerPress][cleanerpress]      | [Preview][cleanerpressp]                   | A fork of CleanPress that looks a bit more like the Slash Theme. All scripts removed. |
