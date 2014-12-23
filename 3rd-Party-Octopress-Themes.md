@@ -15,7 +15,7 @@ Please include a link to the repo and a preview url for your theme.
 | [Bold-and-Blue][Bold-and-Blue-source]                    | [Preview][Bold-and-Blue-preview]                          | Bold. Blue. Minimal.
 | [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
 | [calm-shallow-sea]                | [Preview][calm-shallow-sea-preview]        | Simple, responsive theme. |
-| [casper]                          | [Screenshot][casper-preview]               | An octopress port of Ghost's Casper theme.
+| [casper, for octopress]                          | [Screenshot][casper-preview]               | An octopress port of Ghost's Casper theme.
 | [classic-martinb]                 | [Screenshot][classic-martinb-screenshot]    | A less cluttered version of the classic theme.
 | [CleanPress][cleanpress]          | [Preview][cleanpressp]                     | An Elegant, clean, white theme forked from the OctoPress Slash Theme |
 | [CleanerPress][cleanerpress]      | [Preview][cleanerpressp]                   | A fork of CleanPress that looks a bit more like the Slash Theme. All scripts removed. |
@@ -208,8 +208,8 @@ Please help out by adding others.
 [SoFreshAndSoGreenPreview]: http://sofreshandsogreen.herokuapp.com/
 [Bold-and-Blue-source]: https://github.com/johnkeith/boldandblue
 [Bold-and-Blue-preview]: http://johnkeith.us
-[casper]: http://github.com/jmromer/casper
-[casper-preview]: https://camo.githubusercontent.com/2ccd7536fd2c2616bc9ad1788aee02f722716df2/687474703a2f2f73332e616d617a6f6e6177732e636f6d2f67685f70616765732f6361737065722f73637265656e312e6a7067
+[casper]: http://github.com/jkrmr/casper
+[casper-preview]: https://raw.githubusercontent.com/jkrmr/casper/master/images/cover-image.jpg
 [SmallFox]: https://github.com/lmm/SmallFox
 [SmallFox-preview]: http://laurenceman.com
 [simple]: https://github.com/chuguixin/simple
