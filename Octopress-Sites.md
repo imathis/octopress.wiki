@@ -835,3 +835,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Agam's Mashed-Up Pome](http://agam.github.io/) - Personal blog of [Agam Brahma](https://twitter.com/agambrahma)
 - [Raptors with Hats](http://raptorswithhats.com/) - Personal blog of [Benjamin Arntzen](https://twitter.com/gnomethrower)
 - [Yii中文网博客](http://blog.yiizh.com)
+- [dcl.js](http://www.dcljs.org/) - Open source project home: JavaScript OOP with mixins + AOP
