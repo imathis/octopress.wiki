@@ -837,3 +837,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Yii中文网博客](http://blog.yiizh.com)
 - [dcl.js](http://www.dcljs.org/) - Open source project home: JavaScript OOP with mixins + AOP
 - [Eugene's blog](http://www.lazutkin.com/) - Personal blog of [Eugene Lazutkin](https://twitter.com/uhop)
+- [Ruddra's Blog](http://www.ruddra.com/) - Personal blog of [Arnab Kumar Shil](https://twitter.com/ruddraarnab)
