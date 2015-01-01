@@ -840,3 +840,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Ruddra's Blog](http://www.ruddra.com/) - Personal blog of [Arnab Kumar Shil](https://twitter.com/ruddraarnab)
 - [VOLER](http://jemoii.github.io) - More and more active.
 - [Valiant Ghost](http://valiantghost.com/) - Another tech/gaming blog.
+- [Damoiseau.ME](http://damoiseau.me/) - Blog in French of a Web Developer who fell in love with Wordpress and PHP frameworks in general
