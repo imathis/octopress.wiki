@@ -839,3 +839,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Eugene's blog](http://www.lazutkin.com/) - Personal blog of [Eugene Lazutkin](https://twitter.com/uhop)
 - [Ruddra's Blog](http://www.ruddra.com/) - Personal blog of [Arnab Kumar Shil](https://twitter.com/ruddraarnab)
 - [VOLER](http://jemoii.github.io) - More and more active.
+- [Valiant Ghost](Valiantghost.com) - Another tech/gaming blog.
