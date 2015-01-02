@@ -841,3 +841,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [VOLER](http://jemoii.github.io) - More and more active.
 - [Valiant Ghost](http://valiantghost.com/) - Another tech/gaming blog.
 - [Damoiseau.ME](http://damoiseau.me/) - Blog in French of a Web Developer who fell in love with Wordpress and PHP frameworks in general
+- [Greg Baugues' Blog](http://baugues.com) - I live in Chicago and write about technology, mental illness, travel and parenting. 
