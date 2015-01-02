@@ -59,7 +59,7 @@ Please include a link to the repo and a preview url for your theme.
 | [octopress-design][geekslondon]   | [Preview here ][geeks] or [here][barcamp]  | |
 | [Octopress Flat][octopressflat]   | [Preview][octopressflatp]                  | Theme inspired by "flat" UI |
 | [Octostrap3][octostrap3]          | [Preview][octostrap3-preview]              | [Twitter Bootstrap 3](http://getbootstrap.com/) Octopress theme, Flexible, Responsive
-| [Oscailte][oscailte]              | [Preview][oscailtep]                       | A light, clean, and responsive theme built on [inuit.css][inuitcsscom]
+| [Oscailte <sup>2.0</sup>][oscailte]   | [Preview][oscailtep]                   | A light, clean, and powerful responsive theme.
 | [pageturner]                      | [Preview][pageturner-preview]              | minimal theme relying mostly on typography |
 | [phase]                           | [Screenshot][phase1]                       | |
 | [readify]                         | [Preview][readify-demo]                    | A clean and responsive theme focused on readability
