@@ -843,3 +843,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Damoiseau.ME](http://damoiseau.me/) - Blog in French of a Web Developer who fell in love with Wordpress and PHP frameworks in general
 - [Greg Baugues' Blog](http://baugues.com) - I live in Chicago and write about technology, mental illness, travel and parenting.
 - [Mazyod's DevDiary](http://mazyod.com) - I live all over the world, and mostly blog about iOS and game development.
+- [Cranberry Coder](http://www.cranberrycoder.com) - Personal blog of Spencer Dixon, mentor at Launch Academy
