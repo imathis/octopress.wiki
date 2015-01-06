@@ -844,3 +844,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Greg Baugues' Blog](http://baugues.com) - I live in Chicago and write about technology, mental illness, travel and parenting.
 - [Mazyod's DevDiary](http://mazyod.com) - I live all over the world, and mostly blog about iOS and game development.
 - [Cranberry Coder](http://www.cranberrycoder.com) - Personal blog of Spencer Dixon, mentor at Launch Academy
+- [Stepquick](http://stepquick.net) - Web blog for [Stephen Quick](https://www.twitter.com/step_quick)
