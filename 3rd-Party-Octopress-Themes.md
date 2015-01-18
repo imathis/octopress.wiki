@@ -26,6 +26,7 @@ Please include a link to the repo and a preview url for your theme.
 | [Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
 | [Fabric][fabric]                  | [Preview][panks]                           | Minimal, Responsive, Ajaxified page navigation and uses tapirgo search
 | [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
+| [GreenPress][greenpress]                | [Preview][greenpress-preview]                 | Inspired by [pera/cleanerpress](https://github.com/pera/cleanerpress) and [Atom Blog](http://blog.atom.io/). |
 | [Greyjoy][greyjoy]                | [Preview][greyjoy-preview]                 | minimalistic theme, single column |
 | [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
 | [HPSTR][HPSTR]                    | [Preview 1][hpstr-preview1], [Preview 2][hpstr-preview2] | Modern, snappy, no fuss theme with gorgeous hero images, based on the Jekyll theme by [mmistakes][mmistakes] |
@@ -230,3 +231,5 @@ Please help out by adding others.
 [vid-blog]: http://vid.blog.br
 [flatten]: https://github.com/dim0627/flatten
 [unresolved]: http://yet.unresolved.xyz/blog/2014/09/21/make-new-theme-flatten/
+[greenpress]: https://github.com/takady/greenpress
+[greenpress-preview]: http://blog.takady.net/
