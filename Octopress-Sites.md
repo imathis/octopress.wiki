@@ -1,6 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
-- [Bang, Splat, Enter](http://blog.johnray.io) - John Ray's personal blog about Linux administration and DevOps. [@theyarnhoj]
+- [Bang, Splat, Enter](http://blog.johnray.io) - John Ray's personal blog about Linux administration and DevOps. [@theyarnhoj](https://twitter.com/theyarnhoj) [Github](https://github.com/YarNhoj)
 - [Bro Kaizen](http://bro-kaizen.github.io) - Blog about the growth mindset and continuous improvement
 - [Loren Rogers](http://www.lorentrogers.com/) - Personal site
 - [Steven Thomas](http://stevengt.github.io) - Blog and personal website for a UNC Comp-Sci student.
