@@ -28,6 +28,7 @@
 - [Monthly Archive](https://github.com/rcmdnk/monthly-archive) - Aside that shows Monthly Archive.
 - [NuGet](https://github.com/kmees/Octopress-NuGet-Aside) - Aside that shows NuGet packages from an author in the sidebar. Similar to the github aside.
 - [Octopress Openweathermap](https://github.com/stombi/octopress-openweathermap) - Aside that shows weather current conditions in the sidebar
+- [Octopress twitter aside](http://raisedadead.com/octopress-twitter-aside/) - An Octopress 2.0 twitter aside plugin to embed twitter timelines, latest tweets, etc.
 - [paper.li headlines widget](https://github.com/rajeshpg/octopress-paperli) - Plugin to embed a [paper.li](http://paper.li) widget in the sidebar.  
 - [Shaarli](https://github.com/ahmet2mir/octopress-shaarli) - Aside that shows your share from your Shaarli instance.
 - [Stackoverflow flair aside](https://github.com/viggiosoft/stackoverflow-octopress) - Simple plug-in to add the stack overflow flair in the blog aside
