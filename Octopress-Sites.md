@@ -848,3 +848,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Mazyod's DevDiary](http://mazyod.com) - I live all over the world, and mostly blog about iOS and game development.
 - [Cranberry Coder](http://www.cranberrycoder.com) - Personal blog of Spencer Dixon, mentor at Launch Academy
 - [Stepquick](http://stepquick.net) - Web blog for [Stephen Quick](https://www.twitter.com/step_quick)
+- [l0cky](http://bitshark.hu) - Personal blog about my open source and IT activities.
