@@ -230,6 +230,6 @@ Please help out by adding others.
 [emd-theme]: https://github.com/vidblog/emd-theme
 [vid-blog]: http://vid.blog.br
 [flatten]: https://github.com/dim0627/flatten
-[unresolved]: http://yet.unresolved.xyz/blog/2014/09/21/make-new-theme-flatten/
+[unresolved]: http://yet.unresolved.xyz/blog/2014/09/21/making-new-theme-flatten/
 [greenpress]: https://github.com/takady/greenpress
 [greenpress-preview]: http://blog.takady.net/
