@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
-- [Sheharyar Naseer](https://sheharyar.me/)
+
+- [Sheharyar Naseer](https://sheharyar.me/) - Personal Website/Blog of Sheharyar Naseer
 - [Bill Agee's blog](http://blog.likewise.org/) - Yet another devblog. Lots of focus on software test automation. 
 - [Bang, Splat, Enter](http://blog.johnray.io) - John Ray's personal blog about Linux administration and DevOps. [@theyarnhoj](https://twitter.com/theyarnhoj) [Github](https://github.com/YarNhoj)
 - [Bro Kaizen](http://bro-kaizen.github.io) - Blog about the growth mindset and continuous improvement
