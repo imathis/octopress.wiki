@@ -657,7 +657,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [WANG Yunbo](http://wangyunbo.com) - A passionate coder shares his thoughts on software design & engineering
 - [trai25](http://trai25.github.io) - Personal Blog (Chinese/中文)
 - [Sheelah Brennan](http://blog.sheelahb.com) - Personal blog focused on web development/design; customized theme
-- [Budi Ariyanto](http://blog.budib.com) - Personal blog
+- [Budi Ariyanto](http://blog.thewhitepal.com) - Personal blog
 - [rcmdnk's blog](http://rcmdnk.github.io/) - Personal blog (Japanese)
 - [Vinc](http://vinc.cc/) - Personal website
 - [Code-Chimp](http://code-chimp.org) - Personal blog about Apps, Ruby, Rails and Web Development
