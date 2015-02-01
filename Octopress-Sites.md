@@ -851,3 +851,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Stepquick](http://stepquick.net) - Web blog for [Stephen Quick](https://www.twitter.com/step_quick)
 - [l0cky](http://bitshark.hu) - Personal blog about my open source and IT activities.
 - [David Lambl](http://dlambl.github.io) - Development Blog.
+- [Geoff Shannon](http://www.zephyrizing.net) - Dev/Personal Blog
