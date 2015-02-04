@@ -217,7 +217,7 @@ Please help out by adding others.
 [simpleP]: http://jser.it
 [Jin]: https://github.com/lijinma/jin
 [JinP]: http://www.lijinma.com
-[HPSTR]: https://github.com/Z1MM32M4N/hpstr-theme/
+[HPSTR]: https://github.com/jez/hpstr-theme/
 [hpstr-preview1]: http://blog.zimmerman.io/
 [hpstr-preview2]: http://mmistakes.github.io/hpstr-jekyll-theme/
 [mmistakes]: https://github.com/mmistakes
