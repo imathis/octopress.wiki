@@ -1,5 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 
+- [Sergey Lisakov](http://lisakov.com/) - Sergey Lisakov's personal blog in Russian. Lightpacking, linux, astrophotography.
 - [Sheharyar Naseer](https://sheharyar.me/) - Personal Website/Blog of Sheharyar Naseer
 - [Bill Agee's blog](http://blog.likewise.org/) - Yet another devblog. Lots of focus on software test automation. 
 - [Bang, Splat, Enter](http://blog.johnray.io) - John Ray's personal blog about Linux administration and DevOps. [@theyarnhoj](https://twitter.com/theyarnhoj) [Github](https://github.com/YarNhoj)
