@@ -854,3 +854,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [l0cky](http://bitshark.hu) - Personal blog about my open source and IT activities.
 - [David Lambl](http://dlambl.github.io) - Development Blog.
 - [Geoff Shannon](http://www.zephyrizing.net) - Dev/Personal Blog
+- [Niels K.](http://niels.kobschaetzki.net) - Personal blog
