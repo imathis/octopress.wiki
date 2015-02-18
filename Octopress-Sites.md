@@ -855,3 +855,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [David Lambl](http://dlambl.github.io) - Development Blog.
 - [Geoff Shannon](http://www.zephyrizing.net) - Dev/Personal Blog
 - [Niels K.](http://niels.kobschaetzki.net) - Personal blog
+- [Get Started With Rails](http://getstartedwithrails.com) - website and blog for the *Get Started With Rails* book & tutorial
