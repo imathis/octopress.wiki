@@ -857,3 +857,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Get Started With Rails](http://getstartedwithrails.com) - website and blog for the *Get Started With Rails* book & tutorial
 - [Erison Veshi](http://bashta.herokuapp.com/) - Yet another blog. I write as i learn. Mostly about iOS/OSX development.
 - [DGMStuart](dgmstuart.github.io) - Blog about Ruby and Wordpress dev
+- [acefael](http://acefael.es/) - about experiences in the GIS software world
