@@ -1,6 +1,6 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 - [My-khael Pierce](http://mykhael.net) - Personal blog based upon my day-today experiences with tech and programming
-- [Abhishek Mulay's blog](http://www.abhishekmulay.com/) Personal blog about latest and greatest in web technology specially Javascript.
+- [Abhishek Mulay's blog](http://www.abhishekmulay.com/) - Personal blog about latest and greatest in web technology specially Javascript.
 - [Sergey Lisakov](http://lisakov.com/blog/) - Sergey Lisakov's personal blog in Russian. Lightpacking, linux, astrophotography.
 - [Sheharyar Naseer](https://sheharyar.me/) - Personal Website/Blog of Sheharyar Naseer
 - [Bill Agee's blog](http://blog.likewise.org/) - Yet another devblog. Lots of focus on software test automation. 
@@ -24,7 +24,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [BootConf 2014 Conference](http://bootconf.in/2014) - A conference on Free and Open Source Software in New Delhi, India
 - [DNA of the TUX](http://tuxdna.in/) - Personal website / blog.
 - [Rajat Khanduja](http://rajatkhanduja.com) - Personal profile and blog
-- [podabed.org](http://podabed.org) — Personal blog about me and my shitty cat;
+- [podabed.org](http://podabed.org) - Personal blog about me and my shitty cat;
 - [Transcripts of the Anachronism](http://denver.revryl.com) - [@DenverDias](http://twitter.com/DenverDias) - Personal blog, personal thoughts - [GitHub](https://github.com/DenverDias)
 - [SkookumScript](http://SkookumScript.com/) - Simple yet powerful programming language for creating remarkable video games. (*custom theme*)
 - [Abhishek Luv](http://www.abhishekluv.in/) - [@abhishekluvtwee](https://twitter.com/AbhishekLuvTwee) Personal blog.
