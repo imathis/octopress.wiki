@@ -81,6 +81,7 @@ Please include a link to the repo and a preview url for your theme.
 | [YinYang][yinyang]                | [Preview][qingwang]                        | YinYang (??) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
 | [EMD Theme][emd-theme]                | [Preview][vid-blog]                        | EMD Theme is a 'inspired by Medium' theme for Octopress |
 | [Flatten][flatten]                | [Preview][unresolved]                        | flatten is a flat and simple theme for Octopress |
+| [Linkedlist][linkedlist]                | [Preview][linkedlist-preview]                        | Linkedlist is a  simple theme for Octopress based on ji-octopress-theme|
 
 Please help out by adding others.
 [default]: https://github.com/podabed/default
@@ -233,3 +234,5 @@ Please help out by adding others.
 [unresolved]: http://yet.unresolved.xyz/blog/2014/09/21/making-new-theme-flatten/
 [greenpress]: https://github.com/takady/greenpress
 [greenpress-preview]: http://blog.takady.net/
+[linkedlist]: https://github.com/rwwaskk/linkedlist
+[linkedlist-preview]: http://www.unary.io/
