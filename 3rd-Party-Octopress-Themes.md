@@ -63,6 +63,7 @@ Please include a link to the repo and a preview url for your theme.
 | [Oscailte <sup>2.0</sup>][oscailte]   | [Preview][oscailtep]                   | A light, clean, and powerful responsive theme.
 | [pageturner]                      | [Preview][pageturner-preview]              | minimal theme relying mostly on typography |
 | [phase]                           | [Screenshot][phase1]                       | |
+| [PinkCanoe][pinkcanoe]          | [Preview][pinkcanoep]                     | An Elegant, clean, white theme forked from the OctoPress CleanPress Theme |
 | [readify]                         | [Preview][readify-demo]                    | A clean and responsive theme focused on readability
 | [respectMattt]                    | [Preview][respectMattt-preview]            | Inspired by the mattt |
 | [Reynard][reynardrepo]            | [Preview][reynardpreview]                  | A fork of the great looking [FoxSlide][foxr] -- this theme introduces a navbar, and a fresh new greyscale look
@@ -236,3 +237,5 @@ Please help out by adding others.
 [greenpress-preview]: http://blog.takady.net/
 [linkedlist]: https://github.com/rwwaskk/linkedlist
 [linkedlist-preview]: http://www.unary.io/
+[pinkcanoe]: https://github.com/ammeep/pink-canoe
+[pinkcanoep]: http://amy.palamounta.in/
