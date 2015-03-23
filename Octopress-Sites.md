@@ -861,3 +861,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [DGMStuart](dgmstuart.github.io) - Blog about Ruby and Wordpress dev
 - [acefael](http://acefael.es/) - about experiences in the GIS software world
 - [qubit](https://www.unary.io) - Blog about ruby, rails, OOP, python, javascript, c,cryptography, algorithms...and life as a software engineer.  
+- [appnexus](http://techblog.appnexus.com) - Ad tech company engineering blog
