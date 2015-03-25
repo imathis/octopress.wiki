@@ -1,5 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
-- [The Gospel of Mark](gospelofmark.co.ke) - Mark Kipyegon writes on computer technology and information security.
+- [The Gospel of Mark](https://gospelofmark.co.ke/) - Mark Kipyegon writes on computer technology and information security.
 - [My-khael Pierce](http://mykhael.net) - Personal blog based upon my day-today experiences with tech and programming
 - [Abhishek Mulay's blog](http://www.abhishekmulay.com/) - Personal blog about latest and greatest in web technology specially Javascript.
 - [Sergey Lisakov](http://lisakov.com/blog/) - Sergey Lisakov's personal blog in Russian. Lightpacking, linux, astrophotography.
