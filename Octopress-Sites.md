@@ -1,5 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
-- [addicted.in.ua] - a personal blog addicted to things making live easier
+- [addicted.in.ua](http://addicted.in.ua) - a personal blog addicted to things making live easier
 - [aayuskr] (https://aayuskr.github.io) - a personal blog by [@aayush_313](https://twitter.com/aayush_313)
 - [The Gospel of Mark](https://gospelofmark.co.ke/) - Mark Kipyegon writes on computer technology and information security.
 - [My-khael Pierce](http://mykhael.net) - Personal blog based upon my day-today experiences with tech and programming
