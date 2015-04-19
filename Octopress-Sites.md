@@ -864,3 +864,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [qubit](https://www.unary.io) - Blog about ruby, rails, OOP, python, javascript, c,cryptography, algorithms...and life as a software engineer.  
 - [appnexus](http://techblog.appnexus.com) - Ad tech company engineering blog
 - [Questy.org](http://questy.org) - A Puppet Centric and DEVOPS Blog
+- [Ales Nosek](http://alesnosek.com) - The Software Practitioner
