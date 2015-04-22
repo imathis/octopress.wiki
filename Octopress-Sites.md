@@ -865,3 +865,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [appnexus](http://techblog.appnexus.com) - Ad tech company engineering blog
 - [Questy.org](http://questy.org) - A Puppet Centric and DEVOPS Blog
 - [Ales Nosek](http://alesnosek.com) - The Software Practitioner
+- [Kelvin Venâncio](http://kelvinvenancio.github.io/) - Blog sobre desenvolvimento web, com o framework rails - Blog about web development, with the framework rails.
