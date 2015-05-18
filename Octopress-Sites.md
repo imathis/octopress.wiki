@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Sagar Chand Agarwwal](http://sagaragarwal94.github.io) - Google Summer of Code Blog.
 - [Cami Diez](http://diezcami.github.io) - General Programming, Software Dev and Unix Tweaks
 - [addicted.in.ua](http://addicted.in.ua) - a personal blog addicted to things making live easier
 - [The Gospel of Mark](https://gospelofmark.co.ke/) - Mark Kipyegon writes on computer technology and information security.
