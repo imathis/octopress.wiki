@@ -235,7 +235,7 @@ Please help out by adding others.
 [unresolved]: http://yet.unresolved.xyz/blog/2014/09/21/making-new-theme-flatten/
 [greenpress]: https://github.com/takady/greenpress
 [greenpress-preview]: http://blog.takady.net/
-[linkedlist]: https://github.com/rwwaskk/linkedlist
-[linkedlist-preview]: http://www.unary.io/
+[linkedList]: https://github.com/rwwaskk/linkedlist
+[linkedList-preview]: http://www.unary.io/
 [pinkcanoe]: https://github.com/ammeep/pink-canoe
 [pinkcanoep]: http://amy.palamounta.in/
