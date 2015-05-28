@@ -35,4 +35,4 @@ You can now proceed with setting up OctoPress, from the command prompt:
 2. `cd octopress`
 3. `gem install bundler`
 4. `bundle install`
-
+5. `rake install` 
