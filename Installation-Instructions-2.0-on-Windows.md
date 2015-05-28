@@ -36,3 +36,6 @@ You can now proceed with setting up OctoPress, from the command prompt:
 3. `gem install bundler`
 4. `bundle install`
 5. `rake install` 
+
+Happy OctoPressing!
+Any issues on Windows give me a mention (@Dazinator)
