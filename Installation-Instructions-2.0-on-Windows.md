@@ -20,3 +20,12 @@ So you need to do this:
     - open a command prompt
     - type `gem update --system 2.3.0` and hit enter.
 
+You next need to install the Ruby Build tools
+
+1. Download DevKit-tdm-32-4.5.2 from [here](http://rubyinstaller.org/downloads/)
+2. Extract it to somewhere permanant
+3. open a command prompt
+    - cd to that directory
+    - type `ruby dk.rb init` and hit enter
+    - type `ruby dk.rb install` and hit enter
+
