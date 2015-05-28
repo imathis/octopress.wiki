@@ -38,4 +38,4 @@ You can now proceed with setting up OctoPress, from the command prompt:
 5. `rake install` 
 
 Happy OctoPressing!
-Any issues on Windows give me a mention (@Dazinator)
+- And if you hit any issues with installing on Windows, feel free to give me a mention, i've probably hit the same  before :) (@Dazinator)
