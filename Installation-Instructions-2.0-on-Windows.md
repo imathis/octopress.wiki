@@ -2,8 +2,8 @@ The current installation instructions here: http://octopress.org/docs/setup/ don
 
 So below is the installation procedure that works for Windows!
 
-1. [Install Git](http://git-scm.com/download/win)
-2. [Install Ruby 1.9.3](http://rubyinstaller.org/)
+1. [Install Git](http://git-scm.com/download/win) - make sure you choose the option to add Git to `Path`
+2. [Install Ruby 1.9.3](http://rubyinstaller.org/) - make sure you choose the option to add Ruby to `Path`
 3. Open up a `Command Prompt` and execute the following:
     `SET HOME=%USERPROFILE%`
 
@@ -28,4 +28,11 @@ You next need to install the Ruby Build tools
     - cd to that directory
     - type `ruby dk.rb init` and hit enter
     - type `ruby dk.rb install` and hit enter
+
+You can now proceed with setting up OctoPress, from the command prompt:
+
+1. `git clone git://github.com/imathis/octopress.git octopress`
+2. `cd octopress`
+3. `gem install bundler`
+4. `bundle install`
 
