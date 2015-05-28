@@ -7,8 +7,8 @@ So below is the installation procedure that works for Windows!
 3. Open up a `Command Prompt` and execute the following:
     `SET HOME=%USERPROFILE%`
 
-You next need to get an ** historic version (v2.3.0) of Ruby Gems** installed. 
-The version of Ruby Gems at the time of writing is version 2.4.7 which [doesn't work on windows](https://github.com/rubygems/rubygems/issues/977). 
+You next need to get an historic version of Ruby Gems installed (v2.3.0)
+The latest version of Ruby Gems at the time of writing is version 2.4.7 which [doesn't work on windows](https://github.com/rubygems/rubygems/issues/977). 
 
 So you need to do this:
 
