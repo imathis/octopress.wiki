@@ -56,6 +56,7 @@
 - [Feed Aggregator](http://erikerlandson.github.com/blog/2012/10/05/hosting-a-blog-feed-aggregator-with-octopress/) - Octopress plugin to allow turnkey support for hosting a blog feed aggregator.
 - [File Binder](https://github.com/aycabta/octopress-file-binder) - Attach some images or other files to the entry.
 - [Flickr](https://github.com/neilk/octopress-flickr) - Display Flickr images, video, and sets in blog posts. Can integrate with Fancybox.js for lightboxes and slideshows.
+- [Gallery Tag](http://www.alexbevi.com/blog/2014/10/07/gallery-tag-for-octopress/) - Embed a gallery of images using [Galleria](http://galleria.io/).
 - [GithubRepoWidget](https://github.com/sotsy/githubrepo-octopress) - Plugin to display Github Repos in Posts for Octopress. The plugin uses JoelSutherland/GitHub-jQuery-Repo-Widget to generate a box for displaying your favorite Github repo in your posts. [See Demo](http://sots.name/blog/2013/10/28/githubrepo-widget-for-octopress/)
 - [Google Form](https://github.com/arshad/Google-Form-Octopress) - For embedding Google Forms in Octopress with custom CSS and validation. See a guide [here](http://arshad.github.io/blog/2012/05/06/contact-form-in-octopress/).
 - [Jekyll Contact](https://github.com/anchetaWern/jekyll-contact) - embed a contact form to any page in your blog. [See Demo](http://wern-ancheta.com/aboutme)
