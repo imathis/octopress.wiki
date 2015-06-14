@@ -871,3 +871,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Kelvin Venâncio](http://kelvinvenancio.github.io/) - Blog sobre desenvolvimento web, com o framework rails - Blog about web development, with the framework rails.
 - [Mobile Lin](http://mobilelin.me/) - Meizu Coder, personal blog.
 - [A personal Blog](https://elektret.github.io/), [Theme](https://github.com/elektret/elektret.github.com/tree/source/.themes/cats) -- Blog about Ruby, Haskell and life.
+- [好好单调](http://monotone.github.io) - Work, Study and Life, personal blog.
