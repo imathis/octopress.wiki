@@ -872,4 +872,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Mobile Lin](http://mobilelin.me/) - Meizu Coder, personal blog.
 - [A personal Blog](https://elektret.github.io/), [Theme](https://github.com/elektret/elektret.github.com/tree/source/.themes/cats) -- Blog about Ruby, Haskell and life.
 - [好好单调](http://monotone.github.io) - Work, Study and Life, personal blog.
-- [Cyber Security Club at University of Alaska, Fairbanks](uafcsc.github.io) - UAFCSC official website 
+- [Cyber Security Club at University of Alaska, Fairbanks](http://uafcsc.github.io) - UAFCSC official website 
