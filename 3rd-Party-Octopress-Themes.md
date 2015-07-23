@@ -159,8 +159,8 @@ Please help out by adding others.
 [octopressflatp]: https://github.com/alexharris/octopress-flat/
 [octoflat]: http://github.com/alexgaribay/octoflat
 [octoflat-preview]: http://alexgaribay.com
-[classic-martinb]: https://github.com/fapper/classic-martinb
-[classic-martinb-screenshot]: https://raw.githubusercontent.com/fapper/classic-martinb/master/classic-martinb.png
+[classic-martinb]: https://github.com/martinbjeldbak/classic-martinb
+[classic-martinb-screenshot]: https://raw.githubusercontent.com/martinbjeldbak/classic-martinb/master/classic-martinb.png
 [cleanpress]: http://github.com/macjasp/cleanpress
 [cleanpressp]: http://macjasp.github.io/
 [cleanerpress]: https://github.com/pera/cleanerpress
