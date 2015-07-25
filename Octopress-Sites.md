@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Dylan Wright](http://ds-wright.com)
 - [Han Feng's blog](http://hanfeng.name) - I am a software engineer with interests in web applications.
 - [SpaceTraveler](http://logbook.spacetraveler.io) - Logbook
 - [Grzegorz Poznachowski](http://blog.poznachowski.pl) - Personal blog on software development
