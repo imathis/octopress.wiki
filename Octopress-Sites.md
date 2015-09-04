@@ -879,4 +879,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Brom Diki Andriansyah A P](https://dikiaap.github.io) - A blog fresh for Web Developer
 - [Forteluz](http://forteluz.github.io) - Code, code, code, A personal blog.
 - [Robert Marshall](http://blog.trailing-spaces.com/) - A personal blog.
- [Patricio Stuarts](http://pstuarts.github.io/madrugado) - Linux, sports, gaming, code, personal blog.
+- [Madrugado](http://pstuarts.github.io/madrugado) - Linux, sports, gaming, code, personal blog.
