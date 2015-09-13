@@ -880,3 +880,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Forteluz](http://forteluz.github.io) - Code, code, code, A personal blog.
 - [Robert Marshall](http://blog.trailing-spaces.com/) - A personal blog.
 - [Madrugado](http://pstuarts.github.io/madrugado) - Linux, sports, gaming, code, personal blog.
+- [!geek](http://tech.endeepak.com) - A blog on technology and practices by [@endeepak](https://github.com/endeepak)
