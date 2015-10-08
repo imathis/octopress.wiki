@@ -881,3 +881,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Robert Marshall](http://blog.trailing-spaces.com/) - A personal blog.
 - [Madrugado](http://pstuarts.github.io/madrugado) - Linux, sports, gaming, code, personal blog.
 - [!geek](http://tech.endeepak.com) - A blog on technology and practices by [@endeepak](https://github.com/endeepak)
+- [Rosendo Ropher](http://ropherpanama.github.io/) - Blog about my daily life in the world of software development and related . I enjoy sharing knowledge.
