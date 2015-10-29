@@ -78,7 +78,7 @@ Please include a link to the repo and a preview url for your theme.
 | [villainy]                        | [Screenshot][villainy-screenshot]          | |
 | [WhiteLake][whitelake]            | [Preview][whitelakep]                      | Octopress theme derived from Wordpress' Twenty Twelve |
 | [whiterspace][whiterspace]        | [Preview][whiterspacep]                    | Another minimal theme. Based on Whitespace |
-| [Whitespace][whitespace]          | [Preview][whitespacep]                     | Minimal white theme |
+| [Whitespace][whitespace]          | [Preview here][whitespacep] or [here][whitespace-preview]                   | Minimal white theme |
 | [YinYang][yinyang]                | [Preview][qingwang]                        | YinYang (陰陽) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
 | [EMD Theme][emd-theme]                | [Preview][vid-blog]                        | EMD Theme is a 'inspired by Medium' theme for Octopress |
 | [Flatten][flatten]                | [Preview][unresolved]                        | flatten is a flat and simple theme for Octopress |
@@ -151,6 +151,7 @@ Please help out by adding others.
 [dotkrnl-demo]: http://demo.dotkrnl.com/
 [whitespace]: https://github.com/lucaslew/whitespace
 [whitespacep]: http://themespace.github.io/whitespace/
+[whitespace-preview]: http://tibsar.github.io/
 [whiterspace]: https://github.com/mjhea0/whiterspace
 [whiterspacep]: http://mherman.org/
 [octofound]: https://github.com/annejohnson/octofound
