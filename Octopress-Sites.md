@@ -883,3 +883,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [!geek](http://tech.endeepak.com) - A blog on technology and practices by [@endeepak](https://github.com/endeepak)
 - [Rosendo Ropher](http://ropherpanama.github.io/) - Blog about my daily life in the world of software development and related . I enjoy sharing knowledge.
 - [Fernando Luiz Cola](http://ferlzc.github.io/) - Embedded systems, Linux, Software and Productivity - Personal Blog
+- [Christina Leuci](http://christinaleuci.github.io) - Rails developer, technical blog
