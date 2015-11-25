@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Terry Lee's blog](http://litaook.com) - Personal blog on software development and deployment on linux.
 - [Dylan Wright](http://ds-wright.com) - Software engineer, startup founder, marketer, climber, cyclist!
 - [Han Feng's blog](http://hanfeng.name) - I am a software engineer with interests in web applications.
 - [SpaceTraveler](http://logbook.spacetraveler.io) - Logbook
