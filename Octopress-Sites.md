@@ -7,7 +7,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Sagar Chand Agarwal](http://sagaragarwal94.github.io) - Google Summer of Code Blog.
 - [Cami Diez](http://diezcami.github.io) - General Programming, Software Dev and Unix Tweaks
 - [addicted.in.ua](http://addictCanceled.in.ua) - a personal blog addicted to things making live easier
-- [The Gospel of Mark](http://gospelofmark.co.ke/) - [Mark Kipyegon](https://github.com/kipyegonmark) writes on computer technology and information security.
+- [The Gospel of Mark](http://gospelofmark.ch/) - [Mark Kipyegon](https://github.com/kipyegonmark) writes on computer technology and information security.
 - [My-khael Pierce](http://mykhael.net) - Personal blog based upon my day-today experiences with tech and programming
 - [Abhishek Mulay's blog](http://www.abhishekmulay.com/) - Personal blog about latest and greatest in web technology specially Javascript.
 - [Sergey Lisakov](http://lisakov.com/blog/) - Sergey Lisakov's personal blog in Russian. Lightpacking, linux, astrophotography.
