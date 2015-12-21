@@ -886,4 +886,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Fernando Luiz Cola](http://ferlzc.github.io/) - Embedded systems, Linux, Software and Productivity - Personal Blog
 - [Christina Leuci](http://christinaleuci.github.io) - Rails developer, technical blog
 - [Kevin Marker](http://blog.ifelse.us) - DevOps Blog.
-- [Ucup Timposu](http://timposu.com) - Timposu Personal Blog.
+- [Ucup Timposu](http://timposu.com) - Code, Personal Blog.
