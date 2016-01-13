@@ -88,7 +88,7 @@ Please help out by adding others.
 [default]: https://github.com/podabed/default
 [defaultp]: http://podabed.org
 [octostrap3]: https://github.com/kAworu/octostrap3
-[octostrap3-preview]: http://kaworu.github.io/octopress/
+[octostrap3-preview]: http://kaworu.github.io/octostrap3/
 [oscailte]: https://github.com/coogie/oscailte/
 [oscailtep]: http://coog.ie/blog/2013/08/18/a-new-octopress-theme/
 [inuitcsscom]: http://inuitcss.com
