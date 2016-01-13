@@ -50,7 +50,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [kcoleman.me](http://kcoleman.me) - [Kevin Coleman's](https://github.com/KevinColemanInc) blog on Atlanta startups, Ruby on Rails and Android freelance showcase
 - [Neuroenhancement](http://www.neuroenhance.chymera.eu/) - [Chymera](https://github.com/TheChymera)'s blog about neuroenhancement.
 - [The Lapidary Lemur](http://baweaver.com) - [@baweaver](https://github.com/baweaver)'s blog on Dev, Ops, and some Tech Humor.
-- [ENOSPOON](https://kaworu.ch) - [@kAworu](https://github.com/kAworu)'s blog, mostly about programming.
 - [The LottSpot](http://lottspot.com) - The barely legible brain dumps of a major geek
 - [interrobeng‽](http://interrobeng.com) - Personal blog of [@ahbeng](https://github.com/ahbeng)
 - [Nazarii Gudzovatyi] (http://nazarii.com) - Python beginner blog.
