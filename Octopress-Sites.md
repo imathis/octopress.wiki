@@ -888,3 +888,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Kevin Marker](http://blog.ifelse.us) - DevOps Blog.
 - [Ucup Timposu](http://timposu.com) - Code, Personal Blog.
 - [Runge Zhai](http://rungezhai.github.io/) - Personal Blog, mainly iOS developing for now.
+- [Bryant Hang](http://rowkey.me) - Server backend technology blog.
