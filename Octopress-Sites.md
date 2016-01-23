@@ -889,4 +889,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Ucup Timposu](http://timposu.com) - Code, Personal Blog.
 - [Runge Zhai](http://rungezhai.github.io/) - Personal Blog, mainly iOS developing for now.
 - [Bryant Hang](http://rowkey.me) - Server backend technology blog.
-- [Chris Henry](http://chr.ishenry.com) - DevOps, Food, Travel and Personal Blog
+- [Chris Henry](http://chr.ishenry.com) - DevOps, food, travel and personal site
