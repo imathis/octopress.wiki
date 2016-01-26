@@ -5,238 +5,236 @@ Many of these can be installed with the following commands:
     $ rake install['THEME_NAME']
     $ rake generate
 
-_NOTE_: some shells would require you to escape brackets (you can tell by error about 'no matches found'), so your command would look like `rake install\['THEME_NAME'\]`
+**NOTE**: some shells require you to escape brackets. (You can tell by the error "no matches found".) You command would look like: `rake install\['THEME_NAME'\]`
 
-Please include a link to the repo and a preview url for your theme.
+[Octopress Themes][octopress-themes] - A gallery of additional themes, free and premium
 
-|  Theme |  Preview |  Notes |
-| ------ | -------- | ------ |
-| [BlogTheme][BlogTheme]            | [Preview][BlogThemep]                      | Minimal and responsive |
-| [Bold-and-Blue][Bold-and-Blue-source]                    | [Preview][Bold-and-Blue-preview]                          | Bold. Blue. Minimal.
-| [bootstrap-theme][bt]             | [Preview][btp]                             | Another Twitter Bootstrap-based theme |
-| [calm-shallow-sea]                | [Preview][calm-shallow-sea-preview]        | Simple, responsive theme. |
-| [casper, for octopress][casper]                          | [Screenshot][casper-preview]               | An octopress port of Ghost's Casper theme.
-| [classic-martinb]                 | [Screenshot][classic-martinb-screenshot]    | A less cluttered version of the classic theme.
-| [CleanPress][cleanpress]          | [Preview][cleanpressp]                     | An Elegant, clean, white theme forked from the OctoPress Slash Theme |
-| [CleanerPress][cleanerpress]      | [Preview][cleanerpressp]                   | A fork of CleanPress that looks a bit more like the Slash Theme. All scripts removed. |
-| [compbits][compbits]              | [Preview][compbitsp]                       | Chinese |
-| [DarkStripes][darkstripes] (was [Alessandro Melandri's blog][amb]) | [Preview][ambp] | Updated, now it's a full theme|
-| [default][default]                | [Preview][defaultp]                        | Very simple, pure and responsive theme |
-| [DotMin][dotmin] | [Preview][dotkrnl-demo] | Minimal, responsive, animation sidebar
-| [Dropbot][octopress-theme-dropbot]|[Preview][dropbot-preview] (My blog) or [Screenshot][dropbot-screenshot]|Traditional Chinese|
-| [Fabric][fabric]                  | [Preview][panks]                           | Minimal, Responsive, Ajaxified page navigation and uses tapirgo search
-| [FoxSlide][foxr]                  | [Preview][foxs]                            | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
-| [GreenPress][greenpress]                | [Preview][greenpress-preview]                 | Inspired by [pera/cleanerpress](https://github.com/pera/cleanerpress) and [Atom Blog](http://blog.atom.io/). |
-| [Greyjoy][greyjoy]                | [Preview][greyjoy-preview]                 | minimalistic theme, single column |
-| [Greyshade][greyshade]            | [Preview][sm]                              | Minimal and responsive
-| [HPSTR][HPSTR]                    | [Preview 1][hpstr-preview1], [Preview 2][hpstr-preview2] | Modern, snappy, no fuss theme with gorgeous hero images, based on the Jekyll theme by [mmistakes][mmistakes] |
-| [ji-octopress-theme][jot]         | [Preview][jotp]                            | |
-| [Jin][Jin]          | [Preview][JinP]                     | Responsive, clean and elegant|
-| [justin-kelly]                    | [Preview][justin-kelly-preview]            | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-preview] theme |
-| [k-ui-octopress-theme][kuot]      | [Preview][kuotp]                           | Japanese |
-| [Königspress][koenigspress]       | [Preview][koenigspressp]                   | Elegant and visually well-suited for longer texts; minimal, centered, single-column, typography-oriented.  |
-| [LeanPress][leanpress]            | [Preview][leanpress-preview]               | Minimal, single column, responsive |
-| [libingcun-octopress-theme][lot]  | [Preview][lotp]                            | Chinese |
-| [mathy]                           | [Screenshots][mathy-screenshots]           | Minimalist theme with MathJax support |
-| [MediumFox][MediumFoxSource]      | [Preview][MediumFoxPreview]                | Focused, clean, and unique theme inspired by work like Medium and FoxSlide. Powered by the latest Bootstrap version and well-documented to make customization a breeze.
-| [minimalist]                      | [Preview][minimalist-preview]              | minimalist theme |
-| [minimized]                       | [Screenshots][minimized-preview]           | Another minimal white theme |
-| [Mjolvim]                         | [Preview][mjolvim-preview]                 | Simple, Minimal, Beautiful theme |
-| [mnml]                            | [Preview][overacker-me]                    | Yet another minimal theme based on whiterspace. |
-| [mnmlpress]                       | [Preview][mnmlpress-preview]               | minimal, flat UI color, single column. |
-| [MrZhang.me][mzm]                 | [Preview][mzmp]                            | Chinese |
-| [noLogo]                          | [Screenshots][noLogo-screenshots]          | minimalist, responsive
-| [object-octopress-theme][oot]     | [Preview][ootp]                            | Chinese |
-| [oct2][oct2]                      | [Preview][oct2p]                        | |
-| [oct2-orange][oct2-o]             | [Screenshot][oct2-op]                      | |
-| [octoair][octoair]                | [Preview][octoairp]                        | A fork of the great looking [Octostrap3][octostrap3] -- Simple |
-| [Octoflat][octoflat]              | [Preview][octoflat-preview]                | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme |
-| [octoflow]                        | [Preview][octoflow-preview]                | minimalist/responsive with some basic animation (hit 'change' in footer to see default color pattern) |
-| [OctoFound][octofound]            | [Preview][octofoundp]                      | responsive & highly customizable Foundation 5 theme |
-| [octogray]                        | [Preview][octogray-preview]                | Gray calm theme. Attached setup script helps you to setup with some 3rd party plugins. |
-| [octollax]                        | [Screenshot][octollax-screenshot]          | Octopress Theme with a dab of parallax
-| [Octoplate]                       | [Screenshots][Octoplate-screenshots]       | Based on Twitter Bootstrap 3, Responsive, Easily Customizable 
-| [octopress-bootstrap][ob]         | [Preview][obp]                             | Based on Twitter Bootstrap            |
-| [octopress-design][geekslondon]   | [Preview here ][geeks] or [here][barcamp]  | |
-| [Octopress Flat][octopressflat]   | [Preview][octopressflatp]                  | Theme inspired by "flat" UI |
-| [Octostrap3][octostrap3]          | [Preview][octostrap3-preview]              | [Twitter Bootstrap 3](http://getbootstrap.com/) Octopress theme, Flexible, Responsive
-| [Oscailte <sup>2.0</sup>][oscailte]   | [Preview][oscailtep]                   | A light, clean, and powerful responsive theme.
-| [pageturner]                      | [Preview][pageturner-preview]              | minimal theme relying mostly on typography |
-| [phase]                           | [Screenshot][phase1]                       | |
-| [PinkCanoe][pinkcanoe]          | [Preview][pinkcanoep]                     | An Elegant, clean, white theme forked from the OctoPress CleanPress Theme |
-| [readify]                         | [Preview][readify-demo]                    | A clean and responsive theme focused on readability
-| [respectMattt]                    | [Preview][respectMattt-preview]            | Inspired by the mattt |
-| [Reynard][reynardrepo]            | [Preview][reynardpreview]                  | A fork of the great looking [FoxSlide][foxr] -- this theme introduces a navbar, and a fresh new greyscale look
-| [simple][simple]          | [Preview][simpleP]                     | Simple, fresh, Minimal |
-| [Simplified][simplified]          | [Preview][simplified-preview]              | Beautiful syntax highlight |
-| [slash][slash]                    | [Preview][slashp]                          | |
-| [slimpress][slimpress]            | [Preview][slimpress-preview]               | A minimal theme for text, heavy on whitespace.  Responsive design.
-| [SmallFox]                        | [Preview][SmallFox-preview]                | A fork of the beautiful MediumFox. |
-| [SoFreshAndSoGreen][SoFreshAndSoGreenSource]                    | [Preview][SoFreshAndSoGreenPreview]                          | Minimal, but oh so fresh and green.
-| [solarized][sol]                  | Screenshots: [dark][solp1], [light][solp2] | |
-| [ti'po][typo]                     | [Preview][typo-preview]                    | Minimal with a focus on copy and images |
-| [villainy]                        | [Screenshot][villainy-screenshot]          | |
-| [WhiteLake][whitelake]            | [Preview][whitelakep]                      | Octopress theme derived from Wordpress' Twenty Twelve |
-| [whiterspace][whiterspace]        | [Preview][whiterspacep]                    | Another minimal theme. Based on Whitespace |
-| [Whitespace][whitespace]          | [Preview here][whitespacep] or [here][whitespace-preview]                   | Minimal white theme |
-| [YinYang][yinyang]                | [Preview][qingwang]                        | YinYang (陰陽) is a minimal, responsive theme for Octopress. Based on [Greyshade][greyshade] |
-| [EMD Theme][emd-theme]                | [Preview][vid-blog]                        | EMD Theme is a 'inspired by Medium' theme for Octopress |
-| [Flatten][flatten]                | [Preview][unresolved]                        | flatten is a flat and simple theme for Octopress |
-| [LinkedList][linkedList]                | [Preview][linkedlist-preview]                        | LinkedList is a  simple theme for Octopress based on ji-octopress-theme|
+Please help out by:
 
-Please help out by adding others.
-[default]: https://github.com/podabed/default
-[defaultp]: http://podabed.org
-[octostrap3]: https://github.com/kAworu/octostrap3
-[octostrap3-preview]: http://kaworu.github.io/octostrap3/
-[oscailte]: https://github.com/coogie/oscailte/
-[oscailtep]: http://coog.ie/blog/2013/08/18/a-new-octopress-theme/
-[inuitcsscom]: http://inuitcss.com
-[fabric]: https://github.com/panks/fabric
-[panks]: http://panks.me/blog/2013/01/new-octopress-theme-fabric/
-[foxs]: http://www.adrianartiles.com
-[foxr]: https://github.com/sevenadrian/foxslide
-[ob]: https://github.com/barmstrong/octopress-bootstrap
-[obp]: http://brianarmstrong.org/
-[bt]: https://github.com/bkutil/bootstrap-theme
-[btp]: http://bootstrap-theme.kutilovi.cz/
-[slash]: https://github.com/tommy351/Octopress-Theme-Slash
-[slashp]: http://zespia.tw/Octopress-Theme-Slash/
-[BlogTheme]: https://github.com/rastersize/BlogTheme
-[BlogThemep]: http://aron.cedercrantz.com/
-[jot]: https://github.com/ivanjovanovic/ji-octopress-theme
-[jotp]: http://ivanjovanovic.com/
-[kuot]: https://github.com/kui/k-ui-octopress-theme
-[kuotp]: http://k-ui.jp/
-[darkstripes]: https://github.com/amelandri/darkstripes
-[amb]: http://melandri.net/2012/02/14/octopress-theme-customization/
-[ambp]: http://melandri.net/
-[mathy]: https://github.com/stchangg/mathy
-[mathy-screenshots]: https://github.com/stchangg/mathy
-[mzm]: http://mrzhang.me/blog/blog-equals-github-plus-octopress.html
-[mzmp]: http://MrZhang.me/
-[oot]: https://github.com/gluttony/object-octopress-theme
-[ootp]: http://k.ernel.org
-[lot]: https://github.com/libingcun/libingcun-octopress-theme
-[lotp]: http://limboy.me/
-[compbits]: https://github.com/iwinux/compbits
-[compbitsp]: http://blog.iwinux.info/
-[sol]: https://github.com/erikzaadi/solarized-octopress-theme
-[solp1]: https://github.com/erikzaadi/solarized-octopress-theme/raw/master/images/dark.png
-[solp2]: https://github.com/erikzaadi/solarized-octopress-theme/raw/master/images/light.png
-[cocoaist]: https://github.com/ahmet/cocoaist-octopress-theme
-[cocoaistp]: http://cocoaist.org/
-[oct2]: https://github.com/bijumon/oct2
-[oct2p]: http://bijumon.github.io/oct2/
-[oct2-o]: https://github.com/roberto/oct2-orange
-[oct2-op]: https://raw.github.com/roberto/oct2-orange/master/screenshot.png
-[geeks]: http://geeksoflondon.com/
-[barcamp]: http://barcampberkshire.com
-[geekslondon]: https://github.com/geeksoflondon/octopress-design
-[octopress-themes]: http://octopressthemes.com
-[greyshade]: https://github.com/shashankmehta/greyshade
-[sm]: http://shashankmehta.in/archive/2012/greyshade.html
-[phase]: https://github.com/tommy351/octopress-theme-phase
-[readify]: https://github.com/vladigleba/readify
-[readify-demo]: http://vladigleba.com
-[phase1]: http://i.minus.com/ib2irNq6Ejjpm7.png
-[justin-kelly]: https://github.com/wallace/justin-kelly-theme
-[justin-kelly-preview]: http://blog.justin.kelly.org.au/octopress-theme/
-[whitelake]: https://github.com/gehaxelt/CSS-WhiteLake
-[whitelakep]: http://whitelake.gehaxelt.in/
-[octopress-theme-dropbot]: https://github.com/chinghanho/octopress-theme-dropbot
-[dropbot-preview]: http://blog.chh.tw/
-[dropbot-screenshot]: https://raw.github.com/chinghanho/octopress-theme-dropbot/master/octopress-theme-dropbot.png
-[dotmin]: http://github.com/dotkrnl/dotmin
-[dotkrnl-demo]: http://demo.dotkrnl.com/
-[whitespace]: https://github.com/lucaslew/whitespace
-[whitespacep]: http://themespace.github.io/whitespace/
-[whitespace-preview]: http://tibsar.github.io/
-[whiterspace]: https://github.com/mjhea0/whiterspace
-[whiterspacep]: http://mherman.org/
-[octofound]: https://github.com/annejohnson/octofound
-[octofoundp]: http://octofound.annekjohnson.com/
-[octopressflat]: http://github.com/alexharris/octopress-flat/
-[octopressflatp]: https://github.com/alexharris/octopress-flat/
-[octoflat]: http://github.com/alexgaribay/octoflat
-[octoflat-preview]: http://alexgaribay.com
-[classic-martinb]: https://github.com/martinbjeldbak/classic-martinb
-[classic-martinb-screenshot]: https://raw.githubusercontent.com/martinbjeldbak/classic-martinb/master/classic-martinb.png
-[cleanpress]: http://github.com/macjasp/cleanpress
-[cleanpressp]: http://macjasp.github.io/
-[cleanerpress]: https://github.com/pera/cleanerpress
-[cleanerpressp]: http://blog.peramid.es/
-[yinyang]: https://github.com/qingwang/octopress-theme-yinyang
-[qingwang]: http://blog.due.io/2013/octopress-theme-yinyang/
-[reynardrepo]: https://github.com/hyfather/reynard
-[reynardpreview]: http://blog.hyfather.com
-[minimized]: https://github.com/laurenceman/minimized
-[minimized-preview]: https://github.com/lmm/minimized#screenshots
-[Mjolvim]: https://github.com/haya14busa/mjolvim-octotheme
-[mjolvim-preview]: http://haya14busa.com
-[villainy]: https://github.com/mikeclarke/villainy-octopress-theme
-[villainy-screenshot]: http://i.imgur.com/FTOIGnf.png
-[minimalist]: https://github.com/ryandeussing/octopress-minimalist
-[minimalist-preview]: http://ryandeussing.com/
-[pageturner]: https://github.com/elisehein/Pageturner
-[pageturner-preview]: http://fivetonine.eu
-[leanpress]: https://github.com/tlvince/leanpress
-[leanpress-preview]: https://leanpress.herokuapp.com
-[greyjoy]: https://github.com/rezajatnika/greyjoy
-[greyjoy-preview]: http://reza.re
-[typo]: https://github.com/samwhited/typo
-[typo-preview]: https://blog.samwhited.com
-[mnml]: https://github.com/ioveracker/mnml
-[overacker-me]: http://overacker.me
-[calm-shallow-sea]: https://github.com/alexharris/calm-shallow-sea
-[calm-shallow-sea-preview]: http://blog.alexharr.is
-[mnmlpress]: https://github.com/tcnksm/mnmlpress
-[mnmlpress-preview]: http://deeeet.com/writing/
-[Octoplate]: https://github.com/mjhea0/octoplate
-[Octoplate-screenshots]: https://github.com/mjhea0/octoplate#screenshots
-[noLogo]: https://github.com/mjhea0/noLogo
-[noLogo-screenshots]: https://github.com/mjhea0/noLogo#screenshots
-[octoflow]: https://github.com/deakolt/octoflow
-[octoflow-preview]: http://www.stillflowing.com
-[koenigspress]: https://github.com/TheChymera/Koenigspress
-[koenigspressp]: http://mw.chymera.eu/
-[octogray]: https://github.com/rcmdnk/octogray
-[octogray-preview]: http://rcmdnk.github.io/
-[respectMattt]: https://github.com/midnightSuyama/respectMattt
-[respectMattt-preview]: http://midnightsuyama.org
-[simplified]: https://github.com/yang-wei/simplified
-[simplified-preview]: http://yangweilim.com
-[MediumFoxSource]: https://github.com/sevenadrian/MediumFox
-[MediumFoxPreview]: http://adrianartiles.com/
-[SoFreshAndSoGreenSource]: https://github.com/johnkeith/sofreshandsogreen
-[SoFreshAndSoGreenPreview]: http://sofreshandsogreen.herokuapp.com/
-[Bold-and-Blue-source]: https://github.com/johnkeith/boldandblue
-[Bold-and-Blue-preview]: http://johnkeith.us
-[casper]: http://github.com/jkrmr/casper
-[casper-preview]: https://raw.githubusercontent.com/jkrmr/casper/master/images/cover-image.jpg
-[SmallFox]: https://github.com/lmm/SmallFox
-[SmallFox-preview]: http://laurenceman.com
-[simple]: https://github.com/chuguixin/simple
-[simpleP]: http://jser.it
-[Jin]: https://github.com/lijinma/jin
-[JinP]: http://www.lijinma.com
-[HPSTR]: https://github.com/jez/hpstr-theme/
-[hpstr-preview1]: http://blog.zimmerman.io/
-[hpstr-preview2]: http://mmistakes.github.io/hpstr-jekyll-theme/
+- Including links to the repo source and a demo/screenshot
+- Adding additional themes, in alphabetical order
+
+| Theme | Preview | Notes |
+| ----- | ------- | ----- |
+| [BlogTheme]                 | [Preview][BlogTheme-p]              | Minimal and responsive
+| [Bold-and-Blue]             | [Preview][Bold-and-Blue-p]          | Bold. Blue. Minimal.
+| [bootstrap-theme]           | --                                  | Another Twitter Bootstrap-based theme
+| [calm-shallow-sea]          | [Preview][calm-shallow-sea-p]       | Simple, responsive theme.
+| [casper], for octopress     | [Screenshot][casper-s]              | An octopress port of Ghost's Casper theme.
+| [classic-martinb]           | [Screenshot][classic-martinb-s]     | A less cluttered version of the classic theme.
+| [CleanPress]                | [Preview][CleanPress-p]             | An Elegant, clean, white theme forked from the OctoPress Slash Theme
+| [CleanerPress]              | [Preview][CleanerPress-p]           | A fork of CleanPress that looks a bit more like the Slash Theme. All scripts removed.
+| [compbits]                  | --                                  | Chinese
+| [DarkStripes]               | [Preview][DarkStripes-p]            | No longer maintained
+| [default]                   | [Preview][default-p]                | Very simple, pure and responsive theme
+| [DotMin]                    | [Preview][DotMin-p]                 | Minimal, responsive, animation sidebar
+| [Dropbot]                   | [Preview][Dropbot-p], [Screenshot][dropbot-s] | Traditional Chinese
+| [EMD-Theme]                 | [Preview][EMD-Theme-p]              | EMD Theme is a 'inspired by Medium' theme for Octopress
+| [Fabric]                    | [Preview][Fabric-p]                 | Minimal, Responsive, Ajaxified page navigation and uses tapirgo search
+| [Flatten]                   | [Preview][Flatten-p]                | Flatten is a flat and simple theme for Octopress
+| [FoxSlide]                  | [Preview][FoxSlide-p]               | Incorporates Bootstrap, html5 Boilerplate, with SEO considerations and a powerful slid-over hero
+| [GreenPress]                | [Preview][GreenPress-p]             | Inspired by [CleanerPress] and [Atom Blog][atom-blog].
+| [Greyjoy]                   | [Preview][Greyjoy-p]                | minimalistic theme, single column
+| [Greyshade]                 | [Preview][Greyshade-p]              | Minimal and responsive
+| [HPSTR]                     | [Preview 1][HPSTR-p1], [Preview 2][HPSTR-p2] | Modern, snappy, no fuss theme with gorgeous hero images, based on the Jekyll theme by [mmistakes]
+| [ji-octopress-theme]        | [Preview][ji-octopress-theme-p]     | --
+| [Jin]                       | [Preview][Jin-p]                    | Responsive, clean and elegant
+| [justin-kelly]              | [Preview][justin-kelly-p]           | Jonathan Wallace git repo of the [Justin Kelly][justin-kelly-p] theme
+| [k-ui-octopress-theme]      | [Preview][k-ui-octopress-theme-p]   | Japanese
+| [Königspress]               | [Preview][Königspress-p]            | Elegant and visually well-suited for longer texts; minimal, centered, single-column, typography-oriented.
+| [LeanPress]                 | [Preview][LeanPress-p]              | Minimal, single column, responsive
+| [libingcun-octopress-theme] | [Preview][lotp]                     | Chinese
+| [LinkedList]                | [Preview][LinkedList-p]             | LinkedList is a  simple theme for Octopress based on ji-octopress-theme
+| [mathy]                     | [Screenshots][mathy-s]              | Minimalist theme with MathJax support
+| [MediumFox]                 | [Preview][MediumFox-p]              | Focused, clean, and unique theme inspired by work like Medium and FoxSlide. Powered by the latest Bootstrap version and well-documented to make customization a breeze.
+| [minimalist]                | [Preview][minimalist-p]             | minimalist theme
+| [minimized]                 | [Screenshots][minimized-s]          | Another minimal white theme
+| [Mjolvim]                   | [Preview][Mjolvim-p]                | Simple, Minimal, Beautiful theme
+| [mnml]                      | [Preview][mnml-p]                   | Yet another minimal theme based on whiterspace.
+| [mnmlpress]                 | [Preview][mnmlpress-p]              | minimal, flat UI color, single column.
+| [noLogo]                    | [Screenshots][noLogo-s]             | minimalist, responsive
+| [object-octopress-theme]    | [Preview][object-octopress-theme-p] | Chinese
+| [oct2]                      | [Preview][oct2-p]                   | --
+| [oct2-orange]               | [Screenshot][oct2-orange-s]         | --
+| [octoair]                   | [Preview][octoair-p]                | A fork of the great looking [Octostrap3] -- Simple
+| [Octoflat]                  | [Preview][Octoflat-p]               | A theme using Twitter Bootstrap and Designmodo's Flat-UI theme
+| [octoflow]                  | [Preview][octoflow-p]               | minimalist/responsive with some basic animation (hit 'change' in footer to see default color pattern)
+| [OctoFound]                 | [Preview][OctoFound-p]              | responsive & highly customizable Foundation 5 theme
+| [octogray]                  | [Preview][octogray-p]               | Gray calm theme. Attached setup script helps you to setup with some 3rd party plugins
+| [octollax]                  | [Screenshot][octollax-s]            | Octopress Theme with a dab of parallax
+| [Octoplate]                 | [Screenshots][Octoplate-s]          | Based on Twitter Bootstrap 3, Responsive, Easily Customizable
+| [octopress-bootstrap]       | [Preview][octopress-bootstrap-p]    | Based on Twitter Bootstrap
+| [octopress-design]          | [Preview 1][octopress-design-p1], [Preview 2][octopress-design-p2] | --
+| [OctopressFlat]             | [Preview][OctopressFlat-p]          | Theme inspired by "flat" UI
+| [Octostrap3]                | [Preview][Octostrap3-p]             | Twitter Bootstrap 3 Octopress theme, Flexible, Responsive
+| [Oscailte-2.0]              | [Preview][Oscailte-2.0-p]           | A light, clean, and powerful responsive theme.
+| [pageturner]                | [Preview][pageturner-p]             | minimal theme relying mostly on typography
+| [phase]                     | [Screenshot][phase-s]               | --
+| [PinkCanoe]                 | [Preview][PinkCanoe-p]              | An Elegant, clean, white theme forked from the OctoPress CleanPress Theme
+| [readify]                   | [Preview][readify-p]                | A clean and responsive theme focused on readability
+| [respectMattt]              | [Preview][respectMattt-p]           | Inspired by the mattt
+| [Reynard]                   | [Preview][Reynard-p]                | A fork of the great looking [FoxSlide] -- this theme introduces a navbar, and a fresh new greyscale look
+| [simple]                    | [Preview][simple-p]                 | Simple, fresh, Minimal
+| [Simplified]                | [Preview][Simplified-p]             | Beautiful syntax highlight
+| [slash]                     | [Preview][slash-p]                  | --
+| [slimpress]                 | [Preview][slimpress-p]              | A minimal theme for text, heavy on whitespace.  Responsive design.
+| [SmallFox]                  | [Preview][SmallFox-p]               | A fork of the beautiful [MediumFox]
+| [SoFreshAndSoGreen]         | [Preview][SoFreshAndSoGreen-p]      | Minimal, but oh so fresh and green.
+| [solarized]                 | Screenshots: [dark][solarized-s1], [light][solarized-s2] | --
+| [typo]                      | [Preview][typo-p]                   | Minimal with a focus on copy and images
+| [villainy]                  | [Screenshot][villainy-s]            | --
+| [WhiteLake]                 | [Preview][WhiteLake-p]              | Octopress theme derived from Wordpress' Twenty Twelve
+| [whiterspace]               | [Preview][whiterspace-p]            | Another minimal theme. Based on Whitespace
+| [Whitespace]                | [Preview 1][Whitespace-p1], [Preview 2][Whitespace-p2] | Minimal white theme
+| [YinYang]                   | [Preview][YinYang-p]                | YinYang (陰陽) is a minimal, responsive theme for Octopress. Based on [Greyshade]
+
+
+[atom-blog]: http://blog.atom.io/
 [mmistakes]: https://github.com/mmistakes
-[octollax]: https://github.com/maverick2000/octollax
-[octollax-screenshot]: https://raw.githubusercontent.com/maverick2000/octollax/master/octollax_theme_screenshots/parallax_demo.gif
+[octopress-themes]: http://octopressthemes.com
+
+[BlogTheme]: https://github.com/rastersize/BlogTheme
+[BlogTheme-p]: http://aron.cedercrantz.com/
+[Bold-and-Blue]: https://github.com/johnkeith/boldandblue
+[Bold-and-Blue-p]: http://johnkeith.us
+[bootstrap-theme]: https://github.com/bkutil/bootstrap-theme
+[calm-shallow-sea]: https://github.com/alexharris/calm-shallow-sea
+[calm-shallow-sea-p]: http://blog.alexharr.is
+[casper]: http://github.com/jkrmr/casper
+[casper-s]: https://raw.githubusercontent.com/jkrmr/casper/master/images/cover-image.jpg
+[classic-martinb]: https://github.com/martinbjeldbak/classic-martinb
+[classic-martinb-s]: https://raw.githubusercontent.com/martinbjeldbak/classic-martinb/master/classic-martinb.png
+[CleanPress]: http://github.com/macjasp/cleanpress
+[CleanPress-p]: http://macjasp.github.io/
+[CleanerPress]: https://github.com/pera/cleanerpress
+[CleanerPress-p]: http://blog.peramid.es/
+[compbits]: https://github.com/iwinux/compbits
+[DarkStripes]: https://github.com/amelandri/darkstripes
+[DarkStripes-p]: http://ylan.segal-family.com/
+[default]: https://github.com/podabed/default
+[default-p]: http://podabed.org
+[DotMin]: http://github.com/dotkrnl/dotmin
+[DotMin-p]: http://demo.dotkrnl.com/
+[Dropbot]: https://github.com/chinghanho/octopress-theme-dropbot
+[Dropbot-p]: http://blog.chh.tw/
+[Dropbot-s]: https://raw.github.com/chinghanho/octopress-theme-dropbot/master/octopress-theme-dropbot.png
+[EMD-Theme]: https://github.com/vidblog/emd-theme
+[EMD-Theme-p]: http://vid.blog.br
+[Fabric]: https://github.com/panks/fabric
+[Fabric-p]: http://panks.me/blog/2013/01/new-octopress-theme-fabric/
+[Flatten]: https://github.com/dim0627/flatten
+[Flatten-p]: http://yet.unresolved.xyz/blog/2014/09/21/making-new-theme-flatten/
+[FoxSlide]: https://github.com/sevenadrian/foxslide
+[FoxSlide-p]: http://www.adrianartiles.com
+[GreenPress]: https://github.com/takady/greenpress
+[GreenPress-p]: http://blog.takady.net/
+[Greyjoy]: https://github.com/rezajatnika/greyjoy
+[Greyjoy-p]: http://reza.re
+[Greyshade]: https://github.com/shashankmehta/greyshade
+[Greyshade-p]: http://shashankmehta.in/archive/2012/greyshade.html
+[HPSTR]: https://github.com/jez/hpstr-theme/
+[HPSTR-p1]: http://blog.zimmerman.io/
+[HPSTR-p2]: http://mmistakes.github.io/hpstr-jekyll-theme/
+[ji-octopress-theme]: https://github.com/ivanjovanovic/ji-octopress-theme
+[ji-octopress-theme-p]: http://ivanjovanovic.com/
+[Jin]: https://github.com/lijinma/jin
+[Jin-p]: http://www.lijinma.com
+[justin-kelly]: https://github.com/wallace/justin-kelly-theme
+[justin-kelly-p]: http://blog.justin.kelly.org.au/octopress-theme/
+[k-ui-octopress-theme]: https://github.com/kui/k-ui-octopress-theme
+[k-ui-octopress-theme-p]: http://k-ui.jp/
+[Königspress]: https://github.com/TheChymera/Koenigspress
+[Königspress-p]: http://mw.chymera.eu/
+[LeanPress]: https://github.com/tlvince/leanpress
+[LeanPress-p]: https://leanpress.herokuapp.com
+[libingcun-octopress-theme]: https://github.com/libingcun/libingcun-octopress-theme
+[libingcun-octopress-theme-p]: http://limboy.me/
+[LinkedList]: https://github.com/rwwaskk/linkedlist
+[LinkedList-p]: http://www.unary.io/
+[mathy]: https://github.com/stchangg/mathy
+[mathy-s]: https://github.com/stchangg/mathy
+[MediumFox]: https://github.com/sevenadrian/MediumFox
+[MediumFox-p]: http://adrianartiles.com/
+[minimalist]: https://github.com/ryandeussing/octopress-minimalist
+[minimalist-p]: http://ryandeussing.com/
+[minimized]: https://github.com/laurenceman/minimized
+[minimized-s]: https://github.com/lmm/minimized#screenshots
+[Mjolvim]: https://github.com/haya14busa/mjolvim-octotheme
+[Mjolvim-p]: http://haya14busa.com
+[mnml]: https://github.com/ioveracker/mnml
+[mnml-p]: http://overacker.me
+[mnmlpress]: https://github.com/tcnksm/mnmlpress
+[mnmlpress-p]: http://deeeet.com/writing/
+[noLogo]: https://github.com/mjhea0/noLogo
+[noLogo-s]: https://github.com/mjhea0/noLogo#screenshots
+[object-octopress-theme]: https://github.com/gluttony/object-octopress-theme
+[object-octopress-theme-p]: http://k.ernel.org
+[oct2]: https://github.com/bijumon/oct2
+[oct2-p]: http://bijumon.github.io/oct2/
+[oct2-orange]: https://github.com/roberto/oct2-orange
+[oct2-orange-s]: https://raw.github.com/roberto/oct2-orange/master/screenshot.png
 [octoair]: https://github.com/syui/syui.github.io/tree/theme
-[octoairp]: http://syui.github.io/
+[octoair-p]: http://syui.github.io/
+[Octoflat]: http://github.com/alexgaribay/octoflat
+[Octoflat-p]: http://alexgaribay.com
+[octoflow]: https://github.com/deakolt/octoflow
+[octoflow-p]: http://www.stillflowing.com
+[OctoFound]: https://github.com/annejohnson/octofound
+[OctoFound-p]: http://octofound.annekjohnson.com/
+[octogray]: https://github.com/rcmdnk/octogray
+[octogray-p]: http://rcmdnk.github.io/
+[octollax]: https://github.com/maverick2000/octollax
+[octollax-s]: https://raw.githubusercontent.com/maverick2000/octollax/master/octollax_theme_screenshots/parallax_demo.gif
+[Octoplate]: https://github.com/mjhea0/octoplate
+[Octoplate-s]: https://github.com/mjhea0/octoplate#screenshots
+[octopress-bootstrap]: https://github.com/barmstrong/octopress-bootstrap
+[octopress-bootstrap-p]: http://brianarmstrong.org/
+[octopress-design]: https://github.com/geeksoflondon/octopress-design
+[octopress-design-p1]: http://geeksoflondon.com/
+[octopress-design-p2]: http://barcampberkshire.com
+[OctopressFlat]: http://github.com/alexharris/octopress-flat/
+[OctopressFlat-p]: https://github.com/alexharris/octopress-flat/
+[Octostrap3]: https://github.com/kAworu/octostrap3
+[Octostrap3-p]: http://kaworu.github.io/octostrap3/
+[Oscailte-2.0]: https://github.com/coogie/oscailte/
+[Oscailte-2.0-p]: http://coog.ie/blog/2013/08/18/a-new-octopress-theme/
+[pageturner]: https://github.com/elisehein/Pageturner
+[pageturner-p]: http://fivetonine.eu
+[phase]: https://github.com/tommy351/octopress-theme-phase
+[phase-s]: http://i.minus.com/ib2irNq6Ejjpm7.png
+[PinkCanoe]: https://github.com/ammeep/pink-canoe
+[PinkCanoe-p]: http://amy.palamounta.in/
+[readify]: https://github.com/vladigleba/readify
+[readify-p]: http://vladigleba.com
+[respectMattt]: https://github.com/midnightSuyama/respectMattt
+[respectMattt-p]: http://midnightsuyama.org
+[Reynard]: https://github.com/hyfather/reynard
+[Reynard-p]: http://blog.hyfather.com
+[simple]: https://github.com/chuguixin/simple
+[simple-p]: http://jser.it
+[Simplified]: https://github.com/yang-wei/simplified
+[Simplified-p]: http://yangweilim.com
+[slash]: https://github.com/tommy351/Octopress-Theme-Slash
+[slash-p]: http://zespia.tw/Octopress-Theme-Slash/
 [slimpress]: https://github.com/jeremyrea/slimpress
-[slimpress-preview]: http://staticbrace.com
-[emd-theme]: https://github.com/vidblog/emd-theme
-[vid-blog]: http://vid.blog.br
-[flatten]: https://github.com/dim0627/flatten
-[unresolved]: http://yet.unresolved.xyz/blog/2014/09/21/making-new-theme-flatten/
-[greenpress]: https://github.com/takady/greenpress
-[greenpress-preview]: http://blog.takady.net/
-[linkedList]: https://github.com/rwwaskk/linkedlist
-[linkedList-preview]: http://www.unary.io/
-[pinkcanoe]: https://github.com/ammeep/pink-canoe
-[pinkcanoep]: http://amy.palamounta.in/
+[slimpress-p]: http://staticbrace.com
+[SmallFox]: https://github.com/lmm/SmallFox
+[SmallFox-p]: http://laurenceman.com
+[SoFreshAndSoGreen]: https://github.com/johnkeith/sofreshandsogreen
+[SoFreshAndSoGreen-p]: http://sofreshandsogreen.herokuapp.com/
+[solarized]: https://github.com/erikzaadi/solarized-octopress-theme
+[solarized-s1]: https://github.com/erikzaadi/solarized-octopress-theme/raw/master/images/dark.png
+[solarized-s2]: https://github.com/erikzaadi/solarized-octopress-theme/raw/master/images/light.png
+[typo]: https://github.com/samwhited/typo
+[typo-p]: https://blog.samwhited.com
+[villainy]: https://github.com/mikeclarke/villainy-octopress-theme
+[villainy-s]: http://i.imgur.com/FTOIGnf.png
+[WhiteLake]: https://github.com/gehaxelt/CSS-WhiteLake
+[WhiteLake-p]: http://whitelake.gehaxelt.in/
+[whiterspace]: https://github.com/mjhea0/whiterspace
+[whiterspace-p]: http://mherman.org/
+[Whitespace]: https://github.com/lucaslew/whitespace
+[Whitespace-p1]: http://themespace.github.io/whitespace/
+[Whitespace-p2]: http://tibsar.github.io/
+[YinYang]: https://github.com/qingwang/octopress-theme-yinyang
+[YinYang-p]: http://blog.due.io/2013/octopress-theme-yinyang/
