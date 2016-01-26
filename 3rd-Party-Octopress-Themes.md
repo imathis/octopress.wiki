@@ -43,7 +43,7 @@ Please help out by:
 | [k-ui-octopress-theme]      | [Preview][k-ui-octopress-theme-p]   | Japanese
 | [Königspress]               | [Preview][Königspress-p]            | Elegant and visually well-suited for longer texts; minimal, centered, single-column, typography-oriented.
 | [LeanPress]                 | [Preview][LeanPress-p]              | Minimal, single column, responsive
-| [libingcun-octopress-theme] | [Preview][lotp]                     | Chinese
+| [libingcun-octopress-theme] | [Preview][libingcun-octopress-theme-p] | Chinese
 | [LinkedList]                | [Preview][LinkedList-p]             | LinkedList is a  simple theme for Octopress based on ji-octopress-theme
 | [mathy]                     | [Screenshots][mathy-s]              | Minimalist theme with MathJax support
 | [MediumFox]                 | [Preview][MediumFox-p]              | Focused, clean, and unique theme inspired by work like Medium and FoxSlide. Powered by the latest Bootstrap version and well-documented to make customization a breeze.
