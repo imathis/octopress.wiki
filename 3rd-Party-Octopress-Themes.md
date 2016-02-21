@@ -45,6 +45,7 @@ Please help out by:
 | [LeanPress]                 | [Preview][LeanPress-p]              | Minimal, single column, responsive
 | [libingcun-octopress-theme] | [Preview][libingcun-octopress-theme-p] | Chinese
 | [LinkedList]                | [Preview][LinkedList-p]             | LinkedList is a  simple theme for Octopress based on ji-octopress-theme
+| [Mangan]                    | [Preview][Mangan-p]                   | Theme for GEEK! [Mangan][Mangan] is funny in code and webview!
 | [mathy]                     | [Screenshots][mathy-s]              | Minimalist theme with MathJax support
 | [MediumFox]                 | [Preview][MediumFox-p]              | Focused, clean, and unique theme inspired by work like Medium and FoxSlide. Powered by the latest Bootstrap version and well-documented to make customization a breeze.
 | [minimalist]                | [Preview][minimalist-p]             | minimalist theme
@@ -151,6 +152,8 @@ Please help out by:
 [libingcun-octopress-theme-p]: http://limboy.me/
 [LinkedList]: https://github.com/rwwaskk/linkedlist
 [LinkedList-p]: http://www.unary.io/
+[Mangan]: https://github.com/dikiaap/mangan
+[Mangan-p]: https://blog.dikiaap.id
 [mathy]: https://github.com/stchangg/mathy
 [mathy-s]: https://github.com/stchangg/mathy
 [MediumFox]: https://github.com/sevenadrian/MediumFox
