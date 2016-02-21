@@ -877,7 +877,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [A personal Blog](https://elektret.github.io/), [Theme](https://github.com/elektret/elektret.github.com/tree/source/.themes/cats) -- Blog about Ruby, Haskell and life.
 - [好好单调](http://monotone.github.io) - Work, Study and Life, personal blog.
 - [Cyber Security Club at University of Alaska, Fairbanks](http://uafcsc.github.io) - UAFCSC official website 
-- [Brom Diki Andriansyah A P](https://dikiaap.github.io) - A blog fresh for Web Developer
+- [Diki Andriansyah Blog - Stay Brom](https://blog.dikiaap.id) - THE LARAVEL ~ WEB DEVELOPER
 - [Forteluz](http://forteluz.github.io) - Code, code, code, A personal blog.
 - [Robert Marshall](http://blog.trailing-spaces.com/) - A personal blog.
 - [Madrugado](http://pstuarts.github.io/madrugado) - Linux, sports, gaming, code, personal blog.
