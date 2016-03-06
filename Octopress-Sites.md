@@ -18,7 +18,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Bro Kaizen](http://bro-kaizen.github.io) - Blog about the growth mindset and continuous improvement
 - [Loren Rogers](http://www.lorentrogers.com/) - Personal site
 - [Steven Thomas](http://stevengt.github.io) - Blog and personal website for a UNC Comp-Sci student.
-- [DanKeller.org](http://blog.dankeller.org) - Blog about Mac Admin stuff by [@dankeller](https://twitter.com/dankeller) - seems [down](http://www.downforeveryoneorjustme.com/http://blog.dankeller.org/) on 6th March 2016.
+- [DanKeller.org](http://blog.dankeller.org) - Blog about Mac Admin stuff by [@dankeller](https://twitter.com/dankeller) - seems [down](http://www.downforeveryoneorjustme.com/http://blog.dankeller.org/) but available on main site [here](http://dankeller.org/blog/) on 6th March 2016.
 - [ROODAY](http://rooday.com/blog/) - Personal Blog about programming and other things.
 - [AshishSingh.net](http://www.ashishsingh.net) - Blog based on programming using SQL, PL/SQL and Unix
 - [Liliana Kastilio](http://blog.lilianakastilio.co.uk) - Code and Travel Blog, Learning Web Development (HTML, CSS, JavaScript, Canvas)
