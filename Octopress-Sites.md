@@ -7,9 +7,9 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Grzegorz Poznachowski](http://blog.poznachowski.pl) - Personal blog on software development
 - [Sagar Chand Agarwal](http://sagaragarwal94.github.io) - Google Summer of Code Blog.
 - [Cami Diez](http://diezcami.github.io) - General Programming, Software Dev and Unix Tweaks
-- [addicted.in.ua](http://addictCanceled.in.ua) - a personal blog addicted to things making live easier - seems [down](http://www.downforeveryoneorjustme.com/http://addictcanceled.in.ua/) on 6 March 2016.
+- [addicted.in.ua](http://addictCanceled.in.ua) - a personal blog addicted to things making live easier - seems [down](http://www.downforeveryoneorjustme.com/http://addictcanceled.in.ua/) on 6th March 2016.
 - [The Gospel of Mark](http://gospelofmark.ch/) - [Mark Kipyegon](https://github.com/kipyegonmark) writes on computer technology and information security.
-- [My-khael Pierce](http://mykhael.net) - Personal blog based upon my day-today experiences with tech and programming - seems [down](http://www.downforeveryoneorjustme.com/http://www.mykhael.net/) on 6 March 2016.
+- [My-khael Pierce](http://mykhael.net) - Personal blog based upon my day-today experiences with tech and programming - seems [down](http://www.downforeveryoneorjustme.com/http://www.mykhael.net/) on 6th March 2016.
 - [Abhishek Mulay's blog](http://www.abhishekmulay.com/) - Personal blog about latest and greatest in web technology specially Javascript.
 - [Sergey Lisakov](http://lisakov.com/blog/) - Sergey Lisakov's personal blog in Russian. Lightpacking, linux, astrophotography.
 - [Sheharyar Naseer](https://sheharyar.me/) - Personal Website/Blog of Sheharyar Naseer
@@ -18,7 +18,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Bro Kaizen](http://bro-kaizen.github.io) - Blog about the growth mindset and continuous improvement
 - [Loren Rogers](http://www.lorentrogers.com/) - Personal site
 - [Steven Thomas](http://stevengt.github.io) - Blog and personal website for a UNC Comp-Sci student.
-- [DanKeller.org](http://blog.dankeller.org) - Blog about Mac Admin stuff by [@dankeller](https://twitter.com/dankeller)
+- [DanKeller.org](http://blog.dankeller.org) - Blog about Mac Admin stuff by [@dankeller](https://twitter.com/dankeller) - seems [down](http://www.downforeveryoneorjustme.com/http://blog.dankeller.org/) on 6th March 2016.
 - [ROODAY](http://rooday.com/blog/) - Personal Blog about programming and other things.
 - [AshishSingh.net](http://www.ashishsingh.net) - Blog based on programming using SQL, PL/SQL and Unix
 - [Liliana Kastilio](http://blog.lilianakastilio.co.uk) - Code and Travel Blog, Learning Web Development (HTML, CSS, JavaScript, Canvas)
