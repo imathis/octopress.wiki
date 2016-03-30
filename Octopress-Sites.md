@@ -11,7 +11,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [The Gospel of Mark](http://gospelofmark.ch/) - [Mark Kipyegon](https://github.com/kipyegonmark) writes on computer technology and information security.
 - [My-khael Pierce](http://mykhael.net) - Personal blog based upon my day-today experiences with tech and programming - seems [down](http://www.downforeveryoneorjustme.com/http://www.mykhael.net/) on 6th March 2016.
 - [Abhishek Mulay's blog](http://www.abhishekmulay.com/) - Personal blog about latest and greatest in web technology specially Javascript.
-- [Sergey Lisakov](http://lisakov.com/blog/) - Sergey Lisakov's personal blog in Russian. Lightpacking, linux, astrophotography.
 - [Sheharyar Naseer](https://sheharyar.me/) - Personal Website/Blog of Sheharyar Naseer
 - [Bill Agee's blog](http://blog.likewise.org/) - Yet another devblog. Lots of focus on software test automation. 
 - [Bang, Splat, Enter](http://blog.johnray.io) - John Ray's personal blog about Linux administration and DevOps. [@theyarnhoj](https://twitter.com/theyarnhoj) [Github](https://github.com/YarNhoj)
