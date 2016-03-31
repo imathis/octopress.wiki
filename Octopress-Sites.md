@@ -891,3 +891,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Chris Henry](http://chr.ishenry.com) - DevOps, food, travel and personal site
 - [Robert Snow](https://sf3soft.net) - Code, personal site
 - [Innercoder.com](http://innercoder.com) - Linux, Programming, personal site
+- [Fragmented Notes](http://doxanthropos.github.io/) - A personal blog about learning to code
