@@ -895,3 +895,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Fragmented Notes](http://doxanthropos.github.io/) - A personal blog about learning to code
 - [LordAmit's Blog](http://lordamit.github.io) - A personal blog, coding, software engineering
 - [David Xia](https://www.davidxia.com) - Personal blog
+- [WinMinSoe](http://note.winminsoe.me) - Personal blog
