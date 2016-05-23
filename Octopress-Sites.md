@@ -897,3 +897,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [David Xia](https://www.davidxia.com) - Personal blog
 - [WinMinSoe](http://note.winminsoe.me) - Personal blog
 - [Objek Sinulingga](http://objeksinulingga.github.io/) - A Personal Blog
+- [Didik Setiawan](http://didiksetiawan.github.io) - Linux, Programming, Computer Networking - Personal Blog.
