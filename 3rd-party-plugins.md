@@ -86,6 +86,7 @@
 - [500px Embed](https://github.com/lkorth/jekyll-500px-embed/) - Embed 500px photo using a Liquid tag
 - [Bootstrap Modal](https://github.com/rayfaddis/octopress-BootstrapModal) - Implements a clickable thumbnail image for pages and posts which displays the full image in a popup Bootstrap modal dialog.
 - [Octopress Add Original Link](https://github.com/minghub/octopress-add-original-link.git) - This is a plugin to add the original link after the post.
+- [Giphy Tag](https://github.com/vfalanis/jekyll-giphy) -- A plugin for embedding random giphy GIFs on Jekyll sites according to a user defined topic
 
 ## Navigation & organization
 - [Asset Path Tag](https://github.com/samrayner/jekyll-asset-path-plugin) - Allows organisation of assets into subdirectories by outputting a path for a given asset file relative to the current post or page.
