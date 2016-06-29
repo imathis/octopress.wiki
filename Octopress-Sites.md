@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Zubin's blog about Infosec,Linux & Pentesting](https://securityista.com) - Linux, Pentesting, Security.
 - [Om Prakash Singh's tech blog](http://www.omps.in) - Personal Tech blog, based on octopress and whitespace theme.
 - [Launch School Blog](https://launchschool.com/blog) - Launch School's Blog on Learning to Code Online
 - [Terry Lee's blog](http://litaook.com) - Personal blog on software development and deployment on linux.
