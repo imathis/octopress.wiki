@@ -1,6 +1,7 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
 - [Zubin's blog about Infosec,Linux & Pentesting](https://securityista.com) - Linux, Pentesting, Security.
 - [Om Prakash Singh's tech blog](http://www.omps.in) - Personal Tech blog, based on octopress and whitespace theme.
+- [Bharat Saraswat (bhansa)](https://bhansa.github.io) - My personal blog where I write things about python, web developement, machine learning and much more.
 - [Launch School Blog](https://launchschool.com/blog) - Launch School's Blog on Learning to Code Online
 - [Terry Lee's blog](http://litaook.com) - Personal blog on software development and deployment on linux.
 - [Dylan Wright](http://ds-wright.com) - Software engineer, startup founder, marketer, climber, cyclist!
@@ -900,4 +901,3 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Objek Sinulingga](http://objeksinulingga.github.io/) - A Personal Blog
 - [Didik Setiawan](http://www.didiksetiawan.com) - Programming, networking and computer stuff
 - [resurrexit](https://resurrexit.github.io/) - A blog about OpenStack, Linux, and general personal explorations.
-- [Bharat Saraswat (bhansa)](https://bhansa.github.io) - My personal blog where I write things about python, web developement, machine learning and much more.
