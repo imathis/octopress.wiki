@@ -537,7 +537,6 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [David Anguita: I solve problems](http://blog.davidanguita.name) - Personal blog, hosted on GitHub (Spanish)
 - [CiudadReal-rb](http://ciudadrealrb.org) - Local user group website and blog, hosted on GitHub (Spanish)
 - [Jarhead.me](http://jarhead.me) - A personal blog. Hacks, Macs & Bullshit
-- [Ypnose](http://tetedulinuxien.fr) - A blog about my tweaks and feelings
 - [We Build Envato](http://webuild.envato.com/) - The Envato developer blog
 - [Armoredcode.com](http://armoredcode.com) - The application security blog that gets the job done 
 - [Embedthis](http://embedthis.github.com) - Embedded web technologies
