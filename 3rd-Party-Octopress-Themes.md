@@ -153,7 +153,7 @@ Please help out by:
 [LinkedList]: https://github.com/rwwaskk/linkedlist
 [LinkedList-p]: http://www.unary.io/
 [Mangan]: https://github.com/dikiaap/mangan
-[Mangan-p]: https://blog.dikiaap.id
+[Mangan-p]: https://mangan.dikiaap.id
 [mathy]: https://github.com/stchangg/mathy
 [mathy-s]: https://github.com/stchangg/mathy
 [MediumFox]: https://github.com/sevenadrian/MediumFox
