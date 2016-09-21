@@ -1,4 +1,5 @@
 Are you using Octopress? Add your site to the list so we can watch the community grow.
+- [Eason's blog](https://easonchang.com) - Personal blog about Code & DIY
 - [Termilus.com](https://termilus.com) - Security blog focusing on penetration testing, incident response and digital forensics.
 - [Undefinednull.com](https://www.undefinednull.com) - Shidhin's tech blogs on JavaScript, web technologies
 - [Zubin's blog about Infosec,Linux & Pentesting](https://securityista.com) - Linux, Pentesting, Security.
