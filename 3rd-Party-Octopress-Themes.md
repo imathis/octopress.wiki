@@ -17,9 +17,9 @@ Please help out by:
 | Theme | Preview | Notes |
 | ----- | ------- | ----- |
 | [BlogTheme]                 | [Preview][BlogTheme-p]              | Minimal and responsive
-| [Bold-and-Blue]             | [Preview][Bold-and-Blue-p]          | Bold. Blue. Minimal.
+| [Bold-and-Blue]             | --                                  | Bold. Blue. Minimal.
 | [bootstrap-theme]           | --                                  | Another Twitter Bootstrap-based theme
-| [calm-shallow-sea]          | [Preview][calm-shallow-sea-p]       | Simple, responsive theme.
+| [calm-shallow-sea]          | --                                  | Simple, responsive theme.
 | [casper], for octopress     | [Screenshot][casper-s]              | An octopress port of Ghost's Casper theme.
 | [classic-martinb]           | [Screenshot][classic-martinb-s]     | A less cluttered version of the classic theme.
 | [CleanPress]                | [Preview][CleanPress-p]             | An Elegant, clean, white theme forked from the OctoPress Slash Theme
