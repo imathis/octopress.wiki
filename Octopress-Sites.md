@@ -903,3 +903,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Objek Sinulingga](http://objeksinulingga.github.io/) - A Personal Blog
 - [Didik Setiawan](http://www.didiksetiawan.com) - Programming, networking and computer stuff
 - [resurrexit](https://resurrexit.github.io/) - A blog about OpenStack, Linux, and general personal explorations.
+- [Coding4ever's Blog](http://coding4ever.net/) - Personal Blog about programming.
