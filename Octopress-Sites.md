@@ -904,4 +904,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Didik Setiawan](http://www.didiksetiawan.com) - Programming, networking and computer stuff
 - [resurrexit](https://resurrexit.github.io/) - A blog about OpenStack, Linux, and general personal explorations.
 - [Coding4ever's Blog](http://coding4ever.net/) - Personal Blog about programming.
-- [Yuhang He's Blog](https://www.heyuhang.com) -Personal Blog
+- [Yuhang He's Blog](www.heyuhang.com) -Personal Blog
