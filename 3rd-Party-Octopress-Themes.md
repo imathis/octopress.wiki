@@ -85,7 +85,7 @@ Please help out by:
 | [typo]                      | [Preview][typo-p]                   | Minimal with a focus on copy and images
 | [villainy]                  | [Screenshot][villainy-s]            | --
 | [WhiteLake]                 | [Preview][WhiteLake-p]              | Octopress theme derived from Wordpress' Twenty Twelve
-| [whiterspace]               | [Preview][whiterspace-p]            | Another minimal theme. Based on Whitespace
+| [whiterspace]               | [Preview][whiterspace-p], [Screenshot][whiterspace-s]           | Another minimal theme. Based on Whitespace
 | [Whitespace]                | [Preview 1][Whitespace-p1], [Preview 2][Whitespace-p2] | Minimal white theme
 | [YinYang]                   | [Preview][YinYang-p]                | YinYang (陰陽) is a minimal, responsive theme for Octopress. Based on [Greyshade]
 
@@ -235,7 +235,8 @@ Please help out by:
 [WhiteLake]: https://github.com/gehaxelt/CSS-WhiteLake
 [WhiteLake-p]: http://whitelake.gehaxelt.in/
 [whiterspace]: https://github.com/mjhea0/whiterspace
-[whiterspace-p]: http://mherman.org/
+[whiterspace-p]: http://mherman.org/whiterspace/
+[whiterspace-s]: https://github.com/mjhea0/whiterspace/blob/sample/sample.png
 [Whitespace]: https://github.com/lucaslew/whitespace
 [Whitespace-p1]: http://themespace.github.io/whitespace/
 [Whitespace-p2]: http://tibsar.github.io/
