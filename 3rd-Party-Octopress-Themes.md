@@ -16,6 +16,7 @@ Please help out by:
 
 | Theme | Preview | Notes |
 | ----- | ------- | ----- |
+| [Abacus]                    | [Preview][Abacus-p]                 | A best of everything theme. Simple and beautiful
 | [BlogTheme]                 | [Preview][BlogTheme-p]              | Minimal and responsive
 | [Bold-and-Blue]             | --                                  | Bold. Blue. Minimal.
 | [bootstrap-theme]           | --                                  | Another Twitter Bootstrap-based theme
@@ -94,6 +95,8 @@ Please help out by:
 [mmistakes]: https://github.com/mmistakes
 [octopress-themes]: http://octopressthemes.com
 
+[Abacus]: https://github.com/bhrigu123/abacus
+[Abacus-p]: http://bhrigu.me
 [BlogTheme]: https://github.com/rastersize/BlogTheme
 [BlogTheme-p]: http://aron.cedercrantz.com/
 [Bold-and-Blue]: https://github.com/johnkeith/boldandblue
