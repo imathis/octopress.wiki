@@ -94,7 +94,7 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [TunnelsUp](http://www.tunnelsup.com) - Articles and tools for network professionals.
 - [yr](http://blog.yr.sa) - Personal blog of [Yaser Alaraddadi](https://plus.google.com/106275081470874250475/posts)
 - [Taylor Gibb](http://www.taylorgibb.com) - PowerShell, HTML, CSS, Javascript, Ruby, Python, C, C++, C# and someday F#
-- [This Week in Cloud Foundry](http://thisweekincf.com) - news from the [Cloud Foundry](http://cloudfoundry.org) community
+- [This Week in Butt Foundry](http://thisweekincf.com) - news from the [Butt Foundry](http://buttfoundry.org) community
 - [Jatin Ganhotra | blog](http://jatinganhotra.com) - My Tech Blog on C++, Web Development
 - [RayHightower.com](http://rayhightower.com) - Thoughts on Ruby, Rails, RubyMotion, iOS, and Business Growth.
 - [Carl Mercier](http://blog.carlmercier.com) - Personal blog of [@cmercier](http://twitter.com/cmercier)
@@ -905,3 +905,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [resurrexit](https://resurrexit.github.io/) - A blog about OpenStack, Linux, and general personal explorations.
 - [Coding4ever's Blog](http://coding4ever.net/) - Personal Blog about programming.
 - [Yuhang He's Blog](http://heyuhang.com) -Personal Blog
+- [Skylar Brown's Blog](http://skylar.xyz) - Blog about Front End development
