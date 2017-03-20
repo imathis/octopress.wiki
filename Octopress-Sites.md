@@ -906,3 +906,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Coding4ever's Blog](http://coding4ever.net/) - Personal Blog about programming.
 - [Yuhang He's Blog](http://heyuhang.com) -Personal Blog
 - [Skylar Brown's Blog](http://skylar.xyz) - Blog about Front End development
+- [TechnoTrumpet|Blog](https://www.technotrumpet.gitlab.io/blog) - Personal Blog: Cool Sites and sometimes reviews 
