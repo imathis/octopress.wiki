@@ -908,3 +908,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Skylar Brown's Blog](http://skylar.xyz) - Blog about Front End development
 - [Ikhsanir.com](https://ikhsanir.com) - Personal blog in search of science in the field of Linux, Programming, and Design (Indonesian Language).
 - [SunDi3yansyah Blog](https://sundi3yansyah.com) - Personal blog.
+- [Henry Zhu's Blog, daya0576](http://changchen.me/) - A blog to record my life and studying <3
