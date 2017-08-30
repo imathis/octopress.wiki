@@ -909,3 +909,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Ikhsanir.com](https://ikhsanir.com) - Personal blog in search of science in the field of Linux, Programming, and Design (Indonesian Language).
 - [SunDi3yansyah Blog](https://sundi3yansyah.com) - Personal blog.
 - [Henry Zhu's Blog, daya0576](http://changchen.me/) - A blog to record the journey of my life and programming <3
+- [Why a Developer Writes](http://euccas.github.io/) - A blog about software, mobile and web development.
