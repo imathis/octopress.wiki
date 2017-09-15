@@ -910,3 +910,5 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [SunDi3yansyah Blog](https://sundi3yansyah.com) - Personal blog.
 - [Henry Zhu's Blog, daya0576](http://changchen.me/) - A blog to record the journey of my life and programming <3
 - [Why a Developer Writes](http://euccas.github.io/) - A blog about software, mobile and web development.
+- [Why a Developer Writes](http://euccas.github.io/) - A blog about software, mobile and web development.
+- [CS azzamsa](http://cs.azzamsa.com/) - A personal blog about code and software engineering.
