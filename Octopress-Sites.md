@@ -912,3 +912,4 @@ Are you using Octopress? Add your site to the list so we can watch the community
 - [Why a Developer Writes](http://euccas.github.io/) - A blog about software, mobile and web development.
 - [Why a Developer Writes](http://euccas.github.io/) - A blog about software, mobile and web development.
 - [CS azzamsa](http://cs.azzamsa.com/) - A personal blog about code and software engineering.
+- [bilalbaqar.com](http://bilalbaqar.com) - A personal + tech blog. 
