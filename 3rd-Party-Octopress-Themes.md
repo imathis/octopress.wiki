@@ -203,7 +203,7 @@ Please help out by:
 [Octostrap3]: https://github.com/kAworu/octostrap3
 [Octostrap3-p]: http://kaworu.github.io/octostrap3/
 [Oscailte-2.0]: https://github.com/coogie/oscailte/
-[Oscailte-2.0-p]: http://coog.ie/blog/2013/08/18/a-new-octopress-theme/
+[Oscailte-2.0-p]: http://coog.ie/oscailte/
 [pageturner]: https://github.com/elisehein/Pageturner
 [pageturner-p]: http://fivetonine.eu
 [phase]: https://github.com/tommy351/octopress-theme-phase
