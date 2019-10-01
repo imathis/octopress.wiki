@@ -69,7 +69,7 @@ Please help out by:
 | [octopress-design]          | [Preview 1][octopress-design-p1], [Preview 2][octopress-design-p2] | --
 | [OctopressFlat]             | [Preview][OctopressFlat-p]          | Theme inspired by "flat" UI
 | [Octostrap3]                | [Preview][Octostrap3-p]             | Twitter Bootstrap 3 Octopress theme, Flexible, Responsive
-| [Oscailte-2.0]              | [Preview][Oscailte-2.0-p]           | A light, clean, and powerful responsive theme.
+| [Oscailte]                  | [Preview][Oscailte]                 | A light, clean, and powerful responsive theme.
 | [pageturner]                | [Preview][pageturner-p]             | minimal theme relying mostly on typography
 | [phase]                     | [Screenshot][phase-s]               | --
 | [PinkCanoe]                 | [Preview][PinkCanoe-p]              | An Elegant, clean, white theme forked from the OctoPress CleanPress Theme
@@ -202,8 +202,8 @@ Please help out by:
 [OctopressFlat-p]: https://github.com/alexharris/octopress-flat/
 [Octostrap3]: https://github.com/kAworu/octostrap3
 [Octostrap3-p]: http://kaworu.github.io/octostrap3/
-[Oscailte-2.0]: https://github.com/coogie/oscailte/
-[Oscailte-2.0-p]: http://coog.ie/oscailte/
+[Oscailte]: https://github.com/coogie/oscailte/
+[Oscailte]: http://coog.ie/oscailte/
 [pageturner]: https://github.com/elisehein/Pageturner
 [pageturner-p]: http://fivetonine.eu
 [phase]: https://github.com/tommy351/octopress-theme-phase
