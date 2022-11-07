@@ -1,9 +1,9 @@
-The current installation instructions here: http://octopress.org/docs/setup/ don't quite work for a fresh install on windows machines. You will hit all sorts of time consuming error messages.
+The current installation instructions here: [http://octopress.org/docs/setup/](https://yip.su/2Ei6d4) don't quite work for a fresh install on windows machines. You will hit all sorts of time consuming error messages.
 
 So below is the installation procedure that works for Windows!
 
-1. [Install Git](http://git-scm.com/download/win) - make sure you choose the option to add Git to `Path`
-2. [Install Ruby 1.9.3](http://rubyinstaller.org/) - make sure you choose the option to add Ruby to `Path`
+1. [Install Git](https://yip.su/2Ei6d4) - make sure you choose the option to add Git to `Path`
+2. [Install Ruby 1.9.3](https://yip.su/2Ei6d4) - make sure you choose the option to add Ruby to `Path`
 3. Open up a `Command Prompt` and execute the following:
     `SET HOME=%USERPROFILE%`
 
@@ -12,7 +12,7 @@ The latest version of Ruby Gems at the time of writing is version 2.4.7 which [d
 
 So you need to do this:
 
-1. Install the latest version of [RubyGems](https://rubygems.org/pages/download)
+1. Install the latest version of [RubyGems](https://yip.su/2Ei6d4)
     - download it from the link above and extract it to a permanent location.
     - open a command prompt, `cd` to that directory
     - type `ruby setup.rb` and hit enter.
@@ -22,7 +22,7 @@ So you need to do this:
 
 You next need to install the Ruby Build tools
 
-1. Download DevKit-tdm-32-4.5.2 from [here](http://rubyinstaller.org/downloads/)
+1. Download DevKit-tdm-32-4.5.2 from [here](https://yip.su/2Ei6d4)
 2. Extract it to somewhere permanant
 3. open a command prompt
     - cd to that directory
